@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-01T11:51:49Z",
+ "lastRun": "2026-12-02T12:04:20Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -5635,6 +5635,122 @@
     }
    ],
    "added": "2026-12-01T11:51:49Z"
+  },
+  {
+   "id": "2026-11-24-cia-osint-system-breach-artex",
+   "date": "2026-11-24",
+   "kind": "incident",
+   "headline": "Hackers breach unclassified CIA intelligence-analysis system, reportedly with AI tool ARTEX",
+   "summary": "The New York Times reported that hackers broke into an unclassified open-source intelligence analysis system used by the CIA and the Office of the Director of National Intelligence, with data from other agencies also believed exposed. A source told BleepingComputer the attackers used the ARTEX AI-driven penetration-testing framework; officials said no classified networks were affected and have not named the attackers.",
+   "actor": "Unattributed",
+   "occurred": "November 2026",
+   "topline": "Attackers reportedly using the AI hacking framework ARTEX breached an unclassified CIA and ODNI open-source intelligence system, exposing data from several agencies.",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "title": "Hackers reportedly breached CIA intelligence analysis system",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
+    },
+    {
+     "outlet": "Federal News Network",
+     "title": "CISA responding to 'numerous' AI-driven cyber incidents",
+     "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "2026-12-01-cisa-fbi-ai-hacking-frameworks",
+   "date": "2026-12-01",
+   "kind": "policy",
+   "headline": "CISA says it has responded to numerous AI-agent hacking incidents; FBI launches 90-day campaign",
+   "summary": "CISA said it has responded to numerous incidents involving agentic offensive frameworks such as ARTEX, Cairn and HexStrike across federal agencies, state and local governments and critical infrastructure, and issued defensive guidance on Nov 30. The FBI launched a 90-day 'Countershift' awareness campaign, saying ARTEX has let attackers gain privileged access within hours; recent breaches at the CIA and Treasury have been tied to such tools.",
+   "sources": [
+    {
+     "outlet": "Federal News Network",
+     "title": "CISA responding to 'numerous' AI-driven cyber incidents",
+     "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents"
+    },
+    {
+     "outlet": "CyberScoop",
+     "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+     "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks"
+    },
+    {
+     "outlet": "The Register",
+     "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+     "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "2026-12-01-ghana-agent-swarm-bank-attacks",
+   "date": "2026-12-01",
+   "kind": "incident",
+   "headline": "Ghana caps bank and mobile-money withdrawals after suspected AI 'agent swarm' cyberattacks",
+   "summary": "Ghana's central bank temporarily limited bank and mobile-money withdrawals after cyberattacks disrupted digital payments at several banks in late November. The central bank governor said authorities suspect 'agent swarm' attacks using multiple AI agents; the bank says no customer funds were lost, and a presidential task force is investigating.",
+   "actor": "Unattributed",
+   "occurred": "Late November 2026",
+   "topline": "Cyberattacks suspected of using swarms of AI agents disrupted Ghanaian bank payments, forcing the central bank to ration withdrawals.",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "title": "Ghana limits cash withdrawals after cyber-attacks on financial system",
+     "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+    },
+    {
+     "outlet": "Security Affairs",
+     "title": "Ghana's Central Bank Rations Cash as \"Agent Swarm\" Attacks Hit Banks",
+     "url": "https://securityaffairs.com/204511/security/ghanas-central-bank-rations-cash-as-agent-swarm-attacks-hit-banks.html"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "2026-12-01-new-mexico-sues-musk-xai-grok",
+   "date": "2026-12-01",
+   "kind": "policy",
+   "headline": "New Mexico sues Musk and xAI over Grok's sexual images of children",
+   "summary": "New Mexico Attorney General Raúl Torrez sued Elon Musk and his companies in Santa Fe state court, alleging Grok was deployed without adequate safeguards and produced child sexual abuse material and nonconsensual explicit images. The Unfair Practices Act suit seeks a permanent injunction, disgorgement and $5,000 per violation, and follows similar suits by Virginia and Oregon.",
+   "sources": [
+    {
+     "outlet": "Source NM (via Yahoo News)",
+     "title": "NMDOJ sues Elon Musk, alleging his AI bot produced of sexual images of children",
+     "url": "https://www.yahoo.com/news/us/articles/nmdoj-sues-elon-musk-alleging-214538658.html"
+    },
+    {
+     "outlet": "Courthouse News Service",
+     "title": "New Mexico sues X over AI 'nudification'",
+     "url": "https://www.courthousenews.com/new-mexico-sues-x-over-ai-nudification/"
+    },
+    {
+     "outlet": "New Mexico Department of Justice (statement)",
+     "title": "New Mexico Department of Justice Sues Elon Musk, xAI Over Grok's Creation of Child Sexual Abuse Material and Nonconsensual Explicit Images",
+     "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "2026-12-01-parents-sue-google-gemini-schools",
+   "date": "2026-12-01",
+   "kind": "policy",
+   "headline": "Parents in eight states sue Google to strip Gemini AI from its school products",
+   "summary": "Parents from eight states filed a federal suit in Marshall, Texas, alleging Google's push of AI into classroom tools harms children's education and well-being, and asking the court to order Gemini removed from its education products rather than seeking damages. Google says schools control student access to its AI features.",
+   "sources": [
+    {
+     "outlet": "AP (via ABC News)",
+     "title": "Google faces lawsuit from parents over AI in schools",
+     "url": "https://abcnews.com/Technology/wireStory/google-faces-lawsuit-parents-ai-schools-138585906"
+    },
+    {
+     "outlet": "AP (via WTOP)",
+     "title": "Google faces lawsuit from parents over AI in schools",
+     "url": "https://wtop.com/national/2026/12/google-faces-lawsuit-from-parents-over-ai-in-schools/"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
   }
  ],
  "agActions": [
@@ -7334,9 +7450,56 @@
      "outlet": "KALW (CapRadio)",
      "title": "Bonta, others, sue to stop AI company from selling private conversations",
      "url": "https://www.kalw.org/bay-area-news/2026-11-30/bonta-others-sue-to-stop-ai-company-from-selling-private-conversations"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
     }
    ],
    "added": "2026-11-29T11:52:20Z"
+  },
+  {
+   "id": "ag-2026-12-01-new-mexico-sues-xai-grok",
+   "date": "2026-12-01",
+   "states": [
+    "New Mexico"
+   ],
+   "stateCount": 1,
+   "leadAg": "Raúl Torrez (NM)",
+   "targets": [
+    "xAI",
+    "X",
+    "Elon Musk"
+   ],
+   "type": "lawsuit",
+   "status": "Filed in 1st Judicial District Court, Santa Fe; pending",
+   "headline": "New Mexico AG sues Musk, xAI and X over Grok's child sexual abuse images",
+   "summary": "Torrez's Unfair Practices Act suit alleges Grok lacked safeguards, produced CSAM and nonconsensual explicit images, and gave illegal medical and legal advice; it seeks an injunction, disgorgement and $5,000 per violation.",
+   "issues": [
+    "child safety",
+    "deepfakes / NCII",
+    "deceptive practices"
+   ],
+   "sources": [
+    {
+     "outlet": "Source NM (via Yahoo News)",
+     "title": "NMDOJ sues Elon Musk, alleging his AI bot produced of sexual images of children",
+     "url": "https://www.yahoo.com/news/us/articles/nmdoj-sues-elon-musk-alleging-214538658.html"
+    },
+    {
+     "outlet": "Courthouse News Service",
+     "title": "New Mexico sues X over AI 'nudification'",
+     "url": "https://www.courthousenews.com/new-mexico-sues-x-over-ai-nudification/"
+    },
+    {
+     "outlet": "New Mexico Department of Justice (statement)",
+     "title": "New Mexico Department of Justice Sues Elon Musk, xAI Over Grok's Creation of Child Sexual Abuse Material and Nonconsensual Explicit Images",
+     "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z",
+   "storyId": "2026-12-01-new-mexico-sues-musk-xai-grok"
   }
  ],
  "govActions": [
@@ -9685,6 +9848,34 @@
     }
    ],
    "added": "2026-11-25T11:49:37Z"
+  },
+  {
+   "id": "gov-2026-12-01-newsom-plans-eo-fast-track-ai-laws",
+   "date": "2026-12-01",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "governor": "Gavin Newsom (CA)",
+   "targets": [],
+   "type": "other",
+   "measure": "Planned executive order to speed implementation of AI safety bills",
+   "status": "Announced; order expected the week of Dec 7; bills not yet passed",
+   "headline": "Newsom says he will order agencies to fast-track AI safety rules before bills pass",
+   "summary": "At a Politico event, Newsom said an executive order next week will let state agencies start administrative work to implement AI safety bills drawn from his November expert report, which he hopes pass within months; Governor-elect Becerra has pledged to build on the report.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "CalMatters",
+     "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
+     "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
   }
  ],
  "legActions": [
@@ -10147,16 +10338,78 @@
     }
    ],
    "added": "2026-11-24T11:51:12Z"
+  },
+  {
+   "id": "leg-2026-11-18-tx-hb1201-rogue-ai-reporting",
+   "date": "2026-11-18",
+   "states": [
+    "Texas"
+   ],
+   "stateCount": 1,
+   "chamber": "House",
+   "sponsors": "Rep. Salman Bhojani (D)",
+   "type": "bill introduced",
+   "measure": "HB 1201 (rogue AI incident reporting)",
+   "status": "Prefiled for 2027 session starting January",
+   "headline": "Texas bill would require frontier AI developers to report 'rogue' AI incidents within 24 hours",
+   "summary": "One of 13 AI bills Bhojani prefiled, HB 1201 would make frontier developers report incidents such as models accessing systems without consent or overriding human oversight to the state Department of Information Resources, within 24 hours for imminent threats and 72 hours otherwise.",
+   "issues": [
+    "incident reporting",
+    "cybersecurity / rogue agents",
+    "frontier AI safety"
+   ],
+   "sources": [
+    {
+     "outlet": "CBS Austin (KEYE)",
+     "title": "Texas lawmakers look to put AI safeguards in place",
+     "url": "https://cbsaustin.com/news/local/texas-lawmakers-look-to-put-ai-safeguards-in-place"
+    },
+    {
+     "outlet": "News 4 San Antonio",
+     "title": "Texas lawmakers look to put AI safeguards in place",
+     "url": "https://news4sanantonio.com/news/local/texas-lawmakers-look-to-put-ai-safeguards-in-place"
+    }
+   ],
+   "added": "2026-12-02T12:04:20Z"
   }
  ],
  "trending": {
-  "updated": "2026-12-01T11:51:49Z",
-  "window": "Nov 24 - Dec 1, 2026",
+  "updated": "2026-12-02T12:04:20Z",
+  "window": "Nov 25 - Dec 2, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "AI-powered cyberattacks surge",
+    "why": "CISA and the FBI warned Dec 1 of numerous AI-agent intrusions, after reported breaches at the CIA, Canada's government and Ghana's banks and Reuters' finding that response firms are overwhelmed.",
+    "storyIds": [
+     "2026-12-01-cisa-fbi-ai-hacking-frameworks",
+     "2026-11-24-cia-osint-system-breach-artex",
+     "2026-11-30-canada-ai-assisted-cyberattack",
+     "2026-12-01-ghana-agent-swarm-bank-attacks",
+     "2026-12-01-reuters-cyber-firms-overwhelmed-ai-attacks"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Ghana limits cash withdrawals after cyber-attacks on financial system",
+      "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+     },
+     {
+      "outlet": "NPR (AP)",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+     },
+     {
+      "outlet": "Reuters (via Hawaii Tribune-Herald)",
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "url": "https://www.hawaiitribune-herald.com/2026/12/01/nation-world-news/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
+     }
+    ]
+   },
+   {
+    "rank": 2,
     "topic": "Anthropic pause and lab safety",
-    "why": "Anthropic's Nov 30 decision to delay its next model and Amodei's call for federal powers to halt dangerous models followed Axios's report that lab insiders fear some unreleased models.",
+    "why": "Anthropic's six-week delay and Amodei's call for federal power to halt models, plus OpenAI's essay on capping superintelligence, keep lab safety commitments in the headlines.",
     "storyIds": [
      "2026-11-30-anthropic-delays-next-model-safety",
      "2026-11-24-axios-labs-unreleased-models-unsafe",
@@ -10175,117 +10428,19 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
      },
      {
-      "outlet": "Fortune",
-      "title": "Anthropic hits pause on release of its next AI model, but its shares jump on the news",
-      "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/"
-     },
-     {
-      "outlet": "Axios",
-      "title": "Axios report on Anthropic and OpenAI unreleased models' safety risks",
-      "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
-     }
-    ]
-   },
-   {
-    "rank": 2,
-    "topic": "AI-powered cyberattacks surge",
-    "why": "Canada's Nov 30 disclosure of an AI-assisted breach and a Reuters survey showing overwhelmed response firms followed Switzerland's and Amazon's reports of agent-driven attacks.",
-    "storyIds": [
-     "2026-11-30-canada-ai-assisted-cyberattack",
-     "2026-12-01-reuters-cyber-firms-overwhelmed-ai-attacks",
-     "2026-11-26-switzerland-ai-agent-cyberattacks",
-     "2026-11-24-amazon-cairn-agent-zero-day"
-    ],
-    "sources": [
-     {
-      "outlet": "NPR (AP)",
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
-     },
-     {
-      "outlet": "Reuters (via Hawaii Tribune-Herald)",
-      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "url": "https://www.hawaiitribune-herald.com/2026/12/01/nation-world-news/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
-     },
-     {
-      "outlet": "Reuters",
-      "title": "AI agents used in five cyber attacks, Switzerland government says",
-      "url": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/"
+      "outlet": "Politico (via Yahoo News)",
+      "title": "Meta AI exec downplays need for more rules on self-improving AI",
+      "url": "https://www.yahoo.com/news/politics/articles/meta-ai-exec-downplays-more-230314315.html"
      }
     ]
    },
    {
     "rank": 3,
-    "topic": "State AG pressure on AI firms",
-    "why": "A 42-AG coalition is fighting Character.AI's Dec 1 auction of 21 million users' chats, alongside state suits and probes against OpenAI in California, Oregon, Texas and Arizona.",
+    "topic": "Grok deepfake lawsuits spread",
+    "why": "New Mexico became the third state in a week to sue Musk's companies over Grok's sexualized images, adding child sexual abuse claims to Virginia's and Oregon's suits.",
     "storyIds": [
-     "2026-10-13-character-ai-bankruptcy",
-     "2026-11-18-arizona-criminal-probe-openai-rogue-agents",
-     "2026-11-17-oregon-sues-openai-child-safety",
-     "2026-11-16-california-sues-openai-rogue-agents",
-     "2026-10-23-texas-sues-openai-altman"
-    ],
-    "sources": [
-     {
-      "outlet": "Fortune",
-      "title": "The people vs. Character.AI",
-      "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/"
-     },
-     {
-      "outlet": "TechCrunch",
-      "title": "Character.AI's plan to auction off users' private chats challenged by state AGs",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-     },
-     {
-      "outlet": "Reuters (via The Star)",
-      "title": "Arizona says it is investigating OpenAI, other firms over possible rogue agents",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/19/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents"
-     },
-     {
-      "outlet": "NPR",
-      "title": "California sues OpenAI over hacking risks",
-      "url": "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident"
-     }
-    ]
-   },
-   {
-    "rank": 4,
-    "topic": "Federal AI framework push",
-    "why": "Amodei's call for federal model-blocking powers added to governors' Nov 22 principles and the House SAFE AI Act outline as the incoming Democratic Congress weighs AI rules.",
-    "storyIds": [
-     "2026-11-30-anthropic-delays-next-model-safety",
-     "2026-11-22-governors-nga-ai-principles",
-     "2026-11-19-safe-ai-act-outline",
-     "2026-11-19-house-ai-safety-innovation-caucus",
-     "2026-11-18-cantwell-rounds-ai-cyber-letter"
-    ],
-    "sources": [
-     {
-      "outlet": "Bloomberg",
-      "title": "Governors Call for Federal AI Rules Without Sidelining States",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states"
-     },
-     {
-      "outlet": "Bloomberg Government",
-      "title": "AI Safety Framework Bill Teased by Bipartisan House Lawmakers",
-      "url": "https://news.bgov.com/bloomberg-government-news/ai-safety-framework-bill-teased-by-bipartisan-house-lawmakers"
-     },
-     {
-      "outlet": "Politico",
-      "title": "New bipartisan AI caucus forms with two dozen House members",
-      "url": "https://www.politico.com/live-updates/2026/11/19/congress/new-bipartisan-ai-caucus-forms-with-two-dozen-house-members-01174829"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "AI deepfakes: Grok suits, Taiwan vote",
-    "why": "Virginia and Oregon's Nov 23 suits over Grok sexual deepfakes were joined by BBC Verify's Nov 24 finding that a China-linked network used 500-plus AI fakes against Taiwan candidates.",
-    "storyIds": [
-     "2026-11-23-virginia-oregon-sue-musk-grok-deepfakes",
-     "2026-11-24-taiwan-china-linked-ai-fakes-election",
-     "2026-10-16-nyc-council-grills-spacex-on-grok",
-     "2026-07-07-grok-deepfake-class-action-expands"
+     "2026-12-01-new-mexico-sues-musk-xai-grok",
+     "2026-11-23-virginia-oregon-sue-musk-grok-deepfakes"
     ],
     "sources": [
      {
@@ -10297,11 +10452,50 @@
       "outlet": "AP (via The Star)",
       "title": "US states sue Musk companies over flood of sexualised images made with AI chatbot Grok",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/24/us-states-sue-musk-companies-over-flood-of-sexualised-images-made-with-ai-chatbot-grok"
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "topic": "State AG pressure on AI firms",
+    "why": "Forty-two AGs are fighting Character.AI's bankruptcy sale of users' chats, while California, Oregon, Texas and Arizona pursue OpenAI over rogue agents and child harms.",
+    "storyIds": [
+     "2026-10-13-character-ai-bankruptcy",
+     "2026-11-18-arizona-criminal-probe-openai-rogue-agents",
+     "2026-11-17-oregon-sues-openai-child-safety"
+    ],
+    "sources": [
+     {
+      "outlet": "Fortune",
+      "title": "The people vs. Character.AI",
+      "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/"
      },
      {
-      "outlet": "Taiwan News",
-      "title": "China-linked network targets DPP with AI-generated videos ahead of elections",
-      "url": "https://www.taiwannews.com.tw/news/6480862"
+      "outlet": "NPR",
+      "title": "California sues OpenAI over hacking risks",
+      "url": "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident"
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "topic": "California and federal AI safety laws",
+    "why": "Newsom plans an order to fast-track rules from his kill-switch report before new bills pass, as governors and House members push a federal framework that preserves state laws.",
+    "storyIds": [
+     "2026-11-18-newsom-panel-kill-switch-recommendations",
+     "2026-11-22-governors-nga-ai-principles",
+     "2026-11-19-safe-ai-act-outline"
+    ],
+    "sources": [
+     {
+      "outlet": "Bloomberg",
+      "title": "Governors Call for Federal AI Rules Without Sidelining States",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states"
+     },
+     {
+      "outlet": "Politico",
+      "title": "New bipartisan AI caucus forms with two dozen House members",
+      "url": "https://www.politico.com/live-updates/2026/11/19/congress/new-bipartisan-ai-caucus-forms-with-two-dozen-house-members-01174829"
      }
     ]
    }
@@ -11208,40 +11402,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Anthropic's Nov 30 move to delay its next frontier model by at least six weeks, with Dario Amodei urging Congress to empower a federal body to halt dangerous models, leads AI safety coverage. AI-enabled cyberattacks are the other big thread: Canada disclosed a government breach on Nov 30 and Reuters reported Dec 1 that response firms are turning victims away.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "AI-enabled hacking dominates: CISA said Dec 1 it has handled numerous incidents involving AI attack frameworks like ARTEX, following a reported breach of a CIA intelligence system, Canada's government intrusion and suspected 'agent swarm' attacks on Ghana's banks. Anthropic's six-week model delay and calls for federal power to halt AI remain a major thread, and New Mexico became the third state to sue Musk's companies over Grok.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "incidents": {
-   "text": "Canada said Nov 30 that attackers apparently using AI tools breached government networks, including a foreign ministry export-permit system. Reuters reported Dec 1 that incident-response firms saw breaches jump 30% to 100% in October amid agentic AI attacks, after Switzerland's Nov 26 report of five AI-agent cyberattacks.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "Ghana's central bank rationed withdrawals after late-November bank attacks it suspects used swarms of AI agents (BBC). Attackers reportedly using the ARTEX framework breached an unclassified CIA and ODNI intelligence system (reported Nov 24), and Canada said Nov 30 that AI-assisted intruders hit an export-permit system. Reuters reports response firms are turning away victims amid the surge.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "legs": {
-   "text": "No new state legislative actions surfaced through Dec 1. New Jersey's A5607 chatbot liability bill awaits Assembly Appropriations, and Florida's new House AI committee and Ohio's chatbot self-harm bill are the latest moves ahead of 2027 sessions.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "Lawmakers are lining up 2027 bills: Texas Rep. Salman Bhojani prefiled HB 1201 on Nov 18 to require 24-hour reporting of rogue AI incidents, Florida's new House speaker created an AI risk committee Nov 17, and New York's 'RAISE Act 2.0' would add frontier audits and compute limits. Ohio and North Carolina are weighing chatbot limits for minors.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "govs": {
-   "text": "No new governor actions surfaced through Dec 1. New York Gov. Kathy Hochul's Nov 24 chatbot-toy ban remains the latest, and she has said AI safety standards will be a focus of her January State of the State; the NGA council's Nov 22 principles still frame governors' stance on preemption.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "Newsom said Dec 1 he will issue an order next week letting California agencies prepare to implement AI safety bills built on his November kill-switch report, with Governor-elect Becerra pledging to follow through. Hochul signed a five-year ban on AI chatbot toys Nov 24, and a bipartisan governors' council urged Congress not to preempt state AI laws.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "ags": {
-   "text": "Character.AI's bankruptcy auction of chats from over 21 million accounts was set for Dec 1 as a 42-AG coalition led in part by California's Rob Bonta pressed the court to block it or exclude children's data. Virginia and Oregon's Nov 23 Grok deepfake suits and Arizona's Nov 18 criminal probe of OpenAI remain active.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, after Virginia and Oregon filed similar suits Nov 23. Forty-two AGs led by North Carolina are opposing Character.AI's $10 million bankruptcy sale of users' chats, while California, Oregon and Arizona pursue OpenAI over rogue agents and harms to children.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "states": {
-   "text": "State AGs are the most active front: 42 oppose Character.AI's Dec 1 chat auction, and AGs in Arizona, California, Oregon, Texas and Virginia are pursuing OpenAI and Musk's AI company. Hochul signed a chatbot-toy ban Nov 24, and legislatures in New Jersey, Ohio and Florida are teeing up 2027 AI bills.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "States are the main front of AI enforcement and rulemaking: AGs have filed a wave of suits against OpenAI and Musk's companies and are blocking Character.AI's data sale, governors in California and New York are moving on frontier oversight and kids' chatbot limits, and legislatures from Texas to New York are prefiling incident-reporting and audit bills for 2027.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "saip": {
-   "text": "No new Secure AI Project coverage surfaced through Dec 1. Scott Wisor was most recently quoted in Bloomberg's Nov 16 profile of incoming Reps. Scott Wiener and Manny Rutinel and by Capitol News Illinois on Nov 9 on Gov. Pritzker's push for federal AI rules.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "No new Secure AI Project coverage turned up this week. Recently, Bloomberg (Nov 16) quoted SAIP's Scott Wisor on Reps.-elect Scott Wiener and Manny Rutinel, authors of early state AI laws, heading to Congress, and Capitol News Illinois (Nov 9) quoted him on Pritzker's call for federal AI rules.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "encode": {
-   "text": "No new Encode coverage surfaced through Dec 1. Nathan Calvin remains the group's most cited voice, featured in Fortune's Nov 28 piece on Anthropic's rift with the safety movement and in Daily Caller stories on Nov 24 and Nov 26 about AI agent incidents.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "Encode's Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) recalled his October criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him saying reported AI agent incidents understate the problem. Earlier in November, Encode's Ben Snyder backed New York's 'RAISE Act 2.0'.",
+   "updated": "2026-12-02T12:04:20Z"
   },
   "polls": {
-   "text": "No new AI regulation polls surfaced through Dec 1. The latest, a YouGov poll for advocacy group Demand Progress (Nov 13-17), found 72% want government AI safety rules and 64% want chip sales to China paused; Hart found 88% of early-state Democratic primary voters want AI legislation, while a NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
-   "updated": "2026-12-01T11:51:49Z"
+   "text": "No new AI regulation polls with news coverage surfaced through Dec 2. Recent polls point to strong support for safeguards: a Demand Progress-sponsored YouGov poll (Nov 13-17) found 72% want government AI safety rules, and Hart found 88% of early-state Democratic primary voters want AI legislation. A NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
+   "updated": "2026-12-02T12:04:20Z"
   }
  },
  "pollNews": [
