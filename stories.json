@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-02T12:04:20Z",
+ "lastRun": "2026-12-03T11:54:10Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -1194,6 +1194,11 @@
      "outlet": "CNN",
      "title": "Character.ai files for bankruptcy following lawsuits alleging ties to teen suicides",
      "url": "https://www.cnn.com/2026/10/13/tech/character-ai-bankruptcy-filing"
+    },
+    {
+     "outlet": "Fortune",
+     "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
+     "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
     }
    ],
    "added": "2026-10-14T10:51:35Z",
@@ -5748,9 +5753,89 @@
      "outlet": "AP (via WTOP)",
      "title": "Google faces lawsuit from parents over AI in schools",
      "url": "https://wtop.com/national/2026/12/google-faces-lawsuit-from-parents-over-ai-in-schools/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US parents sue Google demanding removal of Gemini AI from schools",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools"
+    },
+    {
+     "outlet": "GovTech",
+     "title": "Parents Sue Google to Disable Gemini on School Devices",
+     "url": "https://www.govtech.com/education/k-12/parents-sue-google-to-disable-gemini-on-school-devices"
     }
    ],
    "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "2026-12-02-nsa-tech-giants-post-quantum-warning",
+   "date": "2026-12-02",
+   "kind": "policy",
+   "headline": "NSA and eight tech giants urge rapid encryption upgrades after AI-found cryptography attacks",
+   "summary": "Days after Anthropic said unreleased Claude models found a theoretical quantum attack on the lattice math behind new post-quantum encryption standards, the NSA warned that AI companies' discoveries pose a significant threat to cryptographic systems. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call to speed migration, though a joint NSA, CISA and cyber director statement said there is no immediate, widespread threat.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+     "outlet": "Reuters (via RTÉ)",
+     "title": "Tech firms in urgent encryption call amid AI advances",
+     "url": "https://www.rte.ie/news/business/2026/1203/1601527-security-tech-encryption/"
+    },
+    {
+     "outlet": "Axios",
+     "title": "Eight tech giants joined the NSA in urgent AI encryption warning",
+     "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Tech giants issue urgent call to advance encryption over AI advances",
+     "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+    },
+    {
+     "outlet": "Fortune",
+     "title": "After Musk’s RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
+     "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+    },
+    {
+     "outlet": "The Hacker News",
+     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+     "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
+    {
+     "outlet": "Anthropic (research)",
+     "title": "Discovering cryptographic weaknesses with Claude",
+     "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+    }
+   ],
+   "added": "2026-12-03T11:54:10Z"
+  },
+  {
+   "id": "2026-12-02-sanders-ai-national-emergency",
+   "date": "2026-12-02",
+   "kind": "policy",
+   "headline": "Sanders calls AI a national emergency, urges pause on advanced AI and superintelligence ban",
+   "summary": "In a Senate floor speech, Sen. Bernie Sanders said AI's risks amount to a national emergency and urged President Trump and Congress to act. He pressed for his Ban Artificial Superintelligence Act with Rep. Greg Casar, which would pause advanced AI development until safety rules exist and permanently bar building superintelligence.",
+   "sources": [
+    {
+     "outlet": "UPI",
+     "title": "Sen. Bernie Sanders to call for 'national emergency' over rapid AI development",
+     "url": "https://www.upi.com/Top_News/US/2026/12/02/Sanders-call-national-emergency-over-rapid-AI-development/1781796231060/"
+    },
+    {
+     "outlet": "National Review",
+     "title": "Bernie Sanders Demands Halt on AI Development, Warns Tech Could ‘Threaten the Future of Humanity’",
+     "url": "https://www.nationalreview.com/news/bernie-sanders-warns-ai-could-threaten-the-future-of-humanity-demands-halt-on-development"
+    }
+   ],
+   "added": "2026-12-03T11:54:10Z"
   }
  ],
  "agActions": [
@@ -7418,7 +7503,7 @@
     "Character.AI (Character Technologies)"
    ],
    "type": "court filing",
-   "status": "Objection pending in bankruptcy court; auction set for Dec 1 with Smirks and Pangs as lead bidder",
+   "status": "Objection pending; Dec 1 auction named Smirks and Pangs winning bidder (over $32M); sale hearing Dec 7-8",
    "headline": "42 AGs move to block Character.AI's bankruptcy sale of users' private chats",
    "summary": "A 42-state coalition, including California, Maryland, Connecticut and Minnesota, objected to the proposed sale of chat logs from more than 21 million US accounts, about 2.1 million registered to minors. They say the plan lacks any duty for the buyer to honor privacy policies, any chance for users to delete data, or limits on resale.",
    "issues": [
@@ -7455,6 +7540,16 @@
      "outlet": "TechCrunch",
      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+     "outlet": "Fortune",
+     "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
+     "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
+    },
+    {
+     "outlet": "Character.AI (statement)",
+     "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
+     "url": "https://www.businesswire.com/news/home/20261202035012/en/Character.ai-Announces-Successful-Completion-of-Section-363-Sales-Auction"
     }
    ],
    "added": "2026-11-29T11:52:20Z"
@@ -9873,6 +9968,16 @@
      "outlet": "CalMatters",
      "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
      "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
+    },
+    {
+     "outlet": "KQED",
+     "title": "Newsom Plans Executive Order to Fast-Track AI Safety Laws — Before They Pass",
+     "url": "https://www.kqed.org/news/12112296/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
+    },
+    {
+     "outlet": "KPBS",
+     "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
+     "url": "https://www.kpbs.org/news/science-technology/2026/12/02/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
     }
    ],
    "added": "2026-12-02T12:04:20Z"
@@ -10371,16 +10476,45 @@
     }
    ],
    "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "leg-2026-12-02-nh-ai-bill-requests",
+   "date": "2026-12-02",
+   "states": [
+    "New Hampshire"
+   ],
+   "stateCount": 1,
+   "chamber": "House",
+   "sponsors": "Rep. Alice Wade (D); Rep. Gregory Sargent (D); others",
+   "type": "bill introduced",
+   "measure": "Nearly 20 AI bill requests for 2027, incl. chatbot disclosure and crisis-protocol bills",
+   "status": "Bill requests filed for 2027 session; full text pending",
+   "headline": "New Hampshire lawmakers file nearly 20 AI bill requests, including chatbot crisis protocols",
+   "summary": "Ahead of the 2027 session, New Hampshire legislators filed close to 20 AI-related bill requests. Rep. Alice Wade's would make chatbots disclose they are not human and keep crisis protocols for users who express suicidal thoughts, and others cover AI in health care decisions, workplace discipline and data privacy.",
+   "issues": [
+    "chatbots",
+    "mental health",
+    "workplace AI",
+    "privacy"
+   ],
+   "sources": [
+    {
+     "outlet": "N.H. Bulletin (via The Keene Sentinel)",
+     "title": "New Hampshire legislators seek to regulate AI one issue at a time",
+     "url": "https://www.keenesentinel.com/state_news/new-hampshire-legislators-seek-to-regulate-ai-one-issue-at-a-time/article_c28bdbed-247e-4fba-bd4e-223033a059c5.html"
+    }
+   ],
+   "added": "2026-12-03T11:54:10Z"
   }
  ],
  "trending": {
-  "updated": "2026-12-02T12:04:20Z",
-  "window": "Nov 25 - Dec 2, 2026",
+  "updated": "2026-12-03T11:54:10Z",
+  "window": "Nov 26 - Dec 3, 2026",
   "topics": [
    {
     "rank": 1,
     "topic": "AI-powered cyberattacks surge",
-    "why": "CISA and the FBI warned Dec 1 of numerous AI-agent intrusions, after reported breaches at the CIA, Canada's government and Ghana's banks and Reuters' finding that response firms are overwhelmed.",
+    "why": "CISA and the FBI say AI-agent intrusions are hitting US agencies and infrastructure, after reported breaches at the CIA, Canada's government and Ghana's banks overwhelmed response firms.",
     "storyIds": [
      "2026-12-01-cisa-fbi-ai-hacking-frameworks",
      "2026-11-24-cia-osint-system-breach-artex",
@@ -10408,12 +10542,42 @@
    },
    {
     "rank": 2,
-    "topic": "Anthropic pause and lab safety",
-    "why": "Anthropic's six-week delay and Amodei's call for federal power to halt models, plus OpenAI's essay on capping superintelligence, keep lab safety commitments in the headlines.",
+    "topic": "AI-found flaws threaten encryption",
+    "why": "The NSA and eight tech giants urged a fast move to post-quantum encryption on Dec 2, days after Anthropic disclosed AI-found theoretical attacks on the new standards.",
+    "storyIds": [
+     "2026-12-02-nsa-tech-giants-post-quantum-warning"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+     },
+     {
+      "outlet": "Axios",
+      "title": "Eight tech giants joined the NSA in urgent AI encryption warning",
+      "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
+     },
+     {
+      "outlet": "Fortune",
+      "title": "After Musk’s RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
+      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "topic": "Calls to slow frontier AI",
+    "why": "Anthropic's six-week model delay and Amodei's call for power to halt models were followed Dec 2 by Sen. Sanders declaring AI a national emergency and urging a pause.",
     "storyIds": [
      "2026-11-30-anthropic-delays-next-model-safety",
+     "2026-12-02-sanders-ai-national-emergency",
      "2026-11-24-axios-labs-unreleased-models-unsafe",
-     "2026-11-28-anthropic-denies-claude-sabotage",
      "2026-11-22-openai-pachocki-industry-limits"
     ],
     "sources": [
@@ -10426,16 +10590,11 @@
       "outlet": "Bloomberg",
       "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
-     },
-     {
-      "outlet": "Politico (via Yahoo News)",
-      "title": "Meta AI exec downplays need for more rules on self-improving AI",
-      "url": "https://www.yahoo.com/news/politics/articles/meta-ai-exec-downplays-more-230314315.html"
      }
     ]
    },
    {
-    "rank": 3,
+    "rank": 4,
     "topic": "Grok deepfake lawsuits spread",
     "why": "New Mexico became the third state in a week to sue Musk's companies over Grok's sexualized images, adding child sexual abuse claims to Virginia's and Oregon's suits.",
     "storyIds": [
@@ -10456,15 +10615,20 @@
     ]
    },
    {
-    "rank": 4,
-    "topic": "State AG pressure on AI firms",
-    "why": "Forty-two AGs are fighting Character.AI's bankruptcy sale of users' chats, while California, Oregon, Texas and Arizona pursue OpenAI over rogue agents and child harms.",
+    "rank": 5,
+    "topic": "Character.AI sale and AG pressure",
+    "why": "Character.AI auctioned its platform Dec 1 despite objections from 42 AGs over children's chat data, while several states pursue OpenAI over rogue agents and child harms.",
     "storyIds": [
      "2026-10-13-character-ai-bankruptcy",
      "2026-11-18-arizona-criminal-probe-openai-rogue-agents",
      "2026-11-17-oregon-sues-openai-child-safety"
     ],
     "sources": [
+     {
+      "outlet": "Fortune",
+      "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
+     },
      {
       "outlet": "Fortune",
       "title": "The people vs. Character.AI",
@@ -10478,7 +10642,7 @@
     ]
    },
    {
-    "rank": 5,
+    "rank": 6,
     "topic": "California and federal AI safety laws",
     "why": "Newsom plans an order to fast-track rules from his kill-switch report before new bills pass, as governors and House members push a federal framework that preserves state laws.",
     "storyIds": [
@@ -11402,40 +11566,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "AI-enabled hacking dominates: CISA said Dec 1 it has handled numerous incidents involving AI attack frameworks like ARTEX, following a reported breach of a CIA intelligence system, Canada's government intrusion and suspected 'agent swarm' attacks on Ghana's banks. Anthropic's six-week model delay and calls for federal power to halt AI remain a major thread, and New Mexico became the third state to sue Musk's companies over Grok.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "AI security dominates: on Dec 2 the NSA and eight tech giants, including Anthropic, OpenAI, Google and Microsoft, urged a fast shift to post-quantum encryption after AI-found attacks on new standards, as CISA warns of numerous AI-agent intrusions. Sen. Bernie Sanders called AI a national emergency the same day, echoing Anthropic's model delay and calls to slow frontier AI.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "incidents": {
-   "text": "Ghana's central bank rationed withdrawals after late-November bank attacks it suspects used swarms of AI agents (BBC). Attackers reportedly using the ARTEX framework breached an unclassified CIA and ODNI intelligence system (reported Nov 24), and Canada said Nov 30 that AI-assisted intruders hit an export-permit system. Reuters reports response firms are turning away victims amid the surge.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "Ghana's central bank rationed withdrawals after late-November bank attacks it suspects used swarms of AI agents (BBC). Attackers reportedly using the ARTEX framework breached an unclassified CIA and ODNI system, and Canada said Nov 30 that AI-assisted intruders hit an export-permit system. Reuters reports response firms are turning away victims as such attacks surge.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "legs": {
-   "text": "Lawmakers are lining up 2027 bills: Texas Rep. Salman Bhojani prefiled HB 1201 on Nov 18 to require 24-hour reporting of rogue AI incidents, Florida's new House speaker created an AI risk committee Nov 17, and New York's 'RAISE Act 2.0' would add frontier audits and compute limits. Ohio and North Carolina are weighing chatbot limits for minors.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "New Hampshire lawmakers filed nearly 20 AI bill requests for 2027 (reported Dec 2), including chatbot disclosure and crisis-protocol bills. Texas Rep. Salman Bhojani's HB 1201 would require 24-hour reporting of rogue AI incidents, Florida's new House speaker created an AI risk committee, and New York's 'RAISE Act 2.0' would add frontier audits and compute limits.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "govs": {
-   "text": "Newsom said Dec 1 he will issue an order next week letting California agencies prepare to implement AI safety bills built on his November kill-switch report, with Governor-elect Becerra pledging to follow through. Hochul signed a five-year ban on AI chatbot toys Nov 24, and a bipartisan governors' council urged Congress not to preempt state AI laws.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "Newsom said Dec 1 he will order California agencies next week to start preparing AI safety rules drawn from his November kill-switch report before bills pass, with Governor-elect Becerra pledging to follow through. Hochul signed a five-year ban on AI chatbot toys Nov 24, and a bipartisan governors' council urged Congress not to preempt state AI laws.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "ags": {
-   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, after Virginia and Oregon filed similar suits Nov 23. Forty-two AGs led by North Carolina are opposing Character.AI's $10 million bankruptcy sale of users' chats, while California, Oregon and Arizona pursue OpenAI over rogue agents and harms to children.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, after Virginia and Oregon sued Nov 23. Character.AI named Smirks and Pangs the winner of its Dec 1 auction despite 42 AGs' objection to selling users' chats; a sale hearing is set for Dec 7-8. California, Oregon and Arizona pursue OpenAI over rogue agents and child harms.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "states": {
-   "text": "States are the main front of AI enforcement and rulemaking: AGs have filed a wave of suits against OpenAI and Musk's companies and are blocking Character.AI's data sale, governors in California and New York are moving on frontier oversight and kids' chatbot limits, and legislatures from Texas to New York are prefiling incident-reporting and audit bills for 2027.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "States remain the main front on AI safety: AGs are suing OpenAI and Musk's companies and contesting Character.AI's data sale, Newsom and Hochul are moving on frontier oversight and kids' chatbot limits, and legislatures from New Hampshire to Texas are filing chatbot, incident-reporting and audit bills for 2027 as governors warn Congress against preemption.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "saip": {
-   "text": "No new Secure AI Project coverage turned up this week. Recently, Bloomberg (Nov 16) quoted SAIP's Scott Wisor on Reps.-elect Scott Wiener and Manny Rutinel, authors of early state AI laws, heading to Congress, and Capitol News Illinois (Nov 9) quoted him on Pritzker's call for federal AI rules.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "No new Secure AI Project coverage turned up this week. Most recently, Bloomberg (Nov 16) quoted SAIP's Scott Wisor on Reps.-elect Scott Wiener and Manny Rutinel, authors of early state AI laws, heading to Congress, and Capitol News Illinois (Nov 9) quoted him on Pritzker's push for federal AI rules.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "encode": {
-   "text": "Encode's Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) recalled his October criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him saying reported AI agent incidents understate the problem. Earlier in November, Encode's Ben Snyder backed New York's 'RAISE Act 2.0'.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "No new Encode coverage surfaced since late November. Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) cited his October criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him saying reported AI agent incidents understate the problem.",
+   "updated": "2026-12-03T11:54:10Z"
   },
   "polls": {
-   "text": "No new AI regulation polls with news coverage surfaced through Dec 2. Recent polls point to strong support for safeguards: a Demand Progress-sponsored YouGov poll (Nov 13-17) found 72% want government AI safety rules, and Hart found 88% of early-state Democratic primary voters want AI legislation. A NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
-   "updated": "2026-12-02T12:04:20Z"
+   "text": "No new AI regulation polls with news coverage surfaced through Dec 3. Recent polls show strong support for safeguards: a Demand Progress-sponsored YouGov poll (Nov 13-17) found 72% want government AI safety rules, Hart found 88% of early-state Democratic primary voters want AI legislation, and Quinnipiac found 86% back independent safety standards. A NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
+   "updated": "2026-12-03T11:54:10Z"
   }
  },
  "pollNews": [
