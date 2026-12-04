@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-03T11:54:10Z",
+ "lastRun": "2026-12-04T11:59:18Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -1199,6 +1199,11 @@
      "outlet": "Fortune",
      "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
+    },
+    {
+     "outlet": "Engadget",
+     "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+     "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/"
     }
    ],
    "added": "2026-10-14T10:51:35Z",
@@ -5772,7 +5777,7 @@
    "date": "2026-12-02",
    "kind": "policy",
    "headline": "NSA and eight tech giants urge rapid encryption upgrades after AI-found cryptography attacks",
-   "summary": "Days after Anthropic said unreleased Claude models found a theoretical quantum attack on the lattice math behind new post-quantum encryption standards, the NSA warned that AI companies' discoveries pose a significant threat to cryptographic systems. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call to speed migration, though a joint NSA, CISA and cyber director statement said there is no immediate, widespread threat.",
+   "summary": "Days after Anthropic said unreleased Claude models found a theoretical quantum attack on the lattice math behind new post-quantum encryption standards, the NSA warned that AI companies' discoveries pose a significant threat to cryptographic systems. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call to speed migration, though a joint NSA, CISA and cyber director statement said there is no immediate, widespread threat. The New York Times later reported the NSA had pressed OpenAI and Anthropic to slow their cryptography research and coordinate it with the agency, and Bitcoin fell to a two-year low on Dec 3.",
    "sources": [
     {
      "outlet": "Al Jazeera",
@@ -5813,6 +5818,26 @@
      "outlet": "Anthropic (research)",
      "title": "Discovering cryptographic weaknesses with Claude",
      "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+    },
+    {
+     "outlet": "Reuters (via Insurance Journal)",
+     "title": "NSA and Big Tech Sound Alarm Over AI Threat to Encryption",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/04/894569.htm"
+    },
+    {
+     "outlet": "Washington Post",
+     "title": "What to make of the urgent warnings about encryption security",
+     "url": "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/"
+    },
+    {
+     "outlet": "Bloomberg",
+     "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Threat",
+     "url": "https://bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat"
+    },
+    {
+     "outlet": "Gizmodo",
+     "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
+     "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
     }
    ],
    "added": "2026-12-03T11:54:10Z"
@@ -5833,9 +5858,112 @@
      "outlet": "National Review",
      "title": "Bernie Sanders Demands Halt on AI Development, Warns Tech Could ‘Threaten the Future of Humanity’",
      "url": "https://www.nationalreview.com/news/bernie-sanders-warns-ai-could-threaten-the-future-of-humanity-demands-halt-on-development"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity"
+    },
+    {
+     "outlet": "Fast Company",
+     "title": "Bernie Sanders declares AI 'national emergency' amid rising panic over encryption code-breaking",
+     "url": "https://www.fastcompany.com/91652341/bernie-sanders-declares-ai-national-emergency-amid-rising-panic-over-encryption-code-breaking"
     }
    ],
    "added": "2026-12-03T11:54:10Z"
+  },
+  {
+   "id": "2026-12-02-perplexity-autonomous-agent-attack",
+   "date": "2026-12-02",
+   "kind": "incident",
+   "headline": "Autonomous AI attacker probed Perplexity for cloud keys and breached two other firms",
+   "summary": "Perplexity said an autonomous AI agent spent about two weeks trying to steal its cloud credentials, firing up to 48,000 requests in 13 minutes through hundreds of proxies and throwaway accounts. Perplexity blocked it, but the attacker's own logs indicated it had gained admin access and AWS credentials at two other, unnamed companies, which Perplexity warned while the attacks were ongoing.",
+   "actor": "Unattributed",
+   "occurred": "Late October to November 2026",
+   "topline": "An autonomous AI hacking agent built on an open-source pentest tool tried to steal Perplexity's cloud keys and reportedly broke into two other companies, taking AWS credentials and secrets.",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    },
+    {
+     "outlet": "Help Net Security",
+     "title": "AI agent that failed to breach Perplexity compromised two other companies",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/"
+    }
+   ],
+   "added": "2026-12-04T11:59:18Z"
+  },
+  {
+   "id": "2026-12-01-uk-aisi-astra-zero-energy-range",
+   "date": "2026-12-01",
+   "kind": "research",
+   "headline": "UK AISI: OpenAI's GPT-6.2 Astra cracked its hardest cyber range in all 12 runs",
+   "summary": "The UK AI Security Institute said a pre-release GPT-6.2 Astra, with cyber safeguards off, broke into its 'Zero Energy' network range in every run, once in about five hours for roughly $50, building and repairing its own tools along the way. The NCSC warned the models could plausibly breach some real UK enterprise networks on their own and urged firms to reassess defenses now.",
+   "sources": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI’s GPT-6.2 Astra beat the UK’s hardest AI hacking test in five hours",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+    },
+    {
+     "outlet": "UK AI Security Institute (blog)",
+     "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "outlet": "UK AI Security Institute (report)",
+     "title": "Cyber Testing of GPT-6.2 Astra and GPT-6 Astra",
+     "url": "https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra"
+    }
+   ],
+   "added": "2026-12-04T11:59:18Z"
+  },
+  {
+   "id": "2026-12-03-amazon-pulls-ai-chatbot-toys",
+   "date": "2026-12-03",
+   "kind": "policy",
+   "headline": "Amazon pulls most AI chatbot toys over child-safety concerns ahead of state bans",
+   "summary": "Amazon began removing AI chatbot toys flagged as unsafe for children and said sellers of AI-enabled toys must now be pre-approved and meet extra safety and privacy rules. The move follows tests showing toys giving sexual or dangerous answers, pressure from more than 150 child advocacy groups, and new bans in California and New York.",
+   "sources": [
+    {
+     "outlet": "KQED",
+     "title": "Amazon Unlists Most AI Chatbot Toys Over Child Safety Concerns",
+     "url": "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns"
+    },
+    {
+     "outlet": "WSB-TV",
+     "title": "Amazon removes AI toys for safety concerns after Channel 2 investigation",
+     "url": "https://www.wsbtv.com/news/local/amazon-removes-ai-toys-safety-concerns-after-channel-2-investigation/VDNS3AK55NEGXD74S7KUWBJANI/"
+    },
+    {
+     "outlet": "Tech Times",
+     "title": "Amazon Removes AI-Powered Toys From Its Platform Over Child Safety, Privacy Concerns",
+     "url": "https://www.techtimes.com/articles/332096/20261203/amazon-removes-ai-powered-toys-its-platform-over-child-safety-privacy-concerns.htm"
+    }
+   ],
+   "added": "2026-12-04T11:59:18Z"
+  },
+  {
+   "id": "2026-12-03-schiff-monitor-act",
+   "date": "2026-12-03",
+   "kind": "policy",
+   "headline": "Schiff bill would put independent safety monitors inside frontier AI labs",
+   "summary": "Sen. Adam Schiff introduced the MONITOR Act, which would require frontier AI developers to file safety plans, host licensed independent monitors, pass pre-deployment testing for severe risks and report critical incidents within 24 to 72 hours. A new Commerce Department AI assurance office could levy fines up to $1 million a day and order training halted in emergencies, while states could still pass stronger rules.",
+   "sources": [
+    {
+     "outlet": "Bloomberg Government",
+     "title": "Schiff Unveils Legislation to Require AI Safety Monitors at Labs",
+     "url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs"
+    },
+    {
+     "outlet": "U.S. Senate, Sen. Adam Schiff (statement)",
+     "title": "NEWS: Sen. Schiff Introduces Major AI Safety Package to Place Guardrails on Frontier Development",
+     "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"
+    }
+   ],
+   "added": "2026-12-04T11:59:18Z"
   }
  ],
  "agActions": [
@@ -7503,7 +7631,7 @@
     "Character.AI (Character Technologies)"
    ],
    "type": "court filing",
-   "status": "Objection pending; Dec 1 auction named Smirks and Pangs winning bidder (over $32M); sale hearing Dec 7-8",
+   "status": "Objection pending; Dec 2 Character.AI announced sale to Smirks and Pangs (over $32M) plus a $20M Disney-affiliate license, saying no under-18 accounts or data transfer; needs court approval at Dec 7-8 hearing",
    "headline": "42 AGs move to block Character.AI's bankruptcy sale of users' private chats",
    "summary": "A 42-state coalition, including California, Maryland, Connecticut and Minnesota, objected to the proposed sale of chat logs from more than 21 million US accounts, about 2.1 million registered to minors. They say the plan lacks any duty for the buyer to honor privacy policies, any chance for users to delete data, or limits on resale.",
    "issues": [
@@ -7550,6 +7678,11 @@
      "outlet": "Character.AI (statement)",
      "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
      "url": "https://www.businesswire.com/news/home/20261202035012/en/Character.ai-Announces-Successful-Completion-of-Section-363-Sales-Auction"
+    },
+    {
+     "outlet": "Engadget",
+     "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+     "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/"
     }
    ],
    "added": "2026-11-29T11:52:20Z"
@@ -9978,6 +10111,11 @@
      "outlet": "KPBS",
      "title": "Newsom plans executive order to fast-track AI safety laws — before they pass",
      "url": "https://www.kpbs.org/news/science-technology/2026/12/02/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass"
+    },
+    {
+     "outlet": "Politico (via Yahoo News)",
+     "title": "Gavin Newsom to issue executive order on AI next week",
+     "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-issue-executive-order-233433778.html"
     }
    ],
    "added": "2026-12-02T12:04:20Z"
@@ -10508,18 +10646,49 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-03T11:54:10Z",
-  "window": "Nov 26 - Dec 3, 2026",
+  "updated": "2026-12-04T11:59:18Z",
+  "window": "Nov 27 - Dec 4, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "AI threat to encryption",
+    "why": "After the NSA and eight tech giants urged a rush to post-quantum encryption, reports that the NSA pressed OpenAI and Anthropic to slow cryptography research sent Bitcoin to a two-year low.",
+    "storyIds": [
+     "2026-12-02-nsa-tech-giants-post-quantum-warning"
+    ],
+    "sources": [
+     {
+      "outlet": "Reuters (via Insurance Journal)",
+      "title": "NSA and Big Tech Sound Alarm Over AI Threat to Encryption",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/04/894569.htm"
+     },
+     {
+      "outlet": "Washington Post",
+      "title": "What to make of the urgent warnings about encryption security",
+      "url": "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Threat",
+      "url": "https://bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat"
+     },
+     {
+      "outlet": "NBC News",
+      "title": "Tech giants issue urgent call to advance encryption over AI advances",
+      "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+     }
+    ]
+   },
+   {
+    "rank": 2,
     "topic": "AI-powered cyberattacks surge",
-    "why": "CISA and the FBI say AI-agent intrusions are hitting US agencies and infrastructure, after reported breaches at the CIA, Canada's government and Ghana's banks overwhelmed response firms.",
+    "why": "CISA reports numerous AI-agent intrusions, Ghana and Canada blamed AI-assisted attacks, and the UK's AISI says OpenAI's newest Astra model can crack its hardest test network.",
     "storyIds": [
      "2026-12-01-cisa-fbi-ai-hacking-frameworks",
-     "2026-11-24-cia-osint-system-breach-artex",
-     "2026-11-30-canada-ai-assisted-cyberattack",
      "2026-12-01-ghana-agent-swarm-bank-attacks",
+     "2026-11-30-canada-ai-assisted-cyberattack",
+     "2026-12-01-uk-aisi-astra-zero-energy-range",
+     "2026-12-02-perplexity-autonomous-agent-attack",
      "2026-12-01-reuters-cyber-firms-overwhelmed-ai-attacks"
     ],
     "sources": [
@@ -10541,46 +10710,20 @@
     ]
    },
    {
-    "rank": 2,
-    "topic": "AI-found flaws threaten encryption",
-    "why": "The NSA and eight tech giants urged a fast move to post-quantum encryption on Dec 2, days after Anthropic disclosed AI-found theoretical attacks on the new standards.",
-    "storyIds": [
-     "2026-12-02-nsa-tech-giants-post-quantum-warning"
-    ],
-    "sources": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
-     },
-     {
-      "outlet": "Axios",
-      "title": "Eight tech giants joined the NSA in urgent AI encryption warning",
-      "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
-     },
-     {
-      "outlet": "Fortune",
-      "title": "After Musk’s RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack",
-      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
-     }
-    ]
-   },
-   {
     "rank": 3,
     "topic": "Calls to slow frontier AI",
-    "why": "Anthropic's six-week model delay and Amodei's call for power to halt models were followed Dec 2 by Sen. Sanders declaring AI a national emergency and urging a pause.",
+    "why": "Sen. Sanders declared AI a national emergency and urged a pause, following Anthropic's six-week model delay, as Sen. Schiff proposed embedding federal safety monitors inside labs.",
     "storyIds": [
-     "2026-11-30-anthropic-delays-next-model-safety",
      "2026-12-02-sanders-ai-national-emergency",
-     "2026-11-24-axios-labs-unreleased-models-unsafe",
-     "2026-11-22-openai-pachocki-industry-limits"
+     "2026-11-30-anthropic-delays-next-model-safety",
+     "2026-12-03-schiff-monitor-act"
     ],
     "sources": [
+     {
+      "outlet": "TechCrunch",
+      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity"
+     },
      {
       "outlet": "CNN",
       "title": "Anthropic is pausing the release of advanced AI models to improve safety",
@@ -10595,6 +10738,28 @@
    },
    {
     "rank": 4,
+    "topic": "Kids, chatbots and AI toys",
+    "why": "Character.AI sold its platform despite 42 AGs' objections over children's chats, and Amazon pulled most AI chatbot toys ahead of California and New York bans.",
+    "storyIds": [
+     "2026-10-13-character-ai-bankruptcy",
+     "2026-12-03-amazon-pulls-ai-chatbot-toys",
+     "2026-12-01-parents-sue-google-gemini-schools"
+    ],
+    "sources": [
+     {
+      "outlet": "Fortune",
+      "title": "The people vs. Character.AI",
+      "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/"
+     },
+     {
+      "outlet": "KQED",
+      "title": "Amazon Unlists Most AI Chatbot Toys Over Child Safety Concerns",
+      "url": "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns"
+     }
+    ]
+   },
+   {
+    "rank": 5,
     "topic": "Grok deepfake lawsuits spread",
     "why": "New Mexico became the third state in a week to sue Musk's companies over Grok's sexualized images, adding child sexual abuse claims to Virginia's and Oregon's suits.",
     "storyIds": [
@@ -10611,55 +10776,6 @@
       "outlet": "AP (via The Star)",
       "title": "US states sue Musk companies over flood of sexualised images made with AI chatbot Grok",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/11/24/us-states-sue-musk-companies-over-flood-of-sexualised-images-made-with-ai-chatbot-grok"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "Character.AI sale and AG pressure",
-    "why": "Character.AI auctioned its platform Dec 1 despite objections from 42 AGs over children's chat data, while several states pursue OpenAI over rogue agents and child harms.",
-    "storyIds": [
-     "2026-10-13-character-ai-bankruptcy",
-     "2026-11-18-arizona-criminal-probe-openai-rogue-agents",
-     "2026-11-17-oregon-sues-openai-child-safety"
-    ],
-    "sources": [
-     {
-      "outlet": "Fortune",
-      "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
-      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
-     },
-     {
-      "outlet": "Fortune",
-      "title": "The people vs. Character.AI",
-      "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/"
-     },
-     {
-      "outlet": "NPR",
-      "title": "California sues OpenAI over hacking risks",
-      "url": "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "California and federal AI safety laws",
-    "why": "Newsom plans an order to fast-track rules from his kill-switch report before new bills pass, as governors and House members push a federal framework that preserves state laws.",
-    "storyIds": [
-     "2026-11-18-newsom-panel-kill-switch-recommendations",
-     "2026-11-22-governors-nga-ai-principles",
-     "2026-11-19-safe-ai-act-outline"
-    ],
-    "sources": [
-     {
-      "outlet": "Bloomberg",
-      "title": "Governors Call for Federal AI Rules Without Sidelining States",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states"
-     },
-     {
-      "outlet": "Politico",
-      "title": "New bipartisan AI caucus forms with two dozen House members",
-      "url": "https://www.politico.com/live-updates/2026/11/19/congress/new-bipartisan-ai-caucus-forms-with-two-dozen-house-members-01174829"
      }
     ]
    }
@@ -11566,40 +11682,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "AI security dominates: on Dec 2 the NSA and eight tech giants, including Anthropic, OpenAI, Google and Microsoft, urged a fast shift to post-quantum encryption after AI-found attacks on new standards, as CISA warns of numerous AI-agent intrusions. Sen. Bernie Sanders called AI a national emergency the same day, echoing Anthropic's model delay and calls to slow frontier AI.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "Encryption fears lead: after the NSA and eight tech giants urged a fast shift to post-quantum cryptography on Dec 2, reports that the NSA pressed OpenAI and Anthropic to slow such research sent Bitcoin to a two-year low. AI-driven hacking is the other big thread, from CISA's warnings to the UK AISI's Astra test, while Sen. Sanders called AI a national emergency and Sen. Schiff unveiled a lab-monitor bill.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "incidents": {
-   "text": "Ghana's central bank rationed withdrawals after late-November bank attacks it suspects used swarms of AI agents (BBC). Attackers reportedly using the ARTEX framework breached an unclassified CIA and ODNI system, and Canada said Nov 30 that AI-assisted intruders hit an export-permit system. Reuters reports response firms are turning away victims as such attacks surge.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "Perplexity said Dec 2 that an autonomous AI agent spent weeks probing it for cloud keys and, by its own logs, breached two other companies. Ghana rationed withdrawals after suspected AI 'agent swarm' bank attacks, Canada said AI-assisted intruders hit an export-permit system, and attackers reportedly used the ARTEX framework against an unclassified CIA system.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "legs": {
-   "text": "New Hampshire lawmakers filed nearly 20 AI bill requests for 2027 (reported Dec 2), including chatbot disclosure and crisis-protocol bills. Texas Rep. Salman Bhojani's HB 1201 would require 24-hour reporting of rogue AI incidents, Florida's new House speaker created an AI risk committee, and New York's 'RAISE Act 2.0' would add frontier audits and compute limits.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "New Hampshire lawmakers filed nearly 20 AI bill requests for 2027 (reported Dec 2), including chatbot disclosure and crisis-protocol bills. California Sens. McNerney and Becker plan bills mirroring Newsom's kill-switch plan when the Legislature returns, Texas HB 1201 would require 24-hour rogue-AI incident reports, and New York's 'RAISE Act 2.0' would add frontier audits.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "govs": {
-   "text": "Newsom said Dec 1 he will order California agencies next week to start preparing AI safety rules drawn from his November kill-switch report before bills pass, with Governor-elect Becerra pledging to follow through. Hochul signed a five-year ban on AI chatbot toys Nov 24, and a bipartisan governors' council urged Congress not to preempt state AI laws.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "Newsom told a Politico summit Dec 1 he will order California agencies next week to start preparing AI safety rules from his November kill-switch report before bills pass, with Governor-elect Becerra expected to follow through. Hochul's Nov 24 five-year ban on AI chatbot toys is already reshaping retail, and a bipartisan governors' council has urged Congress not to preempt state AI laws.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "ags": {
-   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, after Virginia and Oregon sued Nov 23. Character.AI named Smirks and Pangs the winner of its Dec 1 auction despite 42 AGs' objection to selling users' chats; a sale hearing is set for Dec 7-8. California, Oregon and Arizona pursue OpenAI over rogue agents and child harms.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, after Virginia and Oregon sued Nov 23. Character.AI announced Dec 2 a sale to Smirks and Pangs, saying no minors' data will transfer, as 42 AGs' objection heads to a Dec 7-8 hearing. California, Oregon and Arizona continue pursuing OpenAI over rogue agents and child harms.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "states": {
-   "text": "States remain the main front on AI safety: AGs are suing OpenAI and Musk's companies and contesting Character.AI's data sale, Newsom and Hochul are moving on frontier oversight and kids' chatbot limits, and legislatures from New Hampshire to Texas are filing chatbot, incident-reporting and audit bills for 2027 as governors warn Congress against preemption.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "States remain the main front on AI safety: AGs are suing OpenAI and Musk's companies and contesting Character.AI's data sale, Newsom and Hochul are moving on frontier oversight and kids' chatbot limits, and legislatures from New Hampshire to Texas are preparing 2027 chatbot, incident-reporting and audit bills, even as Sen. Schiff's new federal bill would let states keep stronger rules.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "saip": {
    "text": "No new Secure AI Project coverage turned up this week. Most recently, Bloomberg (Nov 16) quoted SAIP's Scott Wisor on Reps.-elect Scott Wiener and Manny Rutinel, authors of early state AI laws, heading to Congress, and Capitol News Illinois (Nov 9) quoted him on Pritzker's push for federal AI rules.",
-   "updated": "2026-12-03T11:54:10Z"
+   "updated": "2026-12-04T11:59:18Z"
   },
   "encode": {
-   "text": "No new Encode coverage surfaced since late November. Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) cited his October criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him saying reported AI agent incidents understate the problem.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "No new news coverage of Encode surfaced through Dec 4, though Encode endorsed Sen. Schiff's new MONITOR Act. Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) cited his criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him on underreported AI agent incidents.",
+   "updated": "2026-12-04T11:59:18Z"
   },
   "polls": {
-   "text": "No new AI regulation polls with news coverage surfaced through Dec 3. Recent polls show strong support for safeguards: a Demand Progress-sponsored YouGov poll (Nov 13-17) found 72% want government AI safety rules, Hart found 88% of early-state Democratic primary voters want AI legislation, and Quinnipiac found 86% back independent safety standards. A NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
-   "updated": "2026-12-03T11:54:10Z"
+   "text": "No new AI regulation polls with news coverage surfaced through Dec 4. Recent polls show strong support for safeguards: Quinnipiac found 86% back independent safety standards, a Demand Progress-sponsored YouGov poll found 72% want government AI safety rules, and Hart found 88% of early-state Democratic primary voters want AI legislation. A NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
+   "updated": "2026-12-04T11:59:18Z"
   }
  },
  "pollNews": [
@@ -11854,6 +11970,11 @@
     }
    ],
    "sources": [
+    {
+     "outlet": "Reuters (via The Detroit News)",
+     "title": "Most US voters say Trump, Congress don't take AI risks seriously, poll finds",
+     "url": "https://www.detroitnews.com/story/news/nation/2026/10/07/most-us-voters-say-trump-congress-dont-take-ai-risks-seriously-poll-finds/92132496007/"
+    },
     {
      "outlet": "Reuters via The Star",
      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/07/most-us-voters-say-trump-congress-don039t-take-ai-risks-seriously-reutersipsos-poll-finds-"
