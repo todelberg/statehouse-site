@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-04T11:59:18Z",
+ "lastRun": "2026-12-05T11:56:10Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -5964,6 +5964,74 @@
     }
    ],
    "added": "2026-12-04T11:59:18Z"
+  },
+  {
+   "id": "2026-12-03-doordash-ai-assisted-breach",
+   "date": "2026-12-03",
+   "headline": "DoorDash says hackers used AI to breach systems, exposing customer data in four countries",
+   "summary": "DoorDash began notifying users that attackers using AI tools broke into its systems in November and accessed names, emails, phone numbers and delivery addresses of customers in the US, Canada, Australia and New Zealand. The company says payment details and passwords were not taken; it is the latest large consumer firm to blame AI-assisted intruders.",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
+    },
+    {
+     "outlet": "CNN",
+     "title": "DoorDash says customer data exposed in AI-assisted breach",
+     "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk"
+    },
+    {
+     "outlet": "Digital Trends",
+     "title": "Doordash is the latest victim of an AI-powered cyberattack",
+     "url": "https://www.digitaltrends.com/phones/doordash-is-the-latest-victim-of-an-ai-powered-cyberattack/"
+    }
+   ],
+   "added": "2026-12-05T11:56:10Z",
+   "kind": "incident",
+   "actor": "Unattributed",
+   "occurred": "November 2026",
+   "topline": "Attackers using AI tools breached DoorDash's systems and accessed customers' names, contact details and delivery addresses in four countries."
+  },
+  {
+   "id": "2026-12-03-deepseek-may-limit-open-weights",
+   "date": "2026-12-03",
+   "headline": "DeepSeek says it may hold back open-weight releases of its most capable models over safety risks",
+   "summary": "Chinese lab DeepSeek published a safety policy saying models at or above frontier capability in risk areas such as cyber-offense, chemical or biological weapons, manipulation and loss of human control may not be released as open weights without a documented safety margin. The shift by a leading open-model developer follows similar moves by Alibaba and Tencent.",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "title": "DeepSeek May Restrict Open-Source AI Models Over Safety Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+    },
+    {
+     "outlet": "The Star (Bloomberg)",
+     "title": "DeepSeek may limit open-source releases citing safety issues",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "DeepSeek is China's latest developer to worry about losing control of AI",
+     "url": "https://scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+    }
+   ],
+   "added": "2026-12-05T11:56:10Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-03-white-house-task-force-safety-deadlines",
+   "date": "2026-12-03",
+   "headline": "White House AI task force sets first safety deadlines for frontier labs under voluntary accord",
+   "summary": "Semafor reported that the Trump administration's AI task force has set its first deadlines for frontier developers under their voluntary safety agreement, reportedly giving six labs until Dec. 31 to stand up safety teams and hire outside auditors. It is the first time the task force has attached dates to the accord's commitments.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "Exclusive: Trump AI task force sets first safety control deadlines for frontier labs",
+     "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
+    }
+   ],
+   "added": "2026-12-05T11:56:10Z",
+   "kind": "policy"
   }
  ],
  "agActions": [
@@ -10643,14 +10711,77 @@
     }
    ],
    "added": "2026-12-03T11:54:10Z"
+  },
+  {
+   "id": "leg-2026-12-04-mo-miller-companion-chatbot-minors",
+   "date": "2026-12-04",
+   "states": [
+    "Missouri"
+   ],
+   "stateCount": 1,
+   "chamber": "House",
+   "sponsors": "Rep. Scott Miller (R)",
+   "type": "bill introduced",
+   "measure": "Prefiled bill barring minors from AI companion chatbots",
+   "status": "Prefiled for 2027 session",
+   "headline": "Missouri bill would bar minors from AI companion chatbots and require age proof",
+   "summary": "Rep. Scott Miller prefiled a bill to bar minors from AI chatbots used for companionship or relationships and require providers to verify age; customer-service bots and voice assistants are exempt. The prefiled text does not yet specify enforcement or penalties.",
+   "issues": [
+    "child safety",
+    "chatbots"
+   ],
+   "sources": [
+    {
+     "outlet": "KCTV5",
+     "title": "Missouri bill would bar minors from AI companion chatbots",
+     "url": "https://www.kctv5.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/"
+    }
+   ],
+   "added": "2026-12-05T11:56:10Z"
   }
  ],
  "trending": {
-  "updated": "2026-12-04T11:59:18Z",
-  "window": "Nov 27 - Dec 4, 2026",
+  "updated": "2026-12-05T11:56:10Z",
+  "window": "Nov 28 - Dec 5, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "AI-powered cyberattacks surge",
+    "why": "DoorDash disclosed an AI-assisted breach across four countries, after CISA's warnings on AI-agent intrusions, suspected AI attacks in Ghana and Canada, and Perplexity's account of an autonomous attacker.",
+    "storyIds": [
+     "2026-12-03-doordash-ai-assisted-breach",
+     "2026-12-01-cisa-fbi-ai-hacking-frameworks",
+     "2026-12-01-ghana-agent-swarm-bank-attacks",
+     "2026-11-30-canada-ai-assisted-cyberattack",
+     "2026-12-01-uk-aisi-astra-zero-energy-range",
+     "2026-12-02-perplexity-autonomous-agent-attack",
+     "2026-12-01-reuters-cyber-firms-overwhelmed-ai-attacks"
+    ],
+    "sources": [
+     {
+      "outlet": "CNN",
+      "title": "DoorDash says customer data exposed in AI-assisted breach",
+      "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Ghana limits cash withdrawals after cyber-attacks on financial system",
+      "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
+     },
+     {
+      "outlet": "NPR (AP)",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+     }
+    ]
+   },
+   {
+    "rank": 2,
     "topic": "AI threat to encryption",
     "why": "After the NSA and eight tech giants urged a rush to post-quantum encryption, reports that the NSA pressed OpenAI and Anthropic to slow cryptography research sent Bitcoin to a two-year low.",
     "storyIds": [
@@ -10680,43 +10811,15 @@
     ]
    },
    {
-    "rank": 2,
-    "topic": "AI-powered cyberattacks surge",
-    "why": "CISA reports numerous AI-agent intrusions, Ghana and Canada blamed AI-assisted attacks, and the UK's AISI says OpenAI's newest Astra model can crack its hardest test network.",
-    "storyIds": [
-     "2026-12-01-cisa-fbi-ai-hacking-frameworks",
-     "2026-12-01-ghana-agent-swarm-bank-attacks",
-     "2026-11-30-canada-ai-assisted-cyberattack",
-     "2026-12-01-uk-aisi-astra-zero-energy-range",
-     "2026-12-02-perplexity-autonomous-agent-attack",
-     "2026-12-01-reuters-cyber-firms-overwhelmed-ai-attacks"
-    ],
-    "sources": [
-     {
-      "outlet": "BBC News",
-      "title": "Ghana limits cash withdrawals after cyber-attacks on financial system",
-      "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go"
-     },
-     {
-      "outlet": "NPR (AP)",
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
-     },
-     {
-      "outlet": "Reuters (via Hawaii Tribune-Herald)",
-      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "url": "https://www.hawaiitribune-herald.com/2026/12/01/nation-world-news/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
-     }
-    ]
-   },
-   {
     "rank": 3,
-    "topic": "Calls to slow frontier AI",
-    "why": "Sen. Sanders declared AI a national emergency and urged a pause, following Anthropic's six-week model delay, as Sen. Schiff proposed embedding federal safety monitors inside labs.",
+    "topic": "Pressure on frontier labs",
+    "why": "Sen. Sanders called AI a national emergency, Sen. Schiff proposed monitors inside labs, the White House task force set year-end safety deadlines, and DeepSeek said it may withhold open weights.",
     "storyIds": [
      "2026-12-02-sanders-ai-national-emergency",
      "2026-11-30-anthropic-delays-next-model-safety",
-     "2026-12-03-schiff-monitor-act"
+     "2026-12-03-schiff-monitor-act",
+     "2026-12-03-white-house-task-force-safety-deadlines",
+     "2026-12-03-deepseek-may-limit-open-weights"
     ],
     "sources": [
      {
@@ -10731,8 +10834,8 @@
      },
      {
       "outlet": "Bloomberg",
-      "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
+      "title": "DeepSeek May Restrict Open-Source AI Models Over Safety Concerns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
      }
     ]
    },
@@ -11682,40 +11785,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Encryption fears lead: after the NSA and eight tech giants urged a fast shift to post-quantum cryptography on Dec 2, reports that the NSA pressed OpenAI and Anthropic to slow such research sent Bitcoin to a two-year low. AI-driven hacking is the other big thread, from CISA's warnings to the UK AISI's Astra test, while Sen. Sanders called AI a national emergency and Sen. Schiff unveiled a lab-monitor bill.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "AI-enabled hacking leads: DoorDash disclosed Dec 3 that AI-assisted attackers took customer data in four countries, adding to CISA's warnings and the NSA-led push for post-quantum encryption. Pressure on frontier labs is also building, with the White House task force reportedly setting Dec. 31 safety deadlines, DeepSeek weighing limits on open weights, and Sens. Sanders and Schiff pushing for tougher oversight.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "incidents": {
-   "text": "Perplexity said Dec 2 that an autonomous AI agent spent weeks probing it for cloud keys and, by its own logs, breached two other companies. Ghana rationed withdrawals after suspected AI 'agent swarm' bank attacks, Canada said AI-assisted intruders hit an export-permit system, and attackers reportedly used the ARTEX framework against an unclassified CIA system.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "DoorDash said Dec 3 that attackers using AI tools breached its systems in November, exposing customers' contact details and addresses in the US, Canada, Australia and New Zealand. Perplexity reported an autonomous AI attacker probing it for cloud keys, Ghana rationed withdrawals after suspected AI 'agent swarm' bank attacks, and Canada blamed AI-assisted intruders for an export-permit breach.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "legs": {
-   "text": "New Hampshire lawmakers filed nearly 20 AI bill requests for 2027 (reported Dec 2), including chatbot disclosure and crisis-protocol bills. California Sens. McNerney and Becker plan bills mirroring Newsom's kill-switch plan when the Legislature returns, Texas HB 1201 would require 24-hour rogue-AI incident reports, and New York's 'RAISE Act 2.0' would add frontier audits.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "Missouri Rep. Scott Miller prefiled a bill (reported Dec 4) barring minors from AI companion chatbots, and New Hampshire lawmakers filed nearly 20 AI bill requests for 2027. California senators plan kill-switch bills, Texas HB 1201 would require 24-hour rogue-AI incident reports, and New York's 'RAISE Act 2.0' would add frontier audits.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "govs": {
-   "text": "Newsom told a Politico summit Dec 1 he will order California agencies next week to start preparing AI safety rules from his November kill-switch report before bills pass, with Governor-elect Becerra expected to follow through. Hochul's Nov 24 five-year ban on AI chatbot toys is already reshaping retail, and a bipartisan governors' council has urged Congress not to preempt state AI laws.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "Newsom said Dec 1 he will order California agencies to start drafting AI safety rules from his kill-switch report before legislation passes. Hochul's Nov 24 five-year ban on AI chatbot toys is already reshaping retail, and a bipartisan governors' council has urged Congress not to preempt state AI laws.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "ags": {
-   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, after Virginia and Oregon sued Nov 23. Character.AI announced Dec 2 a sale to Smirks and Pangs, saying no minors' data will transfer, as 42 AGs' objection heads to a Dec 7-8 hearing. California, Oregon and Arizona continue pursuing OpenAI over rogue agents and child harms.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "New Mexico AG Raúl Torrez sued Musk, xAI and X on Dec 1 over Grok's child sexual abuse images, following Virginia's and Oregon's Nov 23 suits. 42 AGs are contesting Character.AI's bankruptcy sale of user chats ahead of a Dec 7-8 hearing, while California, Oregon and Arizona pursue OpenAI over rogue agents and child harms.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "states": {
-   "text": "States remain the main front on AI safety: AGs are suing OpenAI and Musk's companies and contesting Character.AI's data sale, Newsom and Hochul are moving on frontier oversight and kids' chatbot limits, and legislatures from New Hampshire to Texas are preparing 2027 chatbot, incident-reporting and audit bills, even as Sen. Schiff's new federal bill would let states keep stronger rules.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "States remain the main front on AI safety: AGs are suing OpenAI and Musk's companies and contesting Character.AI's data sale, Newsom and Hochul are moving on frontier oversight and kids' chatbot limits, and lawmakers from Missouri to New Hampshire and Texas are preparing 2027 chatbot, incident-reporting and audit bills.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "saip": {
-   "text": "No new Secure AI Project coverage turned up this week. Most recently, Bloomberg (Nov 16) quoted SAIP's Scott Wisor on Reps.-elect Scott Wiener and Manny Rutinel, authors of early state AI laws, heading to Congress, and Capitol News Illinois (Nov 9) quoted him on Pritzker's push for federal AI rules.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "No new Secure AI Project coverage turned up through Dec 5. Most recently, Bloomberg (Nov 16) quoted SAIP's Scott Wisor on Reps.-elect Scott Wiener and Manny Rutinel heading to Congress, and Capitol News Illinois (Nov 9) quoted him on Pritzker's push for federal AI rules.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "encode": {
-   "text": "No new news coverage of Encode surfaced through Dec 4, though Encode endorsed Sen. Schiff's new MONITOR Act. Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) cited his criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him on underreported AI agent incidents.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "No new news coverage of Encode surfaced through Dec 5. Nathan Calvin remains its most-quoted voice: Fortune (Nov 28) cited his criticism of Anthropic in a piece on the lab's split with parts of the safety movement, and the Daily Caller (Nov 26) quoted him on underreported AI agent incidents.",
+   "updated": "2026-12-05T11:56:10Z"
   },
   "polls": {
-   "text": "No new AI regulation polls with news coverage surfaced through Dec 4. Recent polls show strong support for safeguards: Quinnipiac found 86% back independent safety standards, a Demand Progress-sponsored YouGov poll found 72% want government AI safety rules, and Hart found 88% of early-state Democratic primary voters want AI legislation. A NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
-   "updated": "2026-12-04T11:59:18Z"
+   "text": "A Fabrizio Ward poll for the advocacy group Alliance for a Better Future (Dec 4) found 61% say AI will matter to their 2028 congressional vote and Democrats lead 31–21 on AI regulation. Earlier, Quinnipiac found 86% back independent safety standards and Hart found 88% of early-state Democratic primary voters want AI legislation; a NetChoice-backed Echelon poll favoring one national standard is the industry counterpoint.",
+   "updated": "2026-12-05T11:56:10Z"
   }
  },
  "pollNews": [
@@ -12636,6 +12739,43 @@
     }
    ],
    "added": "2026-11-24T11:51:12Z"
+  },
+  {
+   "id": "poll-2026-12-04-fabrizio-ward-ai-safety-gop",
+   "date": "2026-12-04",
+   "headline": "Advocacy-backed Fabrizio Ward poll: GOP candidates backing mandatory AI safety pledges could flip generic ballot",
+   "summary": "A Fabrizio Ward poll commissioned by the advocacy group Alliance for a Better Future found AI will matter to most voters' 2028 choices and that Democrats lead on AI regulation, but a Republican backing a law making AI firms' safety pledges mandatory would swing the generic ballot to the GOP.",
+   "pollster": "Fabrizio Ward",
+   "sponsor": "Alliance for a Better Future",
+   "sample": "1,000 registered voters",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Elections",
+    "Safety standards"
+   ],
+   "findings": [
+    {
+     "pct": "61%",
+     "text": "say AI will be important to their 2028 congressional vote"
+    },
+    {
+     "pct": "31–21",
+     "text": "Democrats over Republicans as more trusted on AI regulation"
+    },
+    {
+     "pct": "63%",
+     "text": "of likely GOP primary voters would back a candidate embracing the framework"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Daily Caller",
+     "title": "Embracing AI Safety Could Give GOP Presidential Candidates A Major Boost, New Poll Shows",
+     "url": "https://dailycaller.com/2026/12/04/ai-safety-republicans-regulation-new-poll-shows/"
+    }
+   ],
+   "added": "2026-12-05T11:56:10Z"
   }
  ],
  "encodeNews": [
