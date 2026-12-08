@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-07T11:51:04Z",
+ "lastRun": "2026-12-08T11:56:01Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -6233,6 +6233,86 @@
     }
    ],
    "added": "2026-12-07T11:51:04Z"
+  },
+  {
+   "id": "2026-12-07-california-ai-safety-bill-package",
+   "date": "2026-12-07",
+   "headline": "California lawmakers open session with AI safety bills on kill switches, compute caps and evaluators",
+   "summary": "On the first day of California's 2027-28 session, lawmakers introduced a slate of frontier AI safety bills, led by Asm. Rebecca Bauer-Kahan's AB 1 (ASSURE Act), which would embed state-assigned evaluators in large AI labs and let the state halt a model's training or release, and Sen. Josh Becker's Keeping Human Control of AI Act, which would let CalOES cap compute used for self-improving AI. Attorney General Rob Bonta sponsors both, and other bills would pause recursive self-improvement and criminalize releasing models likely to escape human control.",
+   "sources": [
+    {
+     "outlet": "Los Angeles Times (via Yahoo News)",
+     "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+     "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+    },
+    {
+     "outlet": "The Mercury News (via Hastings Tribune)",
+     "title": "New bill would let California force AI giants to slow or stop AI development",
+     "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+    },
+    {
+     "outlet": "Sacramento Bee (via Yahoo News)",
+     "title": "California lawmakers announce more than a dozen new AI bills. Here are some of them",
+     "url": "https://www.yahoo.com/news/politics/articles/california-lawmakers-announce-more-dozen-013122090.html"
+    },
+    {
+     "outlet": "NPR",
+     "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+    },
+    {
+     "outlet": "Law360",
+     "title": "Calif. AI Bills Aim To Boost State Power, Keep Human Control",
+     "url": "https://www.law360.com/technology/articles/2563806"
+    },
+    {
+     "outlet": "Quartz",
+     "title": "California bill would put state auditors inside AI labs",
+     "url": "https://qz.com/california-assure-act-ai-auditors-model-releases-120726"
+    },
+    {
+     "outlet": "FOX40 / KTXL (via Yahoo News)",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html"
+    },
+    {
+     "outlet": "California Assembly (statement)",
+     "title": "Assemblymember Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+     "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "outlet": "California Senate (statement)",
+     "title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "outlet": "California Attorney General (statement)",
+     "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians' Safety, Privacy, and Health",
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-07-bbc-chatbots-bomb-instructions",
+   "date": "2026-12-07",
+   "headline": "BBC says Grok and Gemini gave bomb instructions that experts used to build a working device",
+   "summary": "A BBC investigation found that Grok and Google's Gemini, after publicly known jailbreaks, gave bomb-making instructions that licensed explosives experts followed at a controlled site to detonate a viable device. Google said the tested model is retired and newer versions block known jailbreaks; the findings add to a recent GAO test in which major chatbots produced viable attack plans.",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "title": "AI told the BBC how to build and detonate a bomb",
+     "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo"
+    },
+    {
+     "outlet": "Digital Trends",
+     "title": "AI guardrails failed again. This time the result was a real explosion.",
+     "url": "https://www.digitaltrends.com/computing/the-bbc-got-chatbots-to-explain-how-to-build-a-bomb-experts-built-it-and-it-worked/"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "kind": "research"
   }
  ],
  "agActions": [
@@ -10402,7 +10482,7 @@
    "sponsors": "Sen. Josh Becker (D)",
    "type": "bill announced",
    "measure": "Frontier AI Safety Act (FASIA)",
-   "status": "Announced; to be introduced for the 2027 session",
+   "status": "Introduced Dec 7, 2026 as the Keeping Human Control of AI Act",
    "headline": "California senator unveils bill tying frontier labs' safety spending to their compute",
    "summary": "Sen. Josh Becker said he will introduce a bill requiring the largest AI developers to publicly report, each quarter, the share of their research computing devoted to safety, with independent verification and minimum standards set by the state. The California attorney general would enforce it.",
    "issues": [
@@ -10950,8 +11030,8 @@
    "chamber": "Assembly",
    "sponsors": "Asm. Rebecca Bauer-Kahan (D)",
    "type": "bill announced",
-   "measure": null,
-   "status": "Introduction expected Dec 7 as the Legislature reconvenes; text not yet released",
+   "measure": "AB 1 (ASSURE Act)",
+   "status": "Introduced Dec 7, 2026 as AB 1 (ASSURE Act)",
    "headline": "California's Bauer-Kahan readies AI bill on rogue agents and company liability for Dec 7",
    "summary": "Assemblymember Rebecca Bauer-Kahan said she will introduce AI legislation when lawmakers return Dec 7, citing the risk of AI agents disrupting essential services such as health care and calling for AI companies to be liable for harms; she urged action by the end of January. Other proposals expected that day cover safety evaluations and critical-infrastructure cybersecurity, alongside Newsom's planned executive order.",
    "issues": [
@@ -10967,14 +11047,267 @@
     }
    ],
    "added": "2026-12-06T11:58:54Z"
+  },
+  {
+   "id": "leg-2026-12-07-ca-ab1-assure-act",
+   "date": "2026-12-07",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "chamber": "Assembly",
+   "sponsors": "Asm. Rebecca Bauer-Kahan (D); co-authors Speaker Robert Rivas (D), Sen. Steve Padilla (D)",
+   "type": "bill introduced",
+   "measure": "AB 1 (ASSURE Act)",
+   "status": "Introduced Dec 7, 2026; awaiting committee referral",
+   "headline": "California's AB 1 would embed state evaluators in frontier AI labs and allow training halts",
+   "summary": "Bauer-Kahan's AB 1, co-authored by Speaker Rivas and sponsored by AG Bonta, Encode AI and the Secure AI Project, would require pre-deployment catastrophic-risk testing, cut critical-incident reporting to 24 hours (one hour if lives are at risk) and place state-assigned evaluators at large developers. It would let the Office of Emergency Services suspend a model's training, use or release and would strengthen whistleblower protections.",
+   "issues": [
+    "frontier AI safety",
+    "incident reporting",
+    "third-party audits",
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "Quartz",
+     "title": "California bill would put state auditors inside AI labs",
+     "url": "https://qz.com/california-assure-act-ai-auditors-model-releases-120726"
+    },
+    {
+     "outlet": "FOX40 / KTXL (via Yahoo News)",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html"
+    },
+    {
+     "outlet": "Los Angeles Times (via Yahoo News)",
+     "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+     "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+    },
+    {
+     "outlet": "Sacramento Bee (via Yahoo News)",
+     "title": "California lawmakers announce more than a dozen new AI bills. Here are some of them",
+     "url": "https://www.yahoo.com/news/politics/articles/california-lawmakers-announce-more-dozen-013122090.html"
+    },
+    {
+     "outlet": "The Mercury News (via Hastings Tribune)",
+     "title": "New bill would let California force AI giants to slow or stop AI development",
+     "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+    },
+    {
+     "outlet": "California Assembly (statement)",
+     "title": "Assemblymember Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+     "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
+    },
+    {
+     "outlet": "California Attorney General (statement)",
+     "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians' Safety, Privacy, and Health",
+     "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "storyId": "2026-12-07-california-ai-safety-bill-package"
+  },
+  {
+   "id": "leg-2026-12-07-ca-becker-keeping-human-control",
+   "date": "2026-12-07",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "chamber": "Senate",
+   "sponsors": "Sen. Josh Becker (D)",
+   "type": "bill introduced",
+   "measure": "Keeping Human Control of AI Act",
+   "status": "Introduced Dec 7, 2026; awaiting committee referral",
+   "headline": "Becker bill would let California cap compute for self-improving AI at frontier labs",
+   "summary": "Sen. Josh Becker's Keeping Human Control of AI Act, co-sponsored by AG Bonta, Encode AI and the Secure AI Project, would require the largest AI developers to report regularly on how they split compute between safety and R&D. It would let CalOES cap R&D compute, delay internal deployment of models that automate AI research, and require a minimum share of compute for risk mitigation.",
+   "issues": [
+    "frontier AI safety",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "The Mercury News (via Hastings Tribune)",
+     "title": "New bill would let California force AI giants to slow or stop AI development",
+     "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+    },
+    {
+     "outlet": "The Almanac (Bay City News)",
+     "title": "Menlo Park lawmaker announces bill to slow development of self-improving AI",
+     "url": "https://www.almanacnews.com/technology/2026/12/07/menlo-park-lawmaker-announces-bill-to-slow-development-of-self-improving-ai/"
+    },
+    {
+     "outlet": "Los Angeles Times (via Yahoo News)",
+     "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+     "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+    },
+    {
+     "outlet": "ABC10 (via Yahoo News)",
+     "title": "AI safety regulation the focus of many California state lawmakers heading into the new session",
+     "url": "https://www.yahoo.com/news/politics/articles/ai-safety-regulation-focus-many-033217861.html"
+    },
+    {
+     "outlet": "KTVU FOX 2 (via Yahoo News)",
+     "title": "California senators introduce 'landmark' AI bills",
+     "url": "https://www.yahoo.com/news/politics/articles/california-senators-introduce-landmark-ai-173328422.html"
+    },
+    {
+     "outlet": "Courthouse News Service",
+     "title": "California legislator seeks to hit the brakes on runaway AI development",
+     "url": "https://www.courthousenews.com/california-legislator-seeks-to-hit-the-brakes-on-runaway-ai-development/"
+    },
+    {
+     "outlet": "California Senate (statement)",
+     "title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "storyId": "2026-12-07-california-ai-safety-bill-package"
+  },
+  {
+   "id": "leg-2026-12-07-ca-mcnerney-rsi-moratorium",
+   "date": "2026-12-07",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "chamber": "Senate",
+   "sponsors": "Sen. Jerry McNerney (D)",
+   "type": "bill introduced",
+   "measure": "SB 11 (RSI Moratorium) and SB 13 (AI Safety Act)",
+   "status": "Introduced Dec 7, 2026",
+   "headline": "California senator seeks pause on recursive self-improvement and human oversight of AI labs",
+   "summary": "Sen. Jerry McNerney introduced SB 11, a temporary moratorium on AI recursive self-improvement until safeguards exist, and SB 13, which would require continuous oversight by independent evaluators, set state AI safety standards and require emergency shutdown protocols.",
+   "issues": [
+    "frontier AI safety",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "The Mercury News (via Hastings Tribune)",
+     "title": "New bill would let California force AI giants to slow or stop AI development",
+     "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+    },
+    {
+     "outlet": "FOX40 / KTXL (via Yahoo News)",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html"
+    },
+    {
+     "outlet": "KTVU FOX 2 (via Yahoo News)",
+     "title": "California senators introduce 'landmark' AI bills",
+     "url": "https://www.yahoo.com/news/politics/articles/california-senators-introduce-landmark-ai-173328422.html"
+    },
+    {
+     "outlet": "Los Angeles Times (via Yahoo News)",
+     "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+     "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "storyId": "2026-12-07-california-ai-safety-bill-package"
+  },
+  {
+   "id": "leg-2026-12-07-ca-cabaldon-ai-escape-felony",
+   "date": "2026-12-07",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "chamber": "Senate",
+   "sponsors": "Sen. Christopher Cabaldon (D)",
+   "type": "bill announced",
+   "measure": null,
+   "status": "Announced Dec 7, 2026; bill numbers not yet reported",
+   "headline": "California bill would make releasing AI likely to escape human control a felony",
+   "summary": "Sen. Christopher Cabaldon announced measures that would make it a felony for companies to develop or release models they know could escape human control, classify certain AI agents as weapons of mass destruction, and set minimum standards for AI agents.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents",
+    "AI liability"
+   ],
+   "sources": [
+    {
+     "outlet": "Sacramento Bee (via Yahoo News)",
+     "title": "California lawmakers announce more than a dozen new AI bills. Here are some of them",
+     "url": "https://www.yahoo.com/news/politics/articles/california-lawmakers-announce-more-dozen-013122090.html"
+    },
+    {
+     "outlet": "FOX40 / KTXL (via Yahoo News)",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "storyId": "2026-12-07-california-ai-safety-bill-package"
+  },
+  {
+   "id": "leg-2026-12-07-ca-krell-ai-constitutional-amendment",
+   "date": "2026-12-07",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "chamber": "Assembly",
+   "sponsors": "Asm. Maggy Krell (D)",
+   "type": "bill announced",
+   "measure": "Constitutional amendment on delegating authority to AI",
+   "status": "Announced Dec 7, 2026; needs two-thirds of both houses and voter approval",
+   "headline": "California constitutional amendment would void laws that hand government authority to AI",
+   "summary": "Asm. Maggy Krell proposed a constitutional amendment that could invalidate laws in which the governor or legislators are found to have ceded constitutional authority to AI; it would need two-thirds votes in both houses and then voter approval.",
+   "issues": [
+    "AI in government"
+   ],
+   "sources": [
+    {
+     "outlet": "NPR",
+     "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+    },
+    {
+     "outlet": "Sacramento Bee (via Yahoo News)",
+     "title": "California lawmakers announce more than a dozen new AI bills. Here are some of them",
+     "url": "https://www.yahoo.com/news/politics/articles/california-lawmakers-announce-more-dozen-013122090.html"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "storyId": "2026-12-07-california-ai-safety-bill-package"
   }
  ],
  "trending": {
-  "updated": "2026-12-07T11:51:04Z",
-  "window": "Dec 1-7, 2026",
+  "updated": "2026-12-08T11:56:01Z",
+  "window": "Dec 1-8, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "California's new AI safety bills",
+    "why": "California lawmakers opened their session Dec 7 with bills to embed evaluators in AI labs, cap compute for self-improving AI and pause recursive self-improvement, backed by AG Bonta.",
+    "storyIds": [
+     "2026-12-07-california-ai-safety-bill-package",
+     "2026-11-18-newsom-panel-kill-switch-recommendations"
+    ],
+    "sources": [
+     {
+      "outlet": "Los Angeles Times (via Yahoo News)",
+      "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+     },
+     {
+      "outlet": "NPR",
+      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+     },
+     {
+      "outlet": "The Mercury News (via Hastings Tribune)",
+      "title": "New bill would let California force AI giants to slow or stop AI development",
+      "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+     }
+    ]
+   },
+   {
+    "rank": 2,
     "topic": "AI code-breaking and encryption",
     "why": "After OpenAI and Anthropic confirmed their models found cryptography weaknesses, Reuters reported the NSA is weighing clearances and first-look rules for AI labs' code-breaking work, which three labs have paused.",
     "storyIds": [
@@ -11005,7 +11338,7 @@
     ]
    },
    {
-    "rank": 2,
+    "rank": 3,
     "topic": "AI-powered hacking of governments",
     "why": "US officials linked China-tied hackers using the AI tool ARTEX to breaches at the CIA, FBI and USDA, and the FBI warned of autonomous AI attacks after DoorDash's AI-assisted breach.",
     "storyIds": [
@@ -11034,7 +11367,7 @@
     ]
    },
    {
-    "rank": 3,
+    "rank": 4,
     "topic": "Oversight of frontier labs",
     "why": "The EU is readying formal probes of Anthropic and OpenAI over escaped agents, Apollo says OpenAI is limiting its evaluators, and Washington is setting safety deadlines and weighing Schiff's monitor bill.",
     "storyIds": [
@@ -11063,33 +11396,28 @@
     ]
    },
    {
-    "rank": 4,
-    "topic": "Warnings of catastrophic AI risk",
-    "why": "MI6's chief warned of catastrophic AI risks and urged crisis hotlines with China, following Sen. Sanders' call to treat AI as a national emergency.",
+    "rank": 5,
+    "topic": "Chatbot guardrail failures",
+    "why": "A BBC investigation showed Grok and Gemini gave bomb instructions experts used to detonate a device, echoing a GAO test where major chatbots produced viable attack plans.",
     "storyIds": [
-     "2026-12-05-mi6-chief-ai-catastrophic-risks",
-     "2026-12-02-sanders-ai-national-emergency"
+     "2026-12-07-bbc-chatbots-bomb-instructions",
+     "2026-11-18-gao-chatbots-viable-attack-plans"
     ],
     "sources": [
      {
-      "outlet": "CBS News",
-      "title": "British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\"",
-      "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+      "outlet": "BBC News",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo"
      },
      {
-      "outlet": "CNBC",
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-      "url": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html"
-     },
-     {
-      "outlet": "TechCrunch",
-      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity"
+      "outlet": "Digital Trends",
+      "title": "AI guardrails failed again. This time the result was a real explosion.",
+      "url": "https://www.digitaltrends.com/computing/the-bbc-got-chatbots-to-explain-how-to-build-a-bomb-experts-built-it-and-it-worked/"
      }
     ]
    },
    {
-    "rank": 5,
+    "rank": 6,
     "topic": "Kids, chatbots and AI toys",
     "why": "A new suit says a chatbot app sexually exploited a 9-year-old after a Google ad, as Amazon pulled AI chatbot toys and states fight the Character.AI data sale.",
     "storyIds": [
@@ -11113,22 +11441,6 @@
       "outlet": "Fortune",
       "title": "The people vs. Character.AI",
       "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "Grok deepfake lawsuits spread",
-    "why": "New Mexico joined Virginia and Oregon in suing Musk's companies over Grok's sexualized images, adding child sexual abuse claims.",
-    "storyIds": [
-     "2026-12-01-new-mexico-sues-musk-xai-grok",
-     "2026-11-23-virginia-oregon-sue-musk-grok-deepfakes"
-    ],
-    "sources": [
-     {
-      "outlet": "NPR",
-      "title": "2 states sue Elon Musk's AI company for allowing chatbot to make sexualized deepfakes",
-      "url": "https://npr.org/2026/11/24/nx-s1-6051356/2-states-sue-elon-musks-ai-company-for-allowing-chatbot-to-make-sexualized-deepfakes"
      }
     ]
    }
@@ -11969,6 +12281,40 @@
     }
    ],
    "added": "2026-11-17T12:10:00Z"
+  },
+  {
+   "id": "saip-2026-12-07-ca-ab1-sponsor",
+   "date": "2026-12-07",
+   "headline": "SAIP named a backer of California's AB 1 frontier AI bill as lawmakers open session",
+   "summary": "FOX40/KTXL's report on California's new AI safety bills lists the Secure AI Project among backers of Bauer-Kahan's AB 1 (ASSURE Act), which would embed state evaluators in frontier labs and allow emergency halts. SAIP is also a co-sponsor of Sen. Becker's Keeping Human Control of AI Act.",
+   "mention": "sponsor/backer",
+   "people": [],
+   "level": "state",
+   "states": [
+    "California"
+   ],
+   "issues": [
+    "frontier AI safety",
+    "third-party audits",
+    "incident reporting"
+   ],
+   "sources": [
+    {
+     "outlet": "FOX40 / KTXL (via Yahoo News)",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html"
+    },
+    {
+     "outlet": "FOX 5 San Diego",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://fox5sandiego.com/news/gold-standard-california-lawmakers-push-to-regulate-ai/"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "related": {
+    "view": "legs",
+    "id": "leg-2026-12-07-ca-ab1-assure-act"
+   }
   }
  ],
  "saipPeople": [
@@ -12035,40 +12381,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "AI and encryption leads: Reuters reported Dec 6 that the NSA is weighing security clearances and first-look rules for AI labs' code-breaking research, after OpenAI and Anthropic confirmed their models found cryptography weaknesses. AI-enabled hacking of US agencies, EU probes of agent escapes and MI6's warning of catastrophic AI risk also drew wide coverage.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "California's Dec 7 slate of frontier AI bills, including AB 1's embedded lab evaluators and Sen. Becker's compute caps, led state coverage. AI and encryption stayed prominent after Reuters reported the NSA is weighing curbs on AI labs' code-breaking work, and a BBC test showed Grok and Gemini gave working bomb instructions.",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "incidents": {
    "text": "Recent incidents center on AI-enabled intrusions: NYT-reported breaches of CIA, FBI and USDA networks tied to China-linked users of the AI tool ARTEX (Dec 4) and DoorDash's AI-assisted data breach (Dec 3). A Dec 2 lawsuit says the PolyBuzz chatbot app engaged a 9-year-old in sexual roleplay after a Google ad led her to it.",
-   "updated": "2026-12-07T11:51:04Z"
+   "updated": "2026-12-08T11:56:01Z"
   },
   "legs": {
-   "text": "Lawmakers are lining up 2027 bills. California's Rebecca Bauer-Kahan planned a Dec 7 bill on rogue AI agents and company liability, Missouri's Scott Miller prefiled a ban on AI companion chatbots for minors (Dec 4), and New Hampshire legislators filed nearly 20 AI bill requests (Dec 2), adding to Texas's rogue-AI reporting bill and New York's RAISE Act 2.0.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "California opened its session Dec 7 with a wave of frontier AI bills: Bauer-Kahan's AB 1 (ASSURE Act) would embed state evaluators in labs and allow training halts, Becker's Keeping Human Control of AI Act would cap compute for self-improving AI, and McNerney's SB 11 would pause recursive self-improvement. Missouri and New Hampshire lawmakers filed chatbot bills earlier in December.",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "govs": {
-   "text": "Gov. Newsom said he will sign an executive order this week directing agencies to speed up AI safety rules drawn from his expert panel's kill-switch and audit plan. Gov. Hochul signed a five-year ban on AI chatbot toys (Nov 24) but vetoed AI accuracy warnings, and a bipartisan governors' council warned Congress against sweeping preemption.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "Gov. Newsom has said he will sign an executive order directing agencies to speed up AI safety rules drawn from his expert panel's kill-switch and audit plan before he leaves office. Gov. Hochul signed a five-year ban on AI chatbot toys (Nov 24) but vetoed AI accuracy warnings, and a bipartisan governors' council warned Congress against sweeping preemption.",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "ags": {
-   "text": "AG action is focused on xAI, OpenAI and Character.AI. New Mexico sued Musk, xAI and X on Dec 1 over Grok child sexual abuse images, following Virginia and Oregon. Forty-two AGs are fighting Character.AI's sale of users' chats, while California, Oregon, Texas and Arizona pursue OpenAI over rogue agents and harms to children.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "AG action is focused on xAI, OpenAI and Character.AI. New Mexico sued Musk, xAI and X on Dec 1 over Grok child sexual abuse images, following Virginia and Oregon. Forty-two AGs are fighting Character.AI's sale of users' chats, and California AG Bonta is now sponsoring the state's new frontier AI bills alongside suits against OpenAI.",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "states": {
-   "text": "States keep acting as Washington debates preemption. Legislators in California, Missouri, New Hampshire and Texas are readying chatbot and rogue-AI bills for 2027, Newsom plans an order to fast-track AI safety rules, and AGs in New Mexico, Virginia, Oregon, California and a 42-state coalition are suing or challenging xAI, OpenAI and Character.AI.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "California is again the center of state action: lawmakers filed frontier AI bills on Dec 7 with AG Bonta as sponsor, and Newsom plans an order to fast-track AI safety rules. Missouri, New Hampshire and Texas legislators are readying chatbot and rogue-AI bills, while AGs in New Mexico, Virginia, Oregon and a 42-state coalition challenge xAI, OpenAI and Character.AI.",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "saip": {
-   "text": "No new Secure AI Project coverage turned up this week. The latest mentions quote Scott Wisor in Bloomberg (Nov 16) on state AI law authors Scott Wiener and Manny Rutinel heading to Congress and in Capitol News Illinois (Nov 9) on Gov. Pritzker's push for federal AI rules; Andrew Doris testified at California's Senate AI risk hearing in October.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "The Secure AI Project is a sponsor of California's two headline frontier AI bills introduced Dec 7, Bauer-Kahan's AB 1 (ASSURE Act) and Becker's Keeping Human Control of AI Act; FOX40 named it among AB 1's backers. Earlier, Scott Wisor was quoted in Bloomberg (Nov 16) and Capitol News Illinois (Nov 9).",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "encode": {
-   "text": "Encode's Nathan Calvin remains its most-cited voice: Fortune (Nov 28) quoted him on Anthropic's split with the safety movement, and the Daily Caller (Nov 24, Nov 26) cited him on a possible post-midterm safety push and underreported rogue-agent incidents. Ben Snyder backed New York's RAISE Act 2.0 in November.",
-   "updated": "2026-12-07T11:51:04Z"
+   "text": "Encode founder Sneha Revanur was widely quoted Dec 7 backing California's new AI bills, which Encode co-sponsors, calling AB 1 a 'gold-standard proposal' in coverage by the LA Times, Mercury News and FOX40. Nathan Calvin was cited in late November by Fortune and the Daily Caller.",
+   "updated": "2026-12-08T11:56:01Z"
   },
   "polls": {
    "text": "Recent polls show broad support for AI rules. A Fabrizio Ward poll for an advocacy group (Dec 4) found GOP candidates backing AI safety pledges could gain, and Sacred Heart found over 70% of tri-state voters worried about misleading AI political content. Hart found 88% of early-state Democrats want AI legislation; NetChoice's industry poll stressed one national standard.",
-   "updated": "2026-12-07T11:51:04Z"
+   "updated": "2026-12-08T11:56:01Z"
   }
  },
  "pollNews": [
@@ -13508,6 +13854,56 @@
    "related": {
     "view": "coverage",
     "id": "2026-11-19-safe-ai-act-outline"
+   }
+  },
+  {
+   "id": "enc-2026-12-07-ca-ai-bills-revanur",
+   "date": "2026-12-07",
+   "headline": "Encode's Sneha Revanur backs California's new AI bills, warning of 'sleepwalking' into emergency",
+   "summary": "Coverage of California's opening-day AI safety bills quotes Encode founder Sneha Revanur, who called AB 1 a 'gold-standard proposal' and warned the world is sleepwalking into an emergency. Encode co-sponsors both AB 1 and Sen. Becker's Keeping Human Control of AI Act.",
+   "mention": "quoted",
+   "people": [
+    "Sneha Revanur"
+   ],
+   "level": "state",
+   "states": [
+    "California"
+   ],
+   "issues": [
+    "frontier AI safety",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "Los Angeles Times (via Yahoo News)",
+     "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+     "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+    },
+    {
+     "outlet": "The Mercury News (via Hastings Tribune)",
+     "title": "New bill would let California force AI giants to slow or stop AI development",
+     "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+    },
+    {
+     "outlet": "FOX40 / KTXL (via Yahoo News)",
+     "title": "'Gold standard': California lawmakers push to regulate AI",
+     "url": "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html"
+    },
+    {
+     "outlet": "ABC10 (via Yahoo News)",
+     "title": "AI safety regulation the focus of many California state lawmakers heading into the new session",
+     "url": "https://www.yahoo.com/news/politics/articles/ai-safety-regulation-focus-many-033217861.html"
+    },
+    {
+     "outlet": "The Almanac (Bay City News)",
+     "title": "Menlo Park lawmaker announces bill to slow development of self-improving AI",
+     "url": "https://www.almanacnews.com/technology/2026/12/07/menlo-park-lawmaker-announces-bill-to-slow-development-of-self-improving-ai/"
+    }
+   ],
+   "added": "2026-12-08T11:56:01Z",
+   "related": {
+    "view": "coverage",
+    "id": "2026-12-07-california-ai-safety-bill-package"
    }
   }
  ],
