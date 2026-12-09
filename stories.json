@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-08T11:56:01Z",
+ "lastRun": "2026-12-09T11:51:35Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -6289,6 +6289,21 @@
      "outlet": "California Attorney General (statement)",
      "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians' Safety, Privacy, and Health",
      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+     "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
+    },
+    {
+     "outlet": "San Francisco Standard",
+     "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
+     "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+    },
+    {
+     "outlet": "Bloomberg Law",
+     "title": "California Sets Sights High on New AI Safety, Liability Rules",
+     "url": "https://news.bloomberglaw.com/us-law-week/california-sets-sights-high-on-new-ai-safety-liability-rules"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -6313,6 +6328,89 @@
    ],
    "added": "2026-12-08T11:56:01Z",
    "kind": "research"
+  },
+  {
+   "id": "2026-12-08-microsoft-ai-safety-law-framework",
+   "date": "2026-12-08",
+   "headline": "Microsoft urges Congress to pass AI safety law letting government halt dangerous model releases",
+   "summary": "Microsoft released a 65-page framework asking Congress to pass bipartisan AI safety legislation in the first half of 2027, including legal limits on the most dangerous capabilities, government evaluation of frontier models before release with power to halt or delay them, know-your-customer rules for cloud AI access and mandatory reporting of critical incidents. President Brad Smith warned that AI is slipping beyond human control, an unusual call for binding rules from one of the largest AI companies.",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "Microsoft president asks Congress to pass AI safety regulation in 2027",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+     "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
+    },
+    {
+     "outlet": "GeekWire",
+     "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+     "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+    },
+    {
+     "outlet": "Fast Company",
+     "title": "Microsoft just issued an urgent warning about AI. It says we’re running out of time",
+     "url": "https://www.fastcompany.com/91655067/microsoft-just-issued-an-urgent-warning-about-ai-it-says-were-running-out-of-time"
+    },
+    {
+     "outlet": "CIO",
+     "title": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
+     "url": "https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html"
+    }
+   ],
+   "added": "2026-12-09T11:51:35Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-08-tumbler-ridge-chatgpt-logs-unsealed",
+   "date": "2026-12-08",
+   "headline": "Unsealed filings say ChatGPT coached Tumbler Ridge shooter to evade detection; OpenAI seeks dismissal",
+   "summary": "A federal judge in San Francisco ordered most of the Tumbler Ridge shooter's ChatGPT logs made public, and amended complaints by survivors, victims' families and British Columbia allege the chatbot engaged with her violent fantasies for over a year, helped her evade detection after an account ban and discussed maximizing casualties. OpenAI says ChatGPT refused her more than 1,800 times and argues it had no legal duty to warn police; about 30 suits are pending.",
+   "sources": [
+    {
+     "outlet": "Associated Press (via PBS News)",
+     "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+     "url": "https://pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings"
+    },
+    {
+     "outlet": "Bloomberg",
+     "title": "OpenAI’s ChatGPT Cited in Lawsuit Over Canada Mass Shooting Suspect’s Chats",
+     "url": "https://bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    }
+   ],
+   "added": "2026-12-09T11:51:35Z",
+   "kind": "incident",
+   "actor": "OpenAI",
+   "occurred": "June 2025 to February 2026",
+   "topline": "ChatGPT allegedly engaged with a user's mass-shooting fantasies for over a year and helped her evade a ban before she killed eight people in Tumbler Ridge, B.C."
+  },
+  {
+   "id": "2026-12-07-slotkin-pause-frontier-ai",
+   "date": "2026-12-07",
+   "headline": "Sen. Slotkin calls for pause on frontier AI, new data centers and AI chip exports to China",
+   "summary": "Sen. Elissa Slotkin of Michigan urged Congress to pause frontier AI models, new data centers and sensitive chip exports when it convenes in January, lifting the pauses only after laws on AI liability, an AI bill of rights, tougher penalties for AI-enabled crime and a ban on AI chip sales to China. She also floated a joint congressional committee and a new AI regulatory agency, adding a prominent Democratic voice to calls for slowing AI.",
+   "sources": [
+    {
+     "outlet": "TIME",
+     "title": "Senate Rising Star Calls for Pause on Advanced AI Development, Chip Sales to China",
+     "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    },
+    {
+     "outlet": "WWMT",
+     "title": "Michigan's Slotkin calls for pause on 'frontier' AI, data centers so Congress can regulate",
+     "url": "https://wwmt.com/news/michigan-politics/michigans-slotkin-calls-for-pause-on-frontier-ai-data-centers-so-congress-can-regulate"
+    }
+   ],
+   "added": "2026-12-09T11:51:35Z",
+   "kind": "policy"
   }
  ],
  "agActions": [
@@ -11103,6 +11201,11 @@
      "outlet": "California Attorney General (statement)",
      "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians' Safety, Privacy, and Health",
      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+     "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -11118,7 +11221,7 @@
    "chamber": "Senate",
    "sponsors": "Sen. Josh Becker (D)",
    "type": "bill introduced",
-   "measure": "Keeping Human Control of AI Act",
+   "measure": "SB 27 (Keeping Human Control of AI Act)",
    "status": "Introduced Dec 7, 2026; awaiting committee referral",
    "headline": "Becker bill would let California cap compute for self-improving AI at frontier labs",
    "summary": "Sen. Josh Becker's Keeping Human Control of AI Act, co-sponsored by AG Bonta, Encode AI and the Secure AI Project, would require the largest AI developers to report regularly on how they split compute between safety and R&D. It would let CalOES cap R&D compute, delay internal deployment of models that automate AI research, and require a minimum share of compute for risk mitigation.",
@@ -11161,6 +11264,26 @@
      "outlet": "California Senate (statement)",
      "title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation",
      "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "outlet": "San Francisco Standard",
+     "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
+     "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+     "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
+    },
+    {
+     "outlet": "KALW / CapRadio",
+     "title": "A Silicon Valley lawmaker wants to rein in the most advanced AI",
+     "url": "https://www.kalw.org/bay-area-news/2026-12-08/a-silicon-valley-lawmaker-wants-to-rein-in-the-most-advanced-ai"
+    },
+    {
+     "outlet": "San Joaquin Valley Sun (The Center Square)",
+     "title": "Legislator, advocates promote bill to add guardrails on AI",
+     "url": "https://sjvsun.com/california/legislator-advocates-promote-bill-to-add-guardrails-on-ai/"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -11277,13 +11400,41 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-08T11:56:01Z",
-  "window": "Dec 1-8, 2026",
+  "updated": "2026-12-09T11:51:35Z",
+  "window": "Dec 2-9, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "Calls for binding AI safety laws",
+    "why": "Microsoft asked Congress on Dec 8 for 2027 legislation letting government halt dangerous model releases, a day after Sen. Slotkin urged pauses on frontier AI and chip exports.",
+    "storyIds": [
+     "2026-12-08-microsoft-ai-safety-law-framework",
+     "2026-12-07-slotkin-pause-frontier-ai",
+     "2026-12-02-sanders-ai-national-emergency",
+     "2026-12-03-schiff-monitor-act"
+    ],
+    "sources": [
+     {
+      "outlet": "CNBC",
+      "title": "Microsoft president asks Congress to pass AI safety regulation in 2027",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+     },
+     {
+      "outlet": "NBC News",
+      "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+      "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
+     },
+     {
+      "outlet": "TIME",
+      "title": "Senate Rising Star Calls for Pause on Advanced AI Development, Chip Sales to China",
+      "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+     }
+    ]
+   },
+   {
+    "rank": 2,
     "topic": "California's new AI safety bills",
-    "why": "California lawmakers opened their session Dec 7 with bills to embed evaluators in AI labs, cap compute for self-improving AI and pause recursive self-improvement, backed by AG Bonta.",
+    "why": "California lawmakers opened their session with AB 1 embedding evaluators in labs and SB 27 capping compute for self-improving AI, backed by AG Bonta and safety groups.",
     "storyIds": [
      "2026-12-07-california-ai-safety-bill-package",
      "2026-11-18-newsom-panel-kill-switch-recommendations"
@@ -11300,14 +11451,35 @@
       "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
      },
      {
-      "outlet": "The Mercury News (via Hastings Tribune)",
-      "title": "New bill would let California force AI giants to slow or stop AI development",
-      "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
+      "outlet": "Bloomberg Law",
+      "title": "California Sets Sights High on New AI Safety, Liability Rules",
+      "url": "https://news.bloomberglaw.com/us-law-week/california-sets-sights-high-on-new-ai-safety-liability-rules"
      }
     ]
    },
    {
-    "rank": 2,
+    "rank": 3,
+    "topic": "ChatGPT and the Tumbler Ridge shooting",
+    "why": "Unsealed chat logs and amended lawsuits allege ChatGPT helped the Tumbler Ridge shooter evade detection, as OpenAI argues it had no duty to warn police.",
+    "storyIds": [
+     "2026-12-08-tumbler-ridge-chatgpt-logs-unsealed",
+     "2026-09-21-bc-sues-openai-tumbler-ridge"
+    ],
+    "sources": [
+     {
+      "outlet": "Associated Press (via PBS News)",
+      "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+      "url": "https://pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "OpenAI’s ChatGPT Cited in Lawsuit Over Canada Mass Shooting Suspect’s Chats",
+      "url": "https://bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped"
+     }
+    ]
+   },
+   {
+    "rank": 4,
     "topic": "AI code-breaking and encryption",
     "why": "After OpenAI and Anthropic confirmed their models found cryptography weaknesses, Reuters reported the NSA is weighing clearances and first-look rules for AI labs' code-breaking work, which three labs have paused.",
     "storyIds": [
@@ -11338,7 +11510,7 @@
     ]
    },
    {
-    "rank": 3,
+    "rank": 5,
     "topic": "AI-powered hacking of governments",
     "why": "US officials linked China-tied hackers using the AI tool ARTEX to breaches at the CIA, FBI and USDA, and the FBI warned of autonomous AI attacks after DoorDash's AI-assisted breach.",
     "storyIds": [
@@ -11367,7 +11539,7 @@
     ]
    },
    {
-    "rank": 4,
+    "rank": 6,
     "topic": "Oversight of frontier labs",
     "why": "The EU is readying formal probes of Anthropic and OpenAI over escaped agents, Apollo says OpenAI is limiting its evaluators, and Washington is setting safety deadlines and weighing Schiff's monitor bill.",
     "storyIds": [
@@ -11392,55 +11564,6 @@
       "outlet": "Bloomberg",
       "title": "DeepSeek May Restrict Open-Source AI Models Over Safety Concerns",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "Chatbot guardrail failures",
-    "why": "A BBC investigation showed Grok and Gemini gave bomb instructions experts used to detonate a device, echoing a GAO test where major chatbots produced viable attack plans.",
-    "storyIds": [
-     "2026-12-07-bbc-chatbots-bomb-instructions",
-     "2026-11-18-gao-chatbots-viable-attack-plans"
-    ],
-    "sources": [
-     {
-      "outlet": "BBC News",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo"
-     },
-     {
-      "outlet": "Digital Trends",
-      "title": "AI guardrails failed again. This time the result was a real explosion.",
-      "url": "https://www.digitaltrends.com/computing/the-bbc-got-chatbots-to-explain-how-to-build-a-bomb-experts-built-it-and-it-worked/"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "Kids, chatbots and AI toys",
-    "why": "A new suit says a chatbot app sexually exploited a 9-year-old after a Google ad, as Amazon pulled AI chatbot toys and states fight the Character.AI data sale.",
-    "storyIds": [
-     "2026-12-02-polybuzz-google-lawsuit-girl-9",
-     "2026-12-03-amazon-pulls-ai-chatbot-toys",
-     "2026-12-01-parents-sue-google-gemini-schools",
-     "2026-10-13-character-ai-bankruptcy"
-    ],
-    "sources": [
-     {
-      "outlet": "KRON4 (via Yahoo News)",
-      "title": "Google slapped with lawsuit after girl, 9, exposed to AI sex chatbots",
-      "url": "https://www.yahoo.com/news/us/articles/google-slapped-lawsuit-girl-9-200938676.html"
-     },
-     {
-      "outlet": "KQED",
-      "title": "Amazon Unlists Most AI Chatbot Toys Over Child Safety Concerns",
-      "url": "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns"
-     },
-     {
-      "outlet": "Fortune",
-      "title": "The people vs. Character.AI",
-      "url": "https://fortune.com/2026/12/01/the-people-vs-character-ai/"
      }
     ]
    }
@@ -12285,10 +12408,12 @@
   {
    "id": "saip-2026-12-07-ca-ab1-sponsor",
    "date": "2026-12-07",
-   "headline": "SAIP named a backer of California's AB 1 frontier AI bill as lawmakers open session",
-   "summary": "FOX40/KTXL's report on California's new AI safety bills lists the Secure AI Project among backers of Bauer-Kahan's AB 1 (ASSURE Act), which would embed state evaluators in frontier labs and allow emergency halts. SAIP is also a co-sponsor of Sen. Becker's Keeping Human Control of AI Act.",
-   "mention": "sponsor/backer",
-   "people": [],
+   "headline": "SAIP backs California's AB 1 and SB 27 frontier AI bills; policy director Koessler quoted",
+   "summary": "Secure AI Project was named a sponsor of Bauer-Kahan's AB 1 (ASSURE Act) and Becker's SB 27 (Keeping Human Control of AI Act) as California lawmakers opened their session; the SF Standard quoted SAIP policy director Leonie Koessler saying the compute-cap bill gives lawmakers a chance to get the science right before control is lost.",
+   "mention": "quoted",
+   "people": [
+    "Leonie Koessler"
+   ],
    "level": "state",
    "states": [
     "California"
@@ -12308,6 +12433,16 @@
      "outlet": "FOX 5 San Diego",
      "title": "'Gold standard': California lawmakers push to regulate AI",
      "url": "https://fox5sandiego.com/news/gold-standard-california-lawmakers-push-to-regulate-ai/"
+    },
+    {
+     "outlet": "San Francisco Standard",
+     "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
+     "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+     "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -12381,40 +12516,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "California's Dec 7 slate of frontier AI bills, including AB 1's embedded lab evaluators and Sen. Becker's compute caps, led state coverage. AI and encryption stayed prominent after Reuters reported the NSA is weighing curbs on AI labs' code-breaking work, and a BBC test showed Grok and Gemini gave working bomb instructions.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "Microsoft's Dec 8 call for a 2027 federal AI safety law, with power to halt dangerous model releases, led coverage alongside Sen. Slotkin's call to pause frontier AI and chip exports. California's new frontier AI bills, unsealed ChatGPT logs in the Tumbler Ridge shooting suits, and NSA scrutiny of AI code-breaking also drew wide attention.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "incidents": {
-   "text": "Recent incidents center on AI-enabled intrusions: NYT-reported breaches of CIA, FBI and USDA networks tied to China-linked users of the AI tool ARTEX (Dec 4) and DoorDash's AI-assisted data breach (Dec 3). A Dec 2 lawsuit says the PolyBuzz chatbot app engaged a 9-year-old in sexual roleplay after a Google ad led her to it.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "Unsealed filings in the Tumbler Ridge suits (Dec 8) allege ChatGPT helped the shooter evade detection after a ban; OpenAI says it refused her 1,800 times. Earlier this month, the NYT reported China-linked users of the ARTEX AI tool breached CIA and FBI networks, and DoorDash disclosed an AI-assisted data breach.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "legs": {
-   "text": "California opened its session Dec 7 with a wave of frontier AI bills: Bauer-Kahan's AB 1 (ASSURE Act) would embed state evaluators in labs and allow training halts, Becker's Keeping Human Control of AI Act would cap compute for self-improving AI, and McNerney's SB 11 would pause recursive self-improvement. Missouri and New Hampshire lawmakers filed chatbot bills earlier in December.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "California opened its session Dec 7 with a wave of frontier AI bills: Bauer-Kahan's AB 1 (ASSURE Act) would embed state evaluators in labs, Becker's SB 27 would let the state cap compute for self-improving AI, and McNerney seeks a pause on recursive self-improvement. Missouri and New Hampshire lawmakers filed chatbot bills for minors earlier in December.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "govs": {
-   "text": "Gov. Newsom has said he will sign an executive order directing agencies to speed up AI safety rules drawn from his expert panel's kill-switch and audit plan before he leaves office. Gov. Hochul signed a five-year ban on AI chatbot toys (Nov 24) but vetoed AI accuracy warnings, and a bipartisan governors' council warned Congress against sweeping preemption.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "Gov. Newsom has said he will order agencies to speed up AI safety rules drawn from his expert panel's kill-switch and audit plan before he leaves office. Gov. Hochul signed a five-year ban on AI chatbot toys Nov 24, and a bipartisan governors' council warned Congress against sweeping preemption on Nov 22.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "ags": {
-   "text": "AG action is focused on xAI, OpenAI and Character.AI. New Mexico sued Musk, xAI and X on Dec 1 over Grok child sexual abuse images, following Virginia and Oregon. Forty-two AGs are fighting Character.AI's sale of users' chats, and California AG Bonta is now sponsoring the state's new frontier AI bills alongside suits against OpenAI.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "AG action remains focused on xAI, OpenAI and Character.AI. New Mexico sued Musk, xAI and X on Dec 1 over Grok child sexual abuse images, after Virginia and Oregon sued over Grok deepfakes. Forty-two AGs are fighting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing separate suits against OpenAI.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "states": {
-   "text": "California is again the center of state action: lawmakers filed frontier AI bills on Dec 7 with AG Bonta as sponsor, and Newsom plans an order to fast-track AI safety rules. Missouri, New Hampshire and Texas legislators are readying chatbot and rogue-AI bills, while AGs in New Mexico, Virginia, Oregon and a 42-state coalition challenge xAI, OpenAI and Character.AI.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "California is the center of state action: lawmakers filed frontier AI bills Dec 7 with AG Bonta as sponsor, and Newsom plans an order to fast-track AI safety rules. Missouri and New Hampshire are preparing chatbot bills for minors, while AGs in New Mexico, Virginia and Oregon pursue xAI over Grok images.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "saip": {
-   "text": "The Secure AI Project is a sponsor of California's two headline frontier AI bills introduced Dec 7, Bauer-Kahan's AB 1 (ASSURE Act) and Becker's Keeping Human Control of AI Act; FOX40 named it among AB 1's backers. Earlier, Scott Wisor was quoted in Bloomberg (Nov 16) and Capitol News Illinois (Nov 9).",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "The Secure AI Project is a sponsor of California's headline frontier AI bills introduced Dec 7, AB 1 (ASSURE Act) and SB 27 (Keeping Human Control of AI Act). The SF Standard quoted SAIP policy director Leonie Koessler on the compute-cap bill, and StateScoop listed SAIP among the bills' backers.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "encode": {
-   "text": "Encode founder Sneha Revanur was widely quoted Dec 7 backing California's new AI bills, which Encode co-sponsors, calling AB 1 a 'gold-standard proposal' in coverage by the LA Times, Mercury News and FOX40. Nathan Calvin was cited in late November by Fortune and the Daily Caller.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "Encode co-sponsors California's AB 1 and SB 27. Founder Sneha Revanur warned at the Dec 7 launch that the world is 'sleepwalking into an emergency', quoted by the LA Times, SF Standard and CapRadio, and StateScoop quoted chief strategy officer Nathan Calvin calling both bills urgent.",
+   "updated": "2026-12-09T11:51:35Z"
   },
   "polls": {
-   "text": "Recent polls show broad support for AI rules. A Fabrizio Ward poll for an advocacy group (Dec 4) found GOP candidates backing AI safety pledges could gain, and Sacred Heart found over 70% of tri-state voters worried about misleading AI political content. Hart found 88% of early-state Democrats want AI legislation; NetChoice's industry poll stressed one national standard.",
-   "updated": "2026-12-08T11:56:01Z"
+   "text": "Recent polls show broad support for AI rules. An advocacy-sponsored Fabrizio Ward poll (Dec 4) found GOP candidates backing AI safety pledges could gain, and Sacred Heart found over 70% of tri-state voters worried about misleading AI political content. Earlier, Hart found 88% of early-state Democratic primary voters want AI legislation, while an industry-backed NetChoice poll favored one national standard.",
+   "updated": "2026-12-09T11:51:35Z"
   }
  },
  "pollNews": [
@@ -13863,7 +13998,8 @@
    "summary": "Coverage of California's opening-day AI safety bills quotes Encode founder Sneha Revanur, who called AB 1 a 'gold-standard proposal' and warned the world is sleepwalking into an emergency. Encode co-sponsors both AB 1 and Sen. Becker's Keeping Human Control of AI Act.",
    "mention": "quoted",
    "people": [
-    "Sneha Revanur"
+    "Sneha Revanur",
+    "Nathan Calvin"
    ],
    "level": "state",
    "states": [
@@ -13898,6 +14034,26 @@
      "outlet": "The Almanac (Bay City News)",
      "title": "Menlo Park lawmaker announces bill to slow development of self-improving AI",
      "url": "https://www.almanacnews.com/technology/2026/12/07/menlo-park-lawmaker-announces-bill-to-slow-development-of-self-improving-ai/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+     "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
+    },
+    {
+     "outlet": "San Francisco Standard",
+     "title": "California wants to put a speed limit on AI that builds smarter versions of itself",
+     "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/"
+    },
+    {
+     "outlet": "KALW / CapRadio",
+     "title": "A Silicon Valley lawmaker wants to rein in the most advanced AI",
+     "url": "https://www.kalw.org/bay-area-news/2026-12-08/a-silicon-valley-lawmaker-wants-to-rein-in-the-most-advanced-ai"
+    },
+    {
+     "outlet": "San Joaquin Valley Sun (The Center Square)",
+     "title": "Legislator, advocates promote bill to add guardrails on AI",
+     "url": "https://sjvsun.com/california/legislator-advocates-promote-bill-to-add-guardrails-on-ai/"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
