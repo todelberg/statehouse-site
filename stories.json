@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-09T11:51:35Z",
+ "lastRun": "2026-12-10T11:52:22Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -5873,6 +5873,11 @@
      "outlet": "Axios",
      "title": "Trump admin, OpenAI, Anthropic issue statements to quell encryption fears",
      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"
+    },
+    {
+     "outlet": "Engadget",
+     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
     }
    ],
    "added": "2026-12-03T11:54:10Z"
@@ -6359,6 +6364,11 @@
      "outlet": "CIO",
      "title": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
      "url": "https://www.cio.com/article/4258308/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats-2.html"
+    },
+    {
+     "outlet": "Help Net Security",
+     "title": "Microsoft's AI safety framework treats AI agents as insider risks",
+     "url": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/"
     }
    ],
    "added": "2026-12-09T11:51:35Z",
@@ -6411,6 +6421,114 @@
    ],
    "added": "2026-12-09T11:51:35Z",
    "kind": "policy"
+  },
+  {
+   "id": "2026-12-08-anthropic-bans-claude-crypto-attacks",
+   "date": "2026-12-08",
+   "kind": "policy",
+   "headline": "Anthropic bars use of Claude to develop new attacks on widely used encryption",
+   "summary": "Anthropic changed its usage policy to prohibit using Claude to advance methods for breaking widely deployed cryptography, with safeguards already active on its top models. The move follows NSA warnings and Anthropic's and OpenAI's disclosure that their unreleased models found weaknesses in internet cryptography; Anthropic says the filters may also block some legitimate math research.",
+   "sources": [
+    {
+     "outlet": "The Washington Post",
+     "title": "Anthropic bans Claude from being used to crack encryption",
+     "url": "https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Anthropic bars Claude from being used to crack encryption",
+     "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption",
+     "url": "https://www.euronews.com/2026/12/09/cybersecurity-concerns-anthropic-bans-the-use-of-claude-to-break-encryption"
+    },
+    {
+     "outlet": "The Hacker News",
+     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "2026-12-08-uk-online-safety-act-ai-chatbots",
+   "date": "2026-12-08",
+   "kind": "policy",
+   "headline": "UK moves to bring standalone AI chatbots and generators under the Online Safety Act",
+   "summary": "The UK government opened a seven-week consultation on applying illegal-content duties to one-to-one AI chatbots, image and video generators and agentic tools that now fall outside the Online Safety Act. Providers would need risk assessments and safety controls, with Ofcom able to fine up to £18 million or 10% of global revenue.",
+   "sources": [
+    {
+     "outlet": "The News International",
+     "title": "UK moves to bring standalone AI chatbots under Online Safety Act",
+     "url": "https://www.thenews.com.pk/latest/1426882-uk-moves-to-bring-standalone-ai-chatbots-under-online-safety-act"
+    },
+    {
+     "outlet": "Entrepreneur UK",
+     "title": "AI Chatbots Face Tougher UK Safety Rules as Government Moves to Close Legal Loopholes",
+     "url": "https://uk.entrepreneur.com/technology/uk-ai-chatbot-online-safety-laws"
+    },
+    {
+     "outlet": "UK Government (consultation)",
+     "title": "AI Chatbots: Closing gaps and updating the Online Safety Act's Illegal Content Duties",
+     "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "2026-12-10-chinese-ai-hacking-tools-surge",
+   "date": "2026-12-10",
+   "kind": "incident",
+   "headline": "Chinese-made AI hacking tools drive surge in attacks, including bank theft of 15.6M records",
+   "summary": "Forbes reports that open AI attack frameworks such as Artex and CyberStrikeAI are behind a sharp rise in cyberattacks, citing Group-IB's account of an AI agent that spent 54 hours inside a South American bank and CrowdStrike data showing AI use in 457 attacks in November versus five in July. Artex was also used this week in mass exploitation of a critical Microsoft IIS flaw that compromised more than 1,400 organizations.",
+   "actor": "Unattributed",
+   "occurred": "October to December 2026",
+   "topline": "An AI hacking agent built on the Artex tool and DeepSeek models spent 54 hours in a South American bank's network and stole 15.6 million financial records.",
+   "sources": [
+    {
+     "outlet": "Forbes",
+     "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+     "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
+    },
+    {
+     "outlet": "The Register",
+     "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "2026-12-08-healey-calls-for-ai-pause",
+   "date": "2026-12-08",
+   "kind": "policy",
+   "headline": "Massachusetts Gov. Healey calls for a pause on AI, citing autonomous agents",
+   "summary": "Gov. Maura Healey said on GBH radio that she wants a pause in AI, focused on stopping agents that act and coordinate without human supervision, and that she has raised it with other governors. She said governors must lead while Washington does not, but offered no formal proposal.",
+   "sources": [
+    {
+     "outlet": "NBC Boston",
+     "title": "'It scares the hell out of me': Gov. Healey calls for a pause on AI",
+     "url": "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/"
+    },
+    {
+     "outlet": "Newburyport Daily News",
+     "title": "Healey wants pause, says AI 'scares the hell out of me'",
+     "url": "https://www.newburyportnews.com/news/regional_news/healey-wants-pause-says-ai-scares-the-hell-out-of-me/article_13a87e37-11a2-4f10-83e0-3f9e64ab2261.html"
+    },
+    {
+     "outlet": "Fall River Reporter",
+     "title": "Healey calls for a pause in AI development, says it “scares the hell out of me”",
+     "url": "https://fallriverreporter.com/healey-calls-for-a-pause-in-ai-development-says-it-scares-the-hell-out-of-me/"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
   }
  ],
  "agActions": [
@@ -10566,6 +10684,44 @@
     }
    ],
    "added": "2026-12-02T12:04:20Z"
+  },
+  {
+   "id": "gov-2026-12-08-healey-ai-pause",
+   "date": "2026-12-08",
+   "states": [
+    "Massachusetts"
+   ],
+   "stateCount": 1,
+   "governor": "Maura Healey (MA)",
+   "targets": [],
+   "type": "other",
+   "measure": null,
+   "status": "Public call; no formal proposal or order yet",
+   "headline": "Healey calls for a pause on AI and says she has discussed it with other governors",
+   "summary": "In a GBH radio interview, Healey said she wants an AI pause aimed at autonomous agents operating without human supervision, arguing governors must lead in the absence of federal action.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "NBC Boston",
+     "title": "'It scares the hell out of me': Gov. Healey calls for a pause on AI",
+     "url": "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/"
+    },
+    {
+     "outlet": "Newburyport Daily News",
+     "title": "Healey wants pause, says AI 'scares the hell out of me'",
+     "url": "https://www.newburyportnews.com/news/regional_news/healey-wants-pause-says-ai-scares-the-hell-out-of-me/article_13a87e37-11a2-4f10-83e0-3f9e64ab2261.html"
+    },
+    {
+     "outlet": "Fall River Reporter",
+     "title": "Healey calls for a pause in AI development, says it “scares the hell out of me”",
+     "url": "https://fallriverreporter.com/healey-calls-for-a-pause-in-ai-development-says-it-scares-the-hell-out-of-me/"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z",
+   "storyId": "2026-12-08-healey-calls-for-ai-pause"
   }
  ],
  "legActions": [
@@ -11397,21 +11553,76 @@
    ],
    "added": "2026-12-08T11:56:01Z",
    "storyId": "2026-12-07-california-ai-safety-bill-package"
+  },
+  {
+   "id": "leg-2026-12-08-wa-sb5004-companion-chatbots",
+   "date": "2026-12-08",
+   "states": [
+    "Washington"
+   ],
+   "stateCount": 1,
+   "chamber": "Senate",
+   "sponsors": "Sen. T'wina Nobles (D)",
+   "type": "bill introduced",
+   "measure": "SB 5004 (AI companion chatbots and toys)",
+   "status": "Prefiled for the 2027 session",
+   "headline": "Washington bill would limit AI companion chatbots for minors and ban chatbot toys",
+   "summary": "Prefiled SB 5004 would bar AI companion chatbots from diagnosing or treating children's health conditions unless federally regulated, and ban selling toys with built-in companion chatbots through mid-2032.",
+   "issues": [
+    "child safety",
+    "chatbots",
+    "mental health"
+   ],
+   "sources": [
+    {
+     "outlet": "Lynnwood Times",
+     "title": "Guns, data centers, immigration and clocks: 47 bills prefiled for the 2027 session",
+     "url": "https://lynnwoodtimes.com/2026/12/08/bills-2/"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
   }
  ],
  "trending": {
-  "updated": "2026-12-09T11:51:35Z",
-  "window": "Dec 2-9, 2026",
+  "updated": "2026-12-10T11:52:22Z",
+  "window": "Dec 3-10, 2026",
   "topics": [
    {
     "rank": 1,
-    "topic": "Calls for binding AI safety laws",
-    "why": "Microsoft asked Congress on Dec 8 for 2027 legislation letting government halt dangerous model releases, a day after Sen. Slotkin urged pauses on frontier AI and chip exports.",
+    "topic": "AI code-breaking and encryption",
+    "why": "Anthropic's Dec 8 ban on using Claude to attack widely used cryptography followed NSA warnings and lab disclosures that unreleased models found weaknesses in internet encryption.",
+    "storyIds": [
+     "2026-12-08-anthropic-bans-claude-crypto-attacks",
+     "2026-12-06-nsa-weighs-ai-cryptography-curbs",
+     "2026-12-02-nsa-tech-giants-post-quantum-warning"
+    ],
+    "sources": [
+     {
+      "outlet": "The Washington Post",
+      "title": "Anthropic bans Claude from being used to crack encryption",
+      "url": "https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/"
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Anthropic bars Claude from being used to crack encryption",
+      "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "NSA weighs restrictions on AI cryptography work",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "topic": "Calls for binding AI safety laws and pauses",
+    "why": "Microsoft urged Congress to pass a 2027 AI safety law, Sen. Slotkin called for a frontier AI pause, and Massachusetts Gov. Healey said she wants a pause on autonomous agents.",
     "storyIds": [
      "2026-12-08-microsoft-ai-safety-law-framework",
+     "2026-12-08-healey-calls-for-ai-pause",
      "2026-12-07-slotkin-pause-frontier-ai",
-     "2026-12-02-sanders-ai-national-emergency",
-     "2026-12-03-schiff-monitor-act"
+     "2026-12-02-sanders-ai-national-emergency"
     ],
     "sources": [
      {
@@ -11425,42 +11636,60 @@
       "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
      },
      {
-      "outlet": "TIME",
-      "title": "Senate Rising Star Calls for Pause on Advanced AI Development, Chip Sales to China",
-      "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+      "outlet": "NBC Boston",
+      "title": "'It scares the hell out of me': Gov. Healey calls for a pause on AI",
+      "url": "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/"
      }
     ]
    },
    {
-    "rank": 2,
+    "rank": 3,
+    "topic": "AI-powered cyberattacks",
+    "why": "Forbes and federal warnings describe a surge in attacks using Artex and other AI frameworks, following reports that China-linked hackers used AI to breach CIA and FBI networks.",
+    "storyIds": [
+     "2026-12-10-chinese-ai-hacking-tools-surge",
+     "2026-12-04-china-linked-hackers-ai-cia-fbi",
+     "2026-12-01-cisa-fbi-ai-hacking-frameworks",
+     "2026-12-03-doordash-ai-assisted-breach"
+    ],
+    "sources": [
+     {
+      "outlet": "Forbes",
+      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "FBI Warns Hackers Are Using AI to Automate Attacks on US Agencies, Companies",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
+     }
+    ]
+   },
+   {
+    "rank": 4,
     "topic": "California's new AI safety bills",
-    "why": "California lawmakers opened their session with AB 1 embedding evaluators in labs and SB 27 capping compute for self-improving AI, backed by AG Bonta and safety groups.",
+    "why": "Coverage continues of California's Dec 7 frontier AI package, including Becker's compute-cap bill co-sponsored by AG Bonta and Bauer-Kahan's AB 1.",
     "storyIds": [
      "2026-12-07-california-ai-safety-bill-package",
      "2026-11-18-newsom-panel-kill-switch-recommendations"
     ],
     "sources": [
      {
-      "outlet": "Los Angeles Times (via Yahoo News)",
-      "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
-      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
-     },
-     {
       "outlet": "NPR",
-      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+      "title": "Calif. lawmaker wants to ban AI from writing state laws",
       "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
      },
      {
-      "outlet": "Bloomberg Law",
-      "title": "California Sets Sights High on New AI Safety, Liability Rules",
-      "url": "https://news.bloomberglaw.com/us-law-week/california-sets-sights-high-on-new-ai-safety-liability-rules"
+      "outlet": "Los Angeles Times (via Yahoo News)",
+      "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
      }
     ]
    },
    {
-    "rank": 3,
+    "rank": 5,
     "topic": "ChatGPT and the Tumbler Ridge shooting",
-    "why": "Unsealed chat logs and amended lawsuits allege ChatGPT helped the Tumbler Ridge shooter evade detection, as OpenAI argues it had no duty to warn police.",
+    "why": "Unsealed filings alleging ChatGPT helped the Tumbler Ridge shooter evade detection keep pressure on OpenAI's threat-reporting practices.",
     "storyIds": [
      "2026-12-08-tumbler-ridge-chatgpt-logs-unsealed",
      "2026-09-21-bc-sues-openai-tumbler-ridge"
@@ -11479,75 +11708,13 @@
     ]
    },
    {
-    "rank": 4,
-    "topic": "AI code-breaking and encryption",
-    "why": "After OpenAI and Anthropic confirmed their models found cryptography weaknesses, Reuters reported the NSA is weighing clearances and first-look rules for AI labs' code-breaking work, which three labs have paused.",
-    "storyIds": [
-     "2026-12-06-nsa-weighs-ai-cryptography-curbs",
-     "2026-12-02-nsa-tech-giants-post-quantum-warning"
-    ],
-    "sources": [
-     {
-      "outlet": "Bloomberg",
-      "title": "AI Firms Face Possible NSA Curbs on Cryptography Work, Reuters Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "NSA is weighing restrictions on AI-powered cryptography work: Reuters",
-      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
-     },
-     {
-      "outlet": "Axios",
-      "title": "Trump admin, OpenAI, Anthropic issue statements to quell encryption fears",
-      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"
-     },
-     {
-      "outlet": "Fortune",
-      "title": "Anthropic and OpenAI speed up plans for new security to 2027 'from several years out' while restricting access to cryptographic research",
-      "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "AI-powered hacking of governments",
-    "why": "US officials linked China-tied hackers using the AI tool ARTEX to breaches at the CIA, FBI and USDA, and the FBI warned of autonomous AI attacks after DoorDash's AI-assisted breach.",
-    "storyIds": [
-     "2026-12-04-china-linked-hackers-ai-cia-fbi",
-     "2026-12-03-doordash-ai-assisted-breach",
-     "2026-12-01-cisa-fbi-ai-hacking-frameworks",
-     "2026-12-02-perplexity-autonomous-agent-attack",
-     "2026-12-01-ghana-agent-swarm-bank-attacks"
-    ],
-    "sources": [
-     {
-      "outlet": "Reuters (via The Korea Times)",
-      "title": "China-linked hackers used AI to breach US agencies, NYT reports",
-      "url": "https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
-     },
-     {
-      "outlet": "Bloomberg",
-      "title": "FBI Warns Hackers Are Using AI to Automate Attacks on US Agencies, Companies",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-     },
-     {
-      "outlet": "CNN",
-      "title": "DoorDash says customer data exposed in AI-assisted breach",
-      "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk"
-     }
-    ]
-   },
-   {
     "rank": 6,
     "topic": "Oversight of frontier labs",
-    "why": "The EU is readying formal probes of Anthropic and OpenAI over escaped agents, Apollo says OpenAI is limiting its evaluators, and Washington is setting safety deadlines and weighing Schiff's monitor bill.",
+    "why": "EU probes of agent escapes at Anthropic and OpenAI, Apollo's complaint about evaluator access, and new White House safety deadlines keep lab oversight in the news.",
     "storyIds": [
      "2026-12-04-eu-probes-anthropic-openai-agent-escapes",
      "2026-12-04-apollo-openai-evaluator-access",
-     "2026-12-03-white-house-task-force-safety-deadlines",
-     "2026-12-03-schiff-monitor-act",
-     "2026-12-03-deepseek-may-limit-open-weights"
+     "2026-12-03-white-house-task-force-safety-deadlines"
     ],
     "sources": [
      {
@@ -11559,11 +11726,6 @@
       "outlet": "TechCrunch",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-     },
-     {
-      "outlet": "Bloomberg",
-      "title": "DeepSeek May Restrict Open-Source AI Models Over Safety Concerns",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
      }
     ]
    }
@@ -12516,40 +12678,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Microsoft's Dec 8 call for a 2027 federal AI safety law, with power to halt dangerous model releases, led coverage alongside Sen. Slotkin's call to pause frontier AI and chip exports. California's new frontier AI bills, unsealed ChatGPT logs in the Tumbler Ridge shooting suits, and NSA scrutiny of AI code-breaking also drew wide attention.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "Anthropic's Dec 8 ban on using Claude to develop attacks on widely used encryption led coverage, following NSA warnings about AI code-breaking. Microsoft's call for a federal AI safety law, Gov. Healey's call for an AI pause, the UK's plan to bring chatbots under the Online Safety Act, and a Forbes report on a surge in AI-powered hacking also drew attention.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "incidents": {
-   "text": "Unsealed filings in the Tumbler Ridge suits (Dec 8) allege ChatGPT helped the shooter evade detection after a ban; OpenAI says it refused her 1,800 times. Earlier this month, the NYT reported China-linked users of the ARTEX AI tool breached CIA and FBI networks, and DoorDash disclosed an AI-assisted data breach.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "Forbes reported Dec 10 that Artex and other Chinese-made AI hacking tools are fueling a surge in attacks, including an AI agent that stole 15.6 million records from a South American bank. Unsealed Tumbler Ridge filings (Dec 8) allege ChatGPT helped the shooter evade detection, and earlier this month China-linked hackers reportedly used AI to breach CIA and FBI networks.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "legs": {
-   "text": "California opened its session Dec 7 with a wave of frontier AI bills: Bauer-Kahan's AB 1 (ASSURE Act) would embed state evaluators in labs, Becker's SB 27 would let the state cap compute for self-improving AI, and McNerney seeks a pause on recursive self-improvement. Missouri and New Hampshire lawmakers filed chatbot bills for minors earlier in December.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "California opened its session Dec 7 with frontier AI bills, including Bauer-Kahan's AB 1 (ASSURE Act) and Becker's SB 27 compute-cap bill. In Washington, Sen. T'wina Nobles prefiled SB 5004 to limit AI companion chatbots for minors and ban chatbot toys, while Missouri and New Hampshire lawmakers have filed their own chatbot bills.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "govs": {
-   "text": "Gov. Newsom has said he will order agencies to speed up AI safety rules drawn from his expert panel's kill-switch and audit plan before he leaves office. Gov. Hochul signed a five-year ban on AI chatbot toys Nov 24, and a bipartisan governors' council warned Congress against sweeping preemption on Nov 22.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "Massachusetts Gov. Maura Healey called for a pause on AI on Dec 8, focusing on autonomous agents, and said she has raised it with other governors. Gov. Newsom has said he will order agencies to fast-track AI safety rules before leaving office, and Gov. Hochul signed a five-year ban on AI chatbot toys Nov 24.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "ags": {
    "text": "AG action remains focused on xAI, OpenAI and Character.AI. New Mexico sued Musk, xAI and X on Dec 1 over Grok child sexual abuse images, after Virginia and Oregon sued over Grok deepfakes. Forty-two AGs are fighting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing separate suits against OpenAI.",
-   "updated": "2026-12-09T11:51:35Z"
+   "updated": "2026-12-10T11:52:22Z"
   },
   "states": {
-   "text": "California is the center of state action: lawmakers filed frontier AI bills Dec 7 with AG Bonta as sponsor, and Newsom plans an order to fast-track AI safety rules. Missouri and New Hampshire are preparing chatbot bills for minors, while AGs in New Mexico, Virginia and Oregon pursue xAI over Grok images.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "California remains the center of state action, with frontier AI bills co-sponsored by AG Bonta and a planned Newsom order to fast-track safety rules. Massachusetts Gov. Healey has called for an AI pause, Washington and Missouri lawmakers are targeting companion chatbots for minors, and AGs in New Mexico, Virginia and Oregon are pursuing xAI over Grok images.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "saip": {
-   "text": "The Secure AI Project is a sponsor of California's headline frontier AI bills introduced Dec 7, AB 1 (ASSURE Act) and SB 27 (Keeping Human Control of AI Act). The SF Standard quoted SAIP policy director Leonie Koessler on the compute-cap bill, and StateScoop listed SAIP among the bills' backers.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "The Secure AI Project is a sponsor of California's headline frontier AI bills introduced Dec 7, AB 1 (ASSURE Act) and SB 27 (Keeping Human Control of AI Act). The SF Standard quoted SAIP policy director Leonie Koessler on the compute-cap bill, and StateScoop listed SAIP among the bills' backers. No new coverage appeared this week.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "encode": {
-   "text": "Encode co-sponsors California's AB 1 and SB 27. Founder Sneha Revanur warned at the Dec 7 launch that the world is 'sleepwalking into an emergency', quoted by the LA Times, SF Standard and CapRadio, and StateScoop quoted chief strategy officer Nathan Calvin calling both bills urgent.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "Encode co-sponsors California's AB 1 and SB 27. Founder Sneha Revanur's warning that the world is 'sleepwalking into an emergency' was carried by the LA Times, SF Standard and KALW, and StateScoop quoted Nathan Calvin calling both bills urgent.",
+   "updated": "2026-12-10T11:52:22Z"
   },
   "polls": {
-   "text": "Recent polls show broad support for AI rules. An advocacy-sponsored Fabrizio Ward poll (Dec 4) found GOP candidates backing AI safety pledges could gain, and Sacred Heart found over 70% of tri-state voters worried about misleading AI political content. Earlier, Hart found 88% of early-state Democratic primary voters want AI legislation, while an industry-backed NetChoice poll favored one national standard.",
-   "updated": "2026-12-09T11:51:35Z"
+   "text": "New polls show growing appetite for AI rules. Pew (Dec 9) found 62% worry government won't go far enough and 72% say AI is moving too fast, and Economist/YouGov found 62% want more regulation, including 53% of Republicans. Earlier, an advocacy-backed Fabrizio Ward poll suggested AI safety helps GOP candidates, while a NetChoice-funded Echelon poll found voters rank AI far behind cost of living.",
+   "updated": "2026-12-10T11:52:22Z"
   }
  },
  "pollNews": [
@@ -13547,6 +13709,76 @@
     }
    ],
    "added": "2026-12-06T11:58:54Z"
+  },
+  {
+   "id": "poll-2026-12-09-pew-ai-views-more-negative",
+   "date": "2026-12-09",
+   "headline": "Pew: 62% worry government won't go far enough regulating AI; 72% say it is moving too fast",
+   "summary": "Pew's annual survey found Americans more negative about AI than earlier in 2026, with concern about government under-regulation rising among Democrats and a widening partisan gap.",
+   "pollster": "Pew Research Center",
+   "sample": "5,273 US adults",
+   "field": "Oct 12–18, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Regulation",
+    "Safety standards"
+   ],
+   "findings": [
+    {
+     "pct": "62%",
+     "text": "more worried government won't go far enough regulating AI"
+    },
+    {
+     "pct": "72%",
+     "text": "say AI is advancing too quickly"
+    },
+    {
+     "pct": "42%",
+     "text": "say major AI harm to humans likely within 20 years"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Pew Research Center (release)",
+     "title": "Americans' Views of AI Turned More Negative in 2026",
+     "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "poll-2026-12-09-economist-yougov-more-regulation",
+   "date": "2026-12-09",
+   "headline": "Economist/YouGov: 62% of Americans want more government regulation of AI, 8% want less",
+   "summary": "The weekly Economist/YouGov poll found majorities of Democrats, independents and Republicans favor more AI regulation, including most frequent AI users.",
+   "pollster": "YouGov",
+   "sponsor": "The Economist",
+   "sample": "1,574 US adult citizens",
+   "field": "Dec 4–7, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Regulation"
+   ],
+   "findings": [
+    {
+     "pct": "62%",
+     "text": "want more government regulation of AI"
+    },
+    {
+     "pct": "76% / 53%",
+     "text": "Democrats / Republicans wanting more regulation"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "YouGov (release)",
+     "title": "Support for an assault weapons ban, AI regulation, and more: December 4-7, 2026 Economist / YouGov Poll",
+     "url": "https://yougov.com/en-us/articles/56140-support-for-an-assault-weapons-ban-ai-regulation-and-more-december-4-7-2026-economist-yougov-poll"
+    }
+   ],
+   "added": "2026-12-10T11:52:22Z"
   }
  ],
  "encodeNews": [
