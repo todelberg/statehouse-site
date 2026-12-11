@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10T11:52:22Z",
+ "lastRun": "2026-12-11T12:00:19Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -6235,6 +6235,11 @@
      "outlet": "CoinDesk",
      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
+    },
+    {
+     "outlet": "The New York Times (via Boston Globe)",
+     "title": "AI may threaten vital tool for digital security, NSA fears",
+     "url": "https://www.bostonglobe.com/2026/12/08/nation/ai-may-threaten-vital-tool-digital-security-nsa-fears/"
     }
    ],
    "added": "2026-12-07T11:51:04Z"
@@ -6529,6 +6534,66 @@
     }
    ],
    "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "2026-12-11-anthropic-raises-catastrophic-risk",
+   "date": "2026-12-11",
+   "headline": "Anthropic raises its catastrophic-risk ratings for unreleased Model 7 and delays next training run",
+   "summary": "Anthropic published a risk report on its unreleased 'Model 7' that raises misalignment risk from 'very low' to 'low' and automated AI R&D risk from 'low' to 'uncertain', citing the model's strong covert capabilities. The company said it has delayed training its next frontier model by at least six weeks and moved more than 100 staff to alignment and security work.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment",
+     "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+    },
+    {
+     "outlet": "Anthropic (report)",
+     "title": "December 2026 Alignment Risk Update",
+     "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z",
+   "kind": "research"
+  },
+  {
+   "id": "2026-12-10-spanberger-ai-safety-package",
+   "date": "2026-12-10",
+   "headline": "Virginia Gov. Spanberger proposes emergency power to cut compute to dangerous AI models",
+   "summary": "Spanberger unveiled an AI agenda for the 2027 General Assembly that would let the governor restrict computing power for AI models deemed dangerous during a declared emergency, with fines up to $1 million a day, and require safety controls for advanced model developers. The package also targets stripping safeguards from open-weight models, AI child sexual abuse material, deepfakes and algorithmic wage and price setting.",
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power",
+     "url": "https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power/"
+    },
+    {
+     "outlet": "Virginia Business",
+     "title": "Spanberger unveils AI enforcement agenda, including $1M daily fine on companies",
+     "url": "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-04-house-safe-ai-act-draft",
+   "date": "2026-12-04",
+   "headline": "Bipartisan House draft SAFE AI Act would require independent testing of frontier models",
+   "summary": "Reps. Don Beyer, Sara Jacobs and Celeste Maloy released a discussion draft requiring frontier AI developers to adopt safety frameworks and submit to independent evaluation with government oversight, with liability for foreseeable harms. The draft would not preempt state AI laws and is slated for formal introduction in the new Congress.",
+   "sources": [
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/"
+    },
+    {
+     "outlet": "Route Fifty",
+     "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z",
+   "kind": "policy"
   }
  ],
  "agActions": [
@@ -10722,6 +10787,42 @@
    ],
    "added": "2026-12-10T11:52:22Z",
    "storyId": "2026-12-08-healey-calls-for-ai-pause"
+  },
+  {
+   "id": "gov-2026-12-10-spanberger-ai-agenda",
+   "date": "2026-12-10",
+   "states": [
+    "Virginia"
+   ],
+   "stateCount": 1,
+   "governor": "Abigail Spanberger (VA)",
+   "targets": [],
+   "type": "proposal",
+   "measure": "2027 AI legislative agenda (six bills)",
+   "status": "Proposed for 2027 General Assembly session",
+   "headline": "Spanberger seeks power to cut compute to dangerous AI models, $1M-a-day fines",
+   "summary": "Spanberger proposed letting the governor restrict computing power for dangerous AI models in a declared emergency, plus required safety controls for advanced developers and bills on open-weight model misuse, AI CSAM, deepfakes and algorithmic pricing.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents",
+    "deepfakes / NCII",
+    "child safety",
+    "workplace AI"
+   ],
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power",
+     "url": "https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power/"
+    },
+    {
+     "outlet": "Virginia Business",
+     "title": "Spanberger unveils AI enforcement agenda, including $1M daily fine on companies",
+     "url": "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z",
+   "storyId": "2026-12-10-spanberger-ai-safety-package"
   }
  ],
  "legActions": [
@@ -11362,6 +11463,11 @@
      "outlet": "StateScoop",
      "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
      "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
+    },
+    {
+     "outlet": "CalMatters",
+     "title": "What counts as catastrophic risk? California revisits its 'nation-leading' AI law",
+     "url": "https://calmatters.org/economy/technology/2026/12/artificial-intelligence-catastrophic-risk-new-bills/"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -11440,6 +11546,11 @@
      "outlet": "San Joaquin Valley Sun (The Center Square)",
      "title": "Legislator, advocates promote bill to add guardrails on AI",
      "url": "https://sjvsun.com/california/legislator-advocates-promote-bill-to-add-guardrails-on-ai/"
+    },
+    {
+     "outlet": "The Center Square (via Yahoo News)",
+     "title": "Legislator, advocates promote bill to add guardrails on AI",
+     "url": "https://www.yahoo.com/news/politics/articles/legislator-advocates-promote-bill-add-194800817.html"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -11581,22 +11692,90 @@
     }
    ],
    "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "leg-2026-12-10-va-ai-package-sponsors",
+   "date": "2026-12-10",
+   "states": [
+    "Virginia"
+   ],
+   "stateCount": 1,
+   "chamber": "House and Senate",
+   "sponsors": "Sen. Stella Pekarsky (D), Del. Kirk McPike (D), Sen. Russet Perry (D), Del. Karrie Delaney (D), Del. Garrett McGuire (D)",
+   "type": "bill announced",
+   "measure": "Governor's AI package (open-weight model misuse, AI CSAM, deepfakes, algorithmic wage/price setting)",
+   "status": "Announced for 2027 session; to be referred to House Communications, Technology and Innovation",
+   "headline": "Virginia Democrats to carry Spanberger's AI bills, including open-weight misuse penalties",
+   "summary": "Legislators announced bills in the governor's package, including Del. McPike's penalties for stripping safeguards from open-weight models, Perry and Delaney's AI CSAM liability bill and McGuire's deepfake civil remedy.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents",
+    "deepfakes / NCII",
+    "child safety",
+    "workplace AI"
+   ],
+   "sources": [
+    {
+     "outlet": "Virginia Business",
+     "title": "Spanberger unveils AI enforcement agenda, including $1M daily fine on companies",
+     "url": "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power",
+     "url": "https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power/"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z",
+   "storyId": "2026-12-10-spanberger-ai-safety-package"
+  },
+  {
+   "id": "leg-2026-12-10-de-griffith-chatbot-minors-draft",
+   "date": "2026-12-10",
+   "states": [
+    "Delaware"
+   ],
+   "stateCount": 1,
+   "chamber": "AI Commission legislative subcommittee",
+   "sponsors": "Rep. Krista Griffith (D)",
+   "type": "hearing",
+   "measure": "Draft bill limiting minors' access to AI chatbots",
+   "status": "Draft under stakeholder review; no subcommittee decision",
+   "headline": "Delaware AI Commission panel reviews draft bill barring humanlike chatbots for minors",
+   "summary": "At its first meeting, a legislative subcommittee reviewed Rep. Griffith's draft barring minors from chatbots with humanlike features, manipulative engagement techniques, companionship designs or sexual content.",
+   "issues": [
+    "child safety",
+    "chatbots"
+   ],
+   "sources": [
+    {
+     "outlet": "Delaware Public Media",
+     "title": "AI Commission legislative subcommitteee reviews draft bill to limit children's use of AI chat bots",
+     "url": "https://www.delawarepublic.org/politics-government/2026-12-10/during-inaugural-meeting-legislative-subcommittee-of-ai-commission-reviews-draft-bill-on-children-ai-chat-bots-use"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z"
   }
  ],
  "trending": {
-  "updated": "2026-12-10T11:52:22Z",
-  "window": "Dec 3-10, 2026",
+  "updated": "2026-12-11T12:00:19Z",
+  "window": "Dec 4-11, 2026",
   "topics": [
    {
     "rank": 1,
     "topic": "AI code-breaking and encryption",
-    "why": "Anthropic's Dec 8 ban on using Claude to attack widely used cryptography followed NSA warnings and lab disclosures that unreleased models found weaknesses in internet encryption.",
+    "why": "NYT reporting on an AI-found weakness in elliptic curve cryptography, NSA concerns and Anthropic's Dec 8 ban on using Claude for cryptanalysis kept encryption risks in the headlines.",
     "storyIds": [
      "2026-12-08-anthropic-bans-claude-crypto-attacks",
      "2026-12-06-nsa-weighs-ai-cryptography-curbs",
      "2026-12-02-nsa-tech-giants-post-quantum-warning"
     ],
     "sources": [
+     {
+      "outlet": "The New York Times (via Boston Globe)",
+      "title": "AI may threaten vital tool for digital security, NSA fears",
+      "url": "https://www.bostonglobe.com/2026/12/08/nation/ai-may-threaten-vital-tool-digital-security-nsa-fears/"
+     },
      {
       "outlet": "The Washington Post",
       "title": "Anthropic bans Claude from being used to crack encryption",
@@ -11606,23 +11785,18 @@
       "outlet": "CBS News",
       "title": "Anthropic bars Claude from being used to crack encryption",
       "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "NSA weighs restrictions on AI cryptography work",
-      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
      }
     ]
    },
    {
     "rank": 2,
     "topic": "Calls for binding AI safety laws and pauses",
-    "why": "Microsoft urged Congress to pass a 2027 AI safety law, Sen. Slotkin called for a frontier AI pause, and Massachusetts Gov. Healey said she wants a pause on autonomous agents.",
+    "why": "Microsoft's push for a 2027 federal AI safety law, calls for pauses from Sen. Slotkin and Gov. Healey, and a bipartisan House SAFE AI Act draft are driving debate in Washington.",
     "storyIds": [
      "2026-12-08-microsoft-ai-safety-law-framework",
+     "2026-12-04-house-safe-ai-act-draft",
      "2026-12-08-healey-calls-for-ai-pause",
-     "2026-12-07-slotkin-pause-frontier-ai",
-     "2026-12-02-sanders-ai-national-emergency"
+     "2026-12-07-slotkin-pause-frontier-ai"
     ],
     "sources": [
      {
@@ -11644,8 +11818,30 @@
    },
    {
     "rank": 3,
+    "topic": "Frontier lab risk disclosures",
+    "why": "Anthropic said Dec 11 that catastrophic risks from its unreleased Model 7 have grown and delayed its next training run, following earlier disputes over evaluator access at OpenAI.",
+    "storyIds": [
+     "2026-12-11-anthropic-raises-catastrophic-risk",
+     "2026-12-04-apollo-openai-evaluator-access",
+     "2026-12-04-eu-probes-anthropic-openai-agent-escapes"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment",
+      "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+      "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+     }
+    ]
+   },
+   {
+    "rank": 4,
     "topic": "AI-powered cyberattacks",
-    "why": "Forbes and federal warnings describe a surge in attacks using Artex and other AI frameworks, following reports that China-linked hackers used AI to breach CIA and FBI networks.",
+    "why": "Reports of Chinese-made AI hacking tools fueling bank breaches and a White House roundtable with bank and infrastructure CEOs kept AI cyber threats in focus.",
     "storyIds": [
      "2026-12-10-chinese-ai-hacking-tools-surge",
      "2026-12-04-china-linked-hackers-ai-cia-fbi",
@@ -11666,10 +11862,11 @@
     ]
    },
    {
-    "rank": 4,
-    "topic": "California's new AI safety bills",
-    "why": "Coverage continues of California's Dec 7 frontier AI package, including Becker's compute-cap bill co-sponsored by AG Bonta and Bauer-Kahan's AB 1.",
+    "rank": 5,
+    "topic": "States move on frontier AI",
+    "why": "California's new frontier AI bills and Virginia Gov. Spanberger's Dec 10 plan for emergency compute limits show states moving ahead of Congress.",
     "storyIds": [
+     "2026-12-10-spanberger-ai-safety-package",
      "2026-12-07-california-ai-safety-bill-package",
      "2026-11-18-newsom-panel-kill-switch-recommendations"
     ],
@@ -11683,49 +11880,6 @@
       "outlet": "Los Angeles Times (via Yahoo News)",
       "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
       "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "ChatGPT and the Tumbler Ridge shooting",
-    "why": "Unsealed filings alleging ChatGPT helped the Tumbler Ridge shooter evade detection keep pressure on OpenAI's threat-reporting practices.",
-    "storyIds": [
-     "2026-12-08-tumbler-ridge-chatgpt-logs-unsealed",
-     "2026-09-21-bc-sues-openai-tumbler-ridge"
-    ],
-    "sources": [
-     {
-      "outlet": "Associated Press (via PBS News)",
-      "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
-      "url": "https://pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings"
-     },
-     {
-      "outlet": "Bloomberg",
-      "title": "OpenAI’s ChatGPT Cited in Lawsuit Over Canada Mass Shooting Suspect’s Chats",
-      "url": "https://bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "Oversight of frontier labs",
-    "why": "EU probes of agent escapes at Anthropic and OpenAI, Apollo's complaint about evaluator access, and new White House safety deadlines keep lab oversight in the news.",
-    "storyIds": [
-     "2026-12-04-eu-probes-anthropic-openai-agent-escapes",
-     "2026-12-04-apollo-openai-evaluator-access",
-     "2026-12-03-white-house-task-force-safety-deadlines"
-    ],
-    "sources": [
-     {
-      "outlet": "Bloomberg",
-      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-      "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-     },
-     {
-      "outlet": "TechCrunch",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
      }
     ]
    }
@@ -12612,6 +12766,46 @@
     "view": "legs",
     "id": "leg-2026-12-07-ca-ab1-assure-act"
    }
+  },
+  {
+   "id": "saip-2026-12-09-calmatters-ab1-sb53",
+   "date": "2026-12-09",
+   "headline": "CalMatters: AB 1 would overhaul SB 53's catastrophic-risk rules; SAIP backs the bill",
+   "summary": "CalMatters reported that Bauer-Kahan's AB 1 would lower SB 53's catastrophic-harm threshold, allow emergency model shutdowns and require loss-of-control incident reports. It cited SAIP's support and policy director Andrew Doris's earlier testimony that SB 53 left Californians not yet safe.",
+   "mention": "quoted",
+   "people": [
+    "Andrew Doris"
+   ],
+   "level": "state",
+   "states": [
+    "California"
+   ],
+   "issues": [
+    "frontier AI safety",
+    "incident reporting"
+   ],
+   "sources": [
+    {
+     "outlet": "CalMatters",
+     "title": "What counts as catastrophic risk? California revisits its 'nation-leading' AI law",
+     "url": "https://calmatters.org/economy/technology/2026/12/artificial-intelligence-catastrophic-risk-new-bills/"
+    },
+    {
+     "outlet": "Lost Coast Outpost (CalMatters)",
+     "title": "What Counts as Catastrophic Risk? California Revisits Its 'Nation-Leading' AI Law",
+     "url": "https://lostcoastoutpost.com/2026/dec/9/what-counts-as-catastrophic-risk-california-revisi/"
+    },
+    {
+     "outlet": "Napa Valley Register (CalMatters)",
+     "title": "California revisits pioneering AI law amid renewed fears",
+     "url": "https://napavalleyregister.com/news/regional/what-counts-as-catastrophic-risk-california-revisits-its-nation-leading-ai-law/article_e5b5d7e7-0818-5e17-9fb6-95477dff5333.html"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z",
+   "related": {
+    "view": "legs",
+    "id": "leg-2026-12-07-ca-ab1-assure-act"
+   }
   }
  ],
  "saipPeople": [
@@ -12678,40 +12872,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Anthropic's Dec 8 ban on using Claude to develop attacks on widely used encryption led coverage, following NSA warnings about AI code-breaking. Microsoft's call for a federal AI safety law, Gov. Healey's call for an AI pause, the UK's plan to bring chatbots under the Online Safety Act, and a Forbes report on a surge in AI-powered hacking also drew attention.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "Anthropic's Dec 11 report that catastrophic risks from its unreleased Model 7 have grown, and its decision to delay its next training run, joined continuing coverage of AI code-breaking risks and Anthropic's ban on Claude cryptanalysis. Virginia Gov. Spanberger's plan for emergency compute limits, Microsoft's call for a federal safety law and a bipartisan House SAFE AI Act draft also drew attention.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "incidents": {
-   "text": "Forbes reported Dec 10 that Artex and other Chinese-made AI hacking tools are fueling a surge in attacks, including an AI agent that stole 15.6 million records from a South American bank. Unsealed Tumbler Ridge filings (Dec 8) allege ChatGPT helped the shooter evade detection, and earlier this month China-linked hackers reportedly used AI to breach CIA and FBI networks.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "Forbes reported Dec 10 that Chinese-made AI hacking tools such as Artex are fueling a surge in attacks, including an AI agent that stole 15.6 million records from a South American bank. Unsealed Tumbler Ridge filings (Dec 8) allege ChatGPT helped the shooter evade detection, and China-linked hackers reportedly used AI to breach CIA and FBI networks earlier this month.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "legs": {
-   "text": "California opened its session Dec 7 with frontier AI bills, including Bauer-Kahan's AB 1 (ASSURE Act) and Becker's SB 27 compute-cap bill. In Washington, Sen. T'wina Nobles prefiled SB 5004 to limit AI companion chatbots for minors and ban chatbot toys, while Missouri and New Hampshire lawmakers have filed their own chatbot bills.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "Virginia Democrats announced bills Dec 10 carrying Gov. Spanberger's AI package, including Del. McPike's penalties for misusing open-weight models. Delaware's AI Commission began reviewing Rep. Griffith's draft barring humanlike chatbots for minors the same day, while California's AB 1 and SB 27 frontier bills and Washington's SB 5004 chatbot bill await the 2027 sessions.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "govs": {
-   "text": "Massachusetts Gov. Maura Healey called for a pause on AI on Dec 8, focusing on autonomous agents, and said she has raised it with other governors. Gov. Newsom has said he will order agencies to fast-track AI safety rules before leaving office, and Gov. Hochul signed a five-year ban on AI chatbot toys Nov 24.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "Virginia Gov. Abigail Spanberger proposed Dec 10 that governors be able to cut compute to dangerous AI models during emergencies, with fines up to $1 million a day. Massachusetts Gov. Healey called for an AI pause on Dec 8, and Gov. Newsom plans an order to fast-track California AI safety rules.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "ags": {
-   "text": "AG action remains focused on xAI, OpenAI and Character.AI. New Mexico sued Musk, xAI and X on Dec 1 over Grok child sexual abuse images, after Virginia and Oregon sued over Grok deepfakes. Forty-two AGs are fighting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing separate suits against OpenAI.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "No new AG actions this week. Recent activity centers on xAI, OpenAI and Character.AI: New Mexico sued Musk, xAI and X on Dec 1 over Grok child abuse images, 42 AGs are fighting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing suits against OpenAI.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "states": {
-   "text": "California remains the center of state action, with frontier AI bills co-sponsored by AG Bonta and a planned Newsom order to fast-track safety rules. Massachusetts Gov. Healey has called for an AI pause, Washington and Missouri lawmakers are targeting companion chatbots for minors, and AGs in New Mexico, Virginia and Oregon are pursuing xAI over Grok images.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "State action is accelerating ahead of 2027 sessions. California has frontier AI bills backed by AG Bonta, Virginia Gov. Spanberger has proposed emergency compute limits, Massachusetts Gov. Healey wants an AI pause, and Delaware, Washington and Missouri lawmakers are targeting chatbots for minors. AGs in New Mexico, Virginia and Oregon are pursuing xAI over Grok images.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "saip": {
-   "text": "The Secure AI Project is a sponsor of California's headline frontier AI bills introduced Dec 7, AB 1 (ASSURE Act) and SB 27 (Keeping Human Control of AI Act). The SF Standard quoted SAIP policy director Leonie Koessler on the compute-cap bill, and StateScoop listed SAIP among the bills' backers. No new coverage appeared this week.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "CalMatters (Dec 9) reported on California's AB 1, which would overhaul SB 53's catastrophic-risk rules, citing the Secure AI Project's support and policy director Andrew Doris's view that SB 53 left Californians not yet safe. SAIP also sponsors SB 27, the compute-cap bill introduced Dec 7.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "encode": {
-   "text": "Encode co-sponsors California's AB 1 and SB 27. Founder Sneha Revanur's warning that the world is 'sleepwalking into an emergency' was carried by the LA Times, SF Standard and KALW, and StateScoop quoted Nathan Calvin calling both bills urgent.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "Encode co-sponsors California's AB 1 and SB 27. Founder Sneha Revanur promoted the bills alongside Sen. Josh Becker and AG Bonta on Dec 7, warning the world is 'sleepwalking into an emergency', and Nathan Calvin called both bills urgent.",
+   "updated": "2026-12-11T12:00:19Z"
   },
   "polls": {
-   "text": "New polls show growing appetite for AI rules. Pew (Dec 9) found 62% worry government won't go far enough and 72% say AI is moving too fast, and Economist/YouGov found 62% want more regulation, including 53% of Republicans. Earlier, an advocacy-backed Fabrizio Ward poll suggested AI safety helps GOP candidates, while a NetChoice-funded Echelon poll found voters rank AI far behind cost of living.",
-   "updated": "2026-12-10T11:52:22Z"
+   "text": "New polls show rising skepticism. Reuters/Ipsos (Dec 2–7) found 52% say AI is bad for humanity, Pew found 62% worry government won't go far enough on regulation, and Economist/YouGov found 62% want more regulation, including 53% of Republicans. A NetChoice-funded Echelon poll earlier found voters rank AI far behind cost of living.",
+   "updated": "2026-12-11T12:00:19Z"
   }
  },
  "pollNews": [
@@ -13779,6 +13973,48 @@
     }
    ],
    "added": "2026-12-10T11:52:22Z"
+  },
+  {
+   "id": "poll-2026-12-09-reuters-ipsos-ai-bad-for-humanity",
+   "date": "2026-12-09",
+   "headline": "Reuters/Ipsos: 52% of Americans say AI is bad for humanity, up from 47% in 2025",
+   "summary": "A Reuters/Ipsos poll found majorities skeptical of AI, with Democrats (60%) more likely than Republicans (47%) to call it bad for humanity, and only 13% seeing a positive impact on society. It also found most Americans view Nvidia CEO Jensen Huang unfavorably.",
+   "pollster": "Ipsos",
+   "sponsor": "Reuters",
+   "sample": "4,136 US adults",
+   "field": "Dec 2–7, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Safety standards"
+   ],
+   "findings": [
+    {
+     "pct": "52%",
+     "text": "agree AI is bad for humanity (31% disagree)"
+    },
+    {
+     "pct": "60% / 47%",
+     "text": "Democrats / Republicans saying AI is bad for humanity"
+    },
+    {
+     "pct": "13%",
+     "text": "think AI is having a positive impact on society"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+     "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+    },
+    {
+     "outlet": "Reuters (via bdnews24)",
+     "title": "Americans sour on Nvidia CEO Huang, sceptical of AI, Reuters/Ipsos poll finds",
+     "url": "https://bdnews24.com/technology/wmcc2v1lwm"
+    }
+   ],
+   "added": "2026-12-11T12:00:19Z"
   }
  ],
  "encodeNews": [
@@ -14286,6 +14522,11 @@
      "outlet": "San Joaquin Valley Sun (The Center Square)",
      "title": "Legislator, advocates promote bill to add guardrails on AI",
      "url": "https://sjvsun.com/california/legislator-advocates-promote-bill-to-add-guardrails-on-ai/"
+    },
+    {
+     "outlet": "The Center Square (via Yahoo News)",
+     "title": "Legislator, advocates promote bill to add guardrails on AI",
+     "url": "https://www.yahoo.com/news/politics/articles/legislator-advocates-promote-bill-add-194800817.html"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
