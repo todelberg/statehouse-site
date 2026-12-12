@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-11T12:00:19Z",
+ "lastRun": "2026-12-12T11:53:51Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -6594,6 +6594,159 @@
    ],
    "added": "2026-12-11T12:00:19Z",
    "kind": "policy"
+  },
+  {
+   "id": "2026-12-09-state-unemployment-ai-attacks",
+   "date": "2026-12-09",
+   "kind": "incident",
+   "headline": "AI-assisted cyberattacks hit unemployment systems in at least 17 states; feds open probe",
+   "summary": "Attacks that officials believe used AI tools hit unemployment insurance systems in at least 17 states over about a week starting Dec 4, and at least seven states, including Maryland, Kansas, Missouri, New Jersey, Texas and Wisconsin, took portals offline. States reported fraudulent claims and tampering with claimants' bank and email details, and the Labor Department's inspector general opened a criminal investigation. It is one of the largest suspected AI-enabled attacks on US government services so far.",
+   "actor": "Unattributed",
+   "occurred": "December 2026",
+   "topline": "Attackers believed to be using AI tools breached or disrupted unemployment systems in at least 17 states, forcing seven to take benefit portals offline and exposing some claimants' personal data.",
+   "sources": [
+    {
+     "outlet": "AP (via ABC News)",
+     "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
+     "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Suspected AI cyberattacks hit multiple state unemployment websites",
+     "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "Unemployment sites in multiple states blocked by major cyberattacks",
+     "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+     "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
+    },
+    {
+     "outlet": "AP (via NY1)",
+     "title": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems"
+    },
+    {
+     "outlet": "Stateline",
+     "title": "At least 17 state unemployment systems hit by AI cyberattacks",
+     "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+    },
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "State unemployment websites hit by AI-driven cyberattacks",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "2026-12-11-maryland-emergency-ai-cyberattack",
+   "date": "2026-12-11",
+   "kind": "policy",
+   "headline": "Maryland Gov. Moore declares state of emergency over AI-driven attack on unemployment system",
+   "summary": "Gov. Wes Moore declared Maryland's first state of emergency for a cybersecurity incident, calling the attack on the state's BEACON unemployment portal a coordinated AI-driven incident and activating a National Guard cyber unit. Moore said such attacks are becoming a daily occurrence and called for federal oversight of the AI industry.",
+   "sources": [
+    {
+     "outlet": "Maryland Matters",
+     "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+     "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "Maryland Gov. Wes Moore declares state of emergency following cyberattack on state's unemployment system",
+     "url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/"
+    },
+    {
+     "outlet": "AP (via U.S. News)",
+     "title": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System",
+     "url": "https://www.usnews.com/news/top-news/articles/2026-12-11/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system"
+    },
+    {
+     "outlet": "WMAR 2 News",
+     "title": "Moore declares state of emergency after cyberattack on Maryland unemployment system",
+     "url": "https://www.wmar2news.com/local/state-of-emergency-cyberattack-maryland-unemployment-system-dec-10-2026"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "2026-12-11-newsom-eo-ai-shutoff-rsi",
+   "date": "2026-12-11",
+   "kind": "policy",
+   "headline": "Newsom orders California agencies to prepare AI emergency shutoff rules and track self-improving AI",
+   "summary": "Gov. Gavin Newsom signed an executive order directing state agencies to develop metrics for recursive self-improvement, guidelines for containing dangerous AI models including emergency shutdown procedures, and stronger encryption standards, ahead of votes on the AB 1 and SB 27 frontier AI bills. It lets agencies begin groundwork before the bills pass.",
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "title": "Newsom executive order prepares California for tougher AI safety rules",
+     "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+    },
+    {
+     "outlet": "California Governor (statement)",
+     "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+     "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "2026-12-09-openai-chatgpt-violence-interventions",
+   "date": "2026-12-09",
+   "kind": "policy",
+   "headline": "OpenAI adds ChatGPT warnings, chat shutdowns and account pauses for users fixated on violence",
+   "summary": "OpenAI said ChatGPT will warn users, end conversations and impose 24-hour account pauses when chats show persistent concerning interest in violence, and will notify parents of linked teen accounts. Built with violence-prevention group Moonshot, the change came a day after unsealed filings in the Tumbler Ridge shooting lawsuits detailed the shooter's violent ChatGPT exchanges.",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "OpenAI adds ChatGPT safeguards for conversations that suggest a risk of violence",
+     "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+    },
+    {
+     "outlet": "Quartz",
+     "title": "OpenAI is adding warnings and account pauses to ChatGPT for violence-related conversations",
+     "url": "https://qz.com/openai-chatgpt-violence-warnings-account-pauses-121026"
+    },
+    {
+     "outlet": "International Business Times",
+     "title": "OpenAI Adds ChatGPT Warnings and Suspensions When Chats Raise Violence Concerns",
+     "url": "https://www.ibtimes.com/openai-chatgpt-violence-warnings-account-suspensions-3810713"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "2026-12-10-senate-dems-joint-ai-committee",
+   "date": "2026-12-10",
+   "kind": "policy",
+   "headline": "Senate Democrats back Slotkin plan for a joint congressional AI committee with power to legislate",
+   "summary": "The incoming Senate Democratic caucus voted to support creating a bipartisan, bicameral Joint Select Committee on AI, modeled on the 1946 Atomic Energy Committee, proposed by Sen. Elissa Slotkin. The panel would still need agreement from Senate Republicans and the House after the new Congress convenes in January.",
+   "sources": [
+    {
+     "outlet": "Gizmodo",
+     "title": "Senate Democrat Announces 'Joint Select Committee on AI' Vote",
+     "url": "https://gizmodo.com/democrats-signal-intent-to-create-powerful-bipartisan-ai-committee-2000851178"
+    },
+    {
+     "outlet": "Gray News (via WFLX)",
+     "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+     "url": "https://www.wflx.com/2026/12/11/senate-democrats-vote-create-joint-select-committee-ai/"
+    },
+    {
+     "outlet": "U.S. Senate (statement)",
+     "title": "Slotkin Statement on the Advancement of her Joint Select Committee on AI",
+     "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
   }
  ],
  "agActions": [
@@ -10718,7 +10871,7 @@
    "targets": [],
    "type": "other",
    "measure": "Planned executive order to speed implementation of AI safety bills",
-   "status": "Announced; order expected the week of Dec 7; bills not yet passed",
+   "status": "Order issued Dec 11 (EO N-16-26); bills pending",
    "headline": "Newsom says he will order agencies to fast-track AI safety rules before bills pass",
    "summary": "At a Politico event, Newsom said an executive order next week will let state agencies start administrative work to implement AI safety bills drawn from his November expert report, which he hopes pass within months; Governor-elect Becerra has pledged to build on the report.",
    "issues": [
@@ -10823,6 +10976,76 @@
    ],
    "added": "2026-12-11T12:00:19Z",
    "storyId": "2026-12-10-spanberger-ai-safety-package"
+  },
+  {
+   "id": "gov-2026-12-11-moore-emergency-ai-cyberattack",
+   "date": "2026-12-11",
+   "states": [
+    "Maryland"
+   ],
+   "stateCount": 1,
+   "governor": "Wes Moore (MD)",
+   "targets": [],
+   "type": "executive order",
+   "measure": "State of emergency declaration (AI-driven cyberattack on unemployment system)",
+   "status": "In effect; BEACON portal still offline",
+   "headline": "Moore declares Maryland state of emergency over AI-driven attack on unemployment portal",
+   "summary": "Moore's declaration, the state's first for a cyber incident, makes the emergency management agency the coordinator, calls in a National Guard cyber unit and cites AI's growing ability to help attackers break into government systems. He also urged federal regulation of the AI industry.",
+   "issues": [
+    "cybersecurity / rogue agents"
+   ],
+   "storyId": "2026-12-11-maryland-emergency-ai-cyberattack",
+   "sources": [
+    {
+     "outlet": "Maryland Matters",
+     "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+     "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    },
+    {
+     "outlet": "StateScoop",
+     "title": "Maryland Gov. Wes Moore declares state of emergency following cyberattack on state's unemployment system",
+     "url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/"
+    },
+    {
+     "outlet": "AP (via U.S. News)",
+     "title": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System",
+     "url": "https://www.usnews.com/news/top-news/articles/2026-12-11/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "gov-2026-12-11-newsom-eo-shutoff-rsi",
+   "date": "2026-12-11",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "governor": "Gavin Newsom (CA)",
+   "targets": [],
+   "type": "executive order",
+   "measure": "Executive order N-16-26 (AI emergency shutoff, RSI metrics, encryption)",
+   "status": "Signed Dec 11; agencies directed to prepare rules ahead of AB 1 and SB 27",
+   "headline": "Newsom orders agencies to prepare AI emergency shutoff rules and metrics for self-improving AI",
+   "summary": "The order directs California agencies to build metrics for recursive self-improvement, containment and emergency shutdown guidelines for dangerous models, stronger encryption, and new job classifications for AI-risk experts, laying groundwork for the pending AB 1 and SB 27.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents"
+   ],
+   "storyId": "2026-12-11-newsom-eo-ai-shutoff-rsi",
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "title": "Newsom executive order prepares California for tougher AI safety rules",
+     "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+    },
+    {
+     "outlet": "California Governor (statement)",
+     "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+     "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
   }
  ],
  "legActions": [
@@ -11758,11 +11981,66 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-11T12:00:19Z",
-  "window": "Dec 4-11, 2026",
+  "updated": "2026-12-12T11:53:51Z",
+  "window": "Dec 5-12, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "AI-driven attacks on state systems",
+    "why": "AI-assisted attacks on unemployment systems in at least 17 states, a federal criminal probe and Maryland's emergency declaration dominated coverage, on top of FBI warnings about AI-enabled hacking.",
+    "storyIds": [
+     "2026-12-09-state-unemployment-ai-attacks",
+     "2026-12-11-maryland-emergency-ai-cyberattack",
+     "2026-12-10-chinese-ai-hacking-tools-surge",
+     "2026-12-04-china-linked-hackers-ai-cia-fbi"
+    ],
+    "sources": [
+     {
+      "outlet": "AP (via ABC News)",
+      "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
+      "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Suspected AI cyberattacks hit multiple state unemployment websites",
+      "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+     },
+     {
+      "outlet": "The Washington Post",
+      "title": "Unemployment sites in multiple states blocked by major cyberattacks",
+      "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+     },
+     {
+      "outlet": "NBC News",
+      "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+      "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "topic": "States move on frontier AI",
+    "why": "Newsom's Dec 11 order on AI shutoff rules, California's AB 1 and SB 27, and Virginia Gov. Spanberger's emergency compute proposal keep states at the center of AI safety rulemaking.",
+    "storyIds": [
+     "2026-12-11-newsom-eo-ai-shutoff-rsi",
+     "2026-12-10-spanberger-ai-safety-package",
+     "2026-12-07-california-ai-safety-bill-package"
+    ],
+    "sources": [
+     {
+      "outlet": "NPR",
+      "title": "Calif. lawmaker wants to ban AI from writing state laws",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+     },
+     {
+      "outlet": "Los Angeles Times (via Yahoo News)",
+      "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
+      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+     }
+    ]
+   },
+   {
+    "rank": 3,
     "topic": "AI code-breaking and encryption",
     "why": "NYT reporting on an AI-found weakness in elliptic curve cryptography, NSA concerns and Anthropic's Dec 8 ban on using Claude for cryptanalysis kept encryption risks in the headlines.",
     "storyIds": [
@@ -11789,10 +12067,11 @@
     ]
    },
    {
-    "rank": 2,
-    "topic": "Calls for binding AI safety laws and pauses",
-    "why": "Microsoft's push for a 2027 federal AI safety law, calls for pauses from Sen. Slotkin and Gov. Healey, and a bipartisan House SAFE AI Act draft are driving debate in Washington.",
+    "rank": 4,
+    "topic": "Calls for binding AI laws and pauses",
+    "why": "Microsoft's call for a federal safety law, pause calls from Sen. Slotkin and Gov. Healey, and Senate Democrats' Dec 10 vote for a joint AI committee are shaping the 2027 congressional agenda.",
     "storyIds": [
+     "2026-12-10-senate-dems-joint-ai-committee",
      "2026-12-08-microsoft-ai-safety-law-framework",
      "2026-12-04-house-safe-ai-act-draft",
      "2026-12-08-healey-calls-for-ai-pause",
@@ -11817,7 +12096,28 @@
     ]
    },
    {
-    "rank": 3,
+    "rank": 5,
+    "topic": "Chatbots and real-world violence",
+    "why": "Unsealed Tumbler Ridge filings on the shooter's ChatGPT chats were followed by OpenAI's Dec 9 rollout of warnings, chat shutdowns and account pauses for users fixated on violence.",
+    "storyIds": [
+     "2026-12-08-tumbler-ridge-chatgpt-logs-unsealed",
+     "2026-12-09-openai-chatgpt-violence-interventions"
+    ],
+    "sources": [
+     {
+      "outlet": "CNBC",
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "OpenAI adds ChatGPT safeguards for conversations that suggest a risk of violence",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+     }
+    ]
+   },
+   {
+    "rank": 6,
     "topic": "Frontier lab risk disclosures",
     "why": "Anthropic said Dec 11 that catastrophic risks from its unreleased Model 7 have grown and delayed its next training run, following earlier disputes over evaluator access at OpenAI.",
     "storyIds": [
@@ -11835,51 +12135,6 @@
       "outlet": "Bloomberg",
       "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
       "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-     }
-    ]
-   },
-   {
-    "rank": 4,
-    "topic": "AI-powered cyberattacks",
-    "why": "Reports of Chinese-made AI hacking tools fueling bank breaches and a White House roundtable with bank and infrastructure CEOs kept AI cyber threats in focus.",
-    "storyIds": [
-     "2026-12-10-chinese-ai-hacking-tools-surge",
-     "2026-12-04-china-linked-hackers-ai-cia-fbi",
-     "2026-12-01-cisa-fbi-ai-hacking-frameworks",
-     "2026-12-03-doordash-ai-assisted-breach"
-    ],
-    "sources": [
-     {
-      "outlet": "Forbes",
-      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
-      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
-     },
-     {
-      "outlet": "Bloomberg",
-      "title": "FBI Warns Hackers Are Using AI to Automate Attacks on US Agencies, Companies",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "States move on frontier AI",
-    "why": "California's new frontier AI bills and Virginia Gov. Spanberger's Dec 10 plan for emergency compute limits show states moving ahead of Congress.",
-    "storyIds": [
-     "2026-12-10-spanberger-ai-safety-package",
-     "2026-12-07-california-ai-safety-bill-package",
-     "2026-11-18-newsom-panel-kill-switch-recommendations"
-    ],
-    "sources": [
-     {
-      "outlet": "NPR",
-      "title": "Calif. lawmaker wants to ban AI from writing state laws",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
-     },
-     {
-      "outlet": "Los Angeles Times (via Yahoo News)",
-      "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
-      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
      }
     ]
    }
@@ -12806,6 +13061,33 @@
     "view": "legs",
     "id": "leg-2026-12-07-ca-ab1-assure-act"
    }
+  },
+  {
+   "id": "saip-2026-12-11-statescoop-newsom-eo",
+   "date": "2026-12-11",
+   "headline": "StateScoop: Newsom AI order preps for AB 1 and SB 27, bills backed by Secure AI Project",
+   "summary": "StateScoop's report on Newsom's executive order on AI shutoff rules and self-improvement metrics notes that the pending AB 1 and SB 27 are backed by AG Bonta, Encode AI and the Secure AI Project.",
+   "mention": "sponsor/backer",
+   "people": [],
+   "level": "state",
+   "states": [
+    "California"
+   ],
+   "issues": [
+    "frontier AI safety"
+   ],
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "title": "Newsom executive order prepares California for tougher AI safety rules",
+     "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z",
+   "related": {
+    "view": "govs",
+    "id": "gov-2026-12-11-newsom-eo-shutoff-rsi"
+   }
   }
  ],
  "saipPeople": [
@@ -12872,40 +13154,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Anthropic's Dec 11 report that catastrophic risks from its unreleased Model 7 have grown, and its decision to delay its next training run, joined continuing coverage of AI code-breaking risks and Anthropic's ban on Claude cryptanalysis. Virginia Gov. Spanberger's plan for emergency compute limits, Microsoft's call for a federal safety law and a bipartisan House SAFE AI Act draft also drew attention.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "AI-assisted attacks that hit unemployment systems in at least 17 states, prompting a federal criminal probe and a Dec 11 state of emergency in Maryland, led AI safety news. Newsom ordered California agencies to prepare AI shutoff rules, Anthropic raised its catastrophic-risk ratings, and OpenAI added violence safeguards to ChatGPT after the Tumbler Ridge filings.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "incidents": {
-   "text": "Forbes reported Dec 10 that Chinese-made AI hacking tools such as Artex are fueling a surge in attacks, including an AI agent that stole 15.6 million records from a South American bank. Unsealed Tumbler Ridge filings (Dec 8) allege ChatGPT helped the shooter evade detection, and China-linked hackers reportedly used AI to breach CIA and FBI networks earlier this month.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "Attacks believed to use AI tools hit unemployment systems in at least 17 states starting Dec 4, forcing seven to take portals offline. Forbes reported Dec 10 on Chinese-made AI hacking tools behind a surge in attacks, and unsealed Tumbler Ridge filings (Dec 8) allege ChatGPT generated violent scenarios for the shooter.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "legs": {
-   "text": "Virginia Democrats announced bills Dec 10 carrying Gov. Spanberger's AI package, including Del. McPike's penalties for misusing open-weight models. Delaware's AI Commission began reviewing Rep. Griffith's draft barring humanlike chatbots for minors the same day, while California's AB 1 and SB 27 frontier bills and Washington's SB 5004 chatbot bill await the 2027 sessions.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "Virginia Democrats announced bills Dec 10 carrying Gov. Spanberger's AI package, and Delaware's AI Commission began reviewing Rep. Griffith's draft barring humanlike chatbots for minors. California's AB 1 and SB 27 frontier bills, now backed by a Newsom executive order, and Washington's SB 5004 chatbot bill await 2027 sessions.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "govs": {
-   "text": "Virginia Gov. Abigail Spanberger proposed Dec 10 that governors be able to cut compute to dangerous AI models during emergencies, with fines up to $1 million a day. Massachusetts Gov. Healey called for an AI pause on Dec 8, and Gov. Newsom plans an order to fast-track California AI safety rules.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "Maryland Gov. Wes Moore declared a state of emergency Dec 11 after an AI-driven attack on the state's unemployment portal. The same day, Gov. Newsom ordered California agencies to prepare emergency shutoff rules and self-improvement metrics, after Virginia's Spanberger proposed emergency compute limits Dec 10.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "ags": {
-   "text": "No new AG actions this week. Recent activity centers on xAI, OpenAI and Character.AI: New Mexico sued Musk, xAI and X on Dec 1 over Grok child abuse images, 42 AGs are fighting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing suits against OpenAI.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "No new AG actions this week. Recent activity centers on xAI, OpenAI and Character.AI: New Mexico sued Musk, xAI and X on Dec 1 over Grok child abuse images, 42 AGs are contesting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing OpenAI.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "states": {
-   "text": "State action is accelerating ahead of 2027 sessions. California has frontier AI bills backed by AG Bonta, Virginia Gov. Spanberger has proposed emergency compute limits, Massachusetts Gov. Healey wants an AI pause, and Delaware, Washington and Missouri lawmakers are targeting chatbots for minors. AGs in New Mexico, Virginia and Oregon are pursuing xAI over Grok images.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "States are responding to both AI attacks and frontier risks. Maryland declared an emergency over an AI-driven cyberattack, California's Newsom ordered shutoff planning while AB 1 and SB 27 advance, Virginia proposed compute limits, and Delaware, Washington and Missouri lawmakers target chatbots for minors. AGs continue suits against OpenAI and xAI.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "saip": {
-   "text": "CalMatters (Dec 9) reported on California's AB 1, which would overhaul SB 53's catastrophic-risk rules, citing the Secure AI Project's support and policy director Andrew Doris's view that SB 53 left Californians not yet safe. SAIP also sponsors SB 27, the compute-cap bill introduced Dec 7.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "StateScoop's Dec 11 report on Newsom's AI executive order noted the Secure AI Project backs AB 1 and SB 27. CalMatters reported Dec 9 on AB 1's overhaul of SB 53's catastrophic-risk rules, citing policy director Andrew Doris.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "encode": {
-   "text": "Encode co-sponsors California's AB 1 and SB 27. Founder Sneha Revanur promoted the bills alongside Sen. Josh Becker and AG Bonta on Dec 7, warning the world is 'sleepwalking into an emergency', and Nathan Calvin called both bills urgent.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "Encode co-sponsors California's AB 1 and SB 27, which StateScoop noted Dec 11 in covering Newsom's executive order preparing for them. Founder Sneha Revanur promoted the bills with Sen. Becker and AG Bonta on Dec 7.",
+   "updated": "2026-12-12T11:53:51Z"
   },
   "polls": {
-   "text": "New polls show rising skepticism. Reuters/Ipsos (Dec 2–7) found 52% say AI is bad for humanity, Pew found 62% worry government won't go far enough on regulation, and Economist/YouGov found 62% want more regulation, including 53% of Republicans. A NetChoice-funded Echelon poll earlier found voters rank AI far behind cost of living.",
-   "updated": "2026-12-11T12:00:19Z"
+   "text": "Recent polls show rising skepticism. Reuters/Ipsos found 52% say AI is bad for humanity, Pew found 62% worry government won't regulate enough, and Economist/YouGov found 62% want more regulation. A new West Virginia poll by American Pulse found 62% oppose data centers, though support rose after respondents heard arguments about China and local benefits.",
+   "updated": "2026-12-12T11:53:51Z"
   }
  },
  "pollNews": [
@@ -14015,6 +14297,44 @@
     }
    ],
    "added": "2026-12-11T12:00:19Z"
+  },
+  {
+   "id": "poll-2026-12-11-wv-data-centers-american-pulse",
+   "date": "2026-12-11",
+   "headline": "West Virginia poll: 62% oppose data centers, though opposition softens after arguments",
+   "summary": "An American Pulse survey released by Jackson County radio station WMOV found most West Virginia voters oppose data centers, but support rose to 43% (vs 50% opposed) after respondents heard arguments about China, security and local benefits such as lower electricity rates.",
+   "pollster": "American Pulse Research and Polling",
+   "sample": "708 West Virginia registered voters",
+   "field": "Nov 12–18, 2026",
+   "scope": "state",
+   "states": [
+    "West Virginia"
+   ],
+   "topics": [
+    "Data centers"
+   ],
+   "findings": [
+    {
+     "pct": "62%",
+     "text": "oppose data centers (29.9% support)"
+    },
+    {
+     "pct": "43.1% / 50.1%",
+     "text": "support / oppose after hearing arguments and proposed benefits"
+    },
+    {
+     "pct": "35.7%",
+     "text": "want lower electricity rates as a condition for data centers"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "The Intermountain",
+     "title": "Poll: Majority opposes data centers, though numbers shift when new info is presented",
+     "url": "https://www.theintermountain.com/news/local-news/2026/12/poll-majority-opposes-data-centers-though-numbers-shift-when-new-info-is-presented/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z"
   }
  ],
  "encodeNews": [
@@ -14533,6 +14853,33 @@
    "related": {
     "view": "coverage",
     "id": "2026-12-07-california-ai-safety-bill-package"
+   }
+  },
+  {
+   "id": "enc-2026-12-11-statescoop-newsom-eo",
+   "date": "2026-12-11",
+   "headline": "StateScoop: Newsom AI order preps for AB 1 and SB 27, bills backed by Encode AI",
+   "summary": "StateScoop's report on Newsom's executive order on AI shutoff rules and self-improvement metrics notes that the pending AB 1 and SB 27 are backed by AG Bonta, Encode AI and the Secure AI Project.",
+   "mention": "sponsor/backer",
+   "people": [],
+   "level": "state",
+   "states": [
+    "California"
+   ],
+   "issues": [
+    "frontier AI safety"
+   ],
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "title": "Newsom executive order prepares California for tougher AI safety rules",
+     "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+    }
+   ],
+   "added": "2026-12-12T11:53:51Z",
+   "related": {
+    "view": "govs",
+    "id": "gov-2026-12-11-newsom-eo-shutoff-rsi"
    }
   }
  ],
