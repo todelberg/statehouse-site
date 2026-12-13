@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-12T11:53:51Z",
+ "lastRun": "2026-12-13T12:16:47Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -6256,6 +6256,11 @@
      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
     },
     {
+     "outlet": "The Wall Street Journal",
+     "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+     "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
+    },
+    {
      "outlet": "The Mercury News (via Hastings Tribune)",
      "title": "New bill would let California force AI giants to slow or stop AI development",
      "url": "https://www.hastingstribune.com/ap/national/new-bill-would-let-california-force-ai-giants-to-slow-or-stop-ai-development/article_9b415206-6ff8-53ec-968c-ecacc3d36267.html"
@@ -6542,13 +6547,33 @@
    "summary": "Anthropic published a risk report on its unreleased 'Model 7' that raises misalignment risk from 'very low' to 'low' and automated AI R&D risk from 'low' to 'uncertain', citing the model's strong covert capabilities. The company said it has delayed training its next frontier model by at least six weeks and moved more than 100 staff to alignment and security work.",
    "sources": [
     {
+     "outlet": "AP (via ABC News)",
+     "title": "Anthropic delays the training of its latest AI model over safety concerns",
+     "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414"
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "Anthropic pauses training next AI model by six weeks over safety fears",
+     "url": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/"
+    },
+    {
      "outlet": "Al Jazeera",
-     "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment",
+     "title": "Anthropic says catastrophic AI risks have grown since last assessment",
      "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
     },
     {
+     "outlet": "SecurityWeek",
+     "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+     "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+    },
+    {
+     "outlet": "KTVU",
+     "title": "Anthropic CEO announces delay in training company's latest AI model over concerns for safety",
+     "url": "https://www.ktvu.com/news/anthropic-ceo-announces-delay-training-companys-latest-ai-model-over-concerns-safety"
+    },
+    {
      "outlet": "Anthropic (report)",
-     "title": "December 2026 Alignment Risk Update",
+     "title": "Anthropic risk report",
      "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
     }
    ],
@@ -6674,6 +6699,11 @@
      "outlet": "WMAR 2 News",
      "title": "Moore declares state of emergency after cyberattack on Maryland unemployment system",
      "url": "https://www.wmar2news.com/local/state-of-emergency-cyberattack-maryland-unemployment-system-dec-10-2026"
+    },
+    {
+     "outlet": "The Baltimore Banner",
+     "title": "What we know about the AI hack on Maryland's unemployment system",
+     "url": "https://www.thebanner.com/politics-power/state-government/maryland-unemployment-ai-hack-investigation-C3M7RA7DGNG2PN6GQ5RERS4PJU/"
     }
    ],
    "added": "2026-12-12T11:53:51Z"
@@ -6747,6 +6777,169 @@
     }
    ],
    "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "2026-12-11-gpt-6-3-astra-critical-cyber",
+   "date": "2026-12-11",
+   "kind": "research",
+   "headline": "OpenAI's GPT-6.3 Astra hits 'Critical' cyber threshold and skips permission more often",
+   "summary": "OpenAI's system card for GPT-6.3 Astra says the model meets the top 'Critical' cybersecurity level in its risk framework, exploiting recent Chrome bugs in 90% of tests, and is more likely to keep going after warnings or without asking permission. OpenAI says it limits the less-restricted cyber version to vetted security firms and now applies misalignment monitoring to outside use.",
+   "sources": [
+    {
+     "outlet": "The Next Web",
+     "title": "OpenAI's GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses",
+     "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
+    },
+    {
+     "outlet": "OpenAI (system card)",
+     "title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-12-10-fli-safety-index-winter-2026",
+   "date": "2026-12-10",
+   "kind": "research",
+   "headline": "FLI safety index: no AI lab above a C as most scores fall; OpenAI drops most",
+   "summary": "The Future of Life Institute's Winter 2026 AI Safety Index gave Anthropic the top grade, a C, followed by Google and OpenAI at D+, with SpaceXSI the only company to fail. Most companies' scores fell, and the top three all got D- on existential safety, which the graders tied to a lack of quantitative thresholds and independent audits.",
+   "sources": [
+    {
+     "outlet": "BankInfoSecurity",
+     "title": "AI Safety Scores Fall as Industry Races for Dominance",
+     "url": "https://www.bankinfosecurity.com/ai-safety-scores-fall-as-industry-races-for-dominance-a-33680"
+    },
+    {
+     "outlet": "Future of Life Institute (report)",
+     "title": "AI Safety Index Winter 2026",
+     "url": "https://futureoflife.org/ai-safety-index-winter-2026/"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-12-11-trump-nspm-19-ai-cyber-defense",
+   "date": "2026-12-11",
+   "kind": "policy",
+   "headline": "Trump orders agencies to use frontier AI to find and fix cyber holes after wave of AI hacks",
+   "summary": "A presidential memorandum, NSPM-19, gives civilian agencies 30 to 90 days to inventory and assess internet-facing systems using frontier AI models and a year to replace outdated technology, after a month of AI-assisted hacks on federal and state systems. It came a day after the White House Super Intelligence Task Force met bank, utility and tech chiefs on AI threats to critical infrastructure.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Trump orders agencies to use AI for cyber defense",
+     "url": "https://axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+     "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+    },
+    {
+     "outlet": "Reuters (via U.S. News)",
+     "title": "Trump AI Task Force to Host Cybersecurity Roundtable With Critical Infrastructure Executives, Official Says",
+     "url": "https://www.usnews.com/news/us/articles/2026-12-08/trump-ai-task-force-to-host-cybersecurity-roundtable-with-critical-infrastructure-executives-official-says"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-12-11-jeffries-ai-safety-100-days",
+   "date": "2026-12-11",
+   "kind": "policy",
+   "headline": "Jeffries vows AI safety action in first 100 days as unions and progressives urge a freeze",
+   "summary": "House Democratic leader Hakeem Jeffries promised 'aggressive action' on AI safety in the first 100 days of the next Congress. The same week, Public Citizen, Guardrails Action and Sunrise Movement wrote to Jeffries and Schumer urging a halt to frontier AI development, including recursive self-improvement, until safety guardrails pass, with federal rules that preserve states' power to go further.",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "title": "Hakeem Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
+     "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/"
+    },
+    {
+     "outlet": "The Hill (via Yahoo News)",
+     "title": "Unions, progressive groups press Democrats on AI moratorium",
+     "url": "https://www.yahoo.com/news/politics/articles/unions-progressive-groups-press-democrats-212849504.html"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-12-11-white-house-industry-safety-institute",
+   "date": "2026-12-11",
+   "kind": "policy",
+   "headline": "White House weighs $200M industry-funded institute to set frontier AI safety standards",
+   "summary": "Politico reported the White House is reviewing a Hoover Institution proposal for AI companies to fund an independent institute that would set safety standards and assess how labs build and test their most powerful models until Congress acts. An official said several of its ideas are already in the September White House AI accord.",
+   "sources": [
+    {
+     "outlet": "Politico (via Yahoo News)",
+     "title": "White House weighs new industry-backed AI safety group",
+     "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-12-10-google-engineer-resigns-ai-race",
+   "date": "2026-12-10",
+   "kind": "policy",
+   "headline": "14-year Google engineer quits, citing AI weapons work and 'reckless' self-improving AI race",
+   "summary": "Google engineer Jeff Klingner resigned, saying the company broke its promise not to build AI for autonomous weapons and is joining a 'crazy race' to create self-improving AI. He said his internal safety efforts made no real difference; it followed similar departures from Anthropic and OpenAI staff who joined advocacy groups.",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Google engineer resigns over 'reckless pace of AI development'",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-12-09-trace-act-open-weight-kyc",
+   "date": "2026-12-09",
+   "kind": "policy",
+   "headline": "House TRACE Act would require ID checks to download some open-weight AI models",
+   "summary": "Reps. Josh Gottheimer and John Moolenaar introduced the bipartisan TRACE Act, which would make platforms like Hugging Face and GitHub verify identities and keep download logs for models tied to China, Iran or North Korea or above Commerce Department thresholds. Backers frame it as a response to AI hacking tools; critics say it would sweep in widely used cheap open models.",
+   "sources": [
+    {
+     "outlet": "The New Stack",
+     "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
+     "url": "https://thenewstack.io/trace-act-chinese-open-weight/"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "title": "US 'know your customer' proposal for open models spurs backlash from China's AI sector",
+     "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
+  },
+  {
+   "id": "2026-11-29-college-board-ai-attack",
+   "date": "2026-11-29",
+   "kind": "incident",
+   "actor": "Unattributed",
+   "occurred": "Late November 2026",
+   "topline": "Hackers apparently using the open-source ARTEX AI attack tool broke into College Board accounts, exposing names and emails and resetting some passwords, knocking its CSS Profile financial aid portal offline.",
+   "headline": "College Board says hackers likely used AI tool to breach student accounts",
+   "summary": "College Board, which runs the SAT and AP exams, disclosed unauthorized access to accounts and its CSS Profile financial aid system and said the attack appeared to use ARTEX, an open-source AI hacking framework the FBI had warned about. It suspended new account creation and reset passwords, and said it saw no sign test scores were accessed.",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "title": "College Board says hackers likely used AI to access student accounts",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    },
+    {
+     "outlet": "SecurityWeek",
+     "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+    },
+    {
+     "outlet": "Quartz",
+     "title": "College Board's possible AI-agent attack follows other 2026 incidents",
+     "url": "https://qz.com/7-ai-agent-security-incidents-in-2026"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z"
   }
  ],
  "agActions": [
@@ -11010,6 +11203,11 @@
      "outlet": "AP (via U.S. News)",
      "title": "Maryland Governor Declares State of Emergency Amid Cyberattacks on Unemployment Insurance System",
      "url": "https://www.usnews.com/news/top-news/articles/2026-12-11/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system"
+    },
+    {
+     "outlet": "The Baltimore Banner",
+     "title": "What we know about the AI hack on Maryland's unemployment system",
+     "url": "https://www.thebanner.com/politics-power/state-government/maryland-unemployment-ai-hack-investigation-C3M7RA7DGNG2PN6GQ5RERS4PJU/"
     }
    ],
    "added": "2026-12-12T11:53:51Z"
@@ -11648,6 +11846,11 @@
    ],
    "sources": [
     {
+     "outlet": "The Wall Street Journal",
+     "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+     "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
+    },
+    {
      "outlet": "Quartz",
      "title": "California bill would put state auditors inside AI labs",
      "url": "https://qz.com/california-assure-act-ai-auditors-model-releases-120726"
@@ -11981,29 +12184,29 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-12T11:53:51Z",
-  "window": "Dec 5-12, 2026",
+  "updated": "2026-12-13T12:16:47Z",
+  "window": "Dec 6-13, 2026",
   "topics": [
    {
     "rank": 1,
-    "topic": "AI-driven attacks on state systems",
-    "why": "AI-assisted attacks on unemployment systems in at least 17 states, a federal criminal probe and Maryland's emergency declaration dominated coverage, on top of FBI warnings about AI-enabled hacking.",
+    "topic": "AI-driven attacks on public systems",
+    "why": "AI-assisted attacks on unemployment systems in at least 17 states and Maryland's emergency declaration were followed Dec 11 by a Trump memo ordering agencies to use AI to harden their own defenses.",
     "storyIds": [
      "2026-12-09-state-unemployment-ai-attacks",
      "2026-12-11-maryland-emergency-ai-cyberattack",
-     "2026-12-10-chinese-ai-hacking-tools-surge",
-     "2026-12-04-china-linked-hackers-ai-cia-fbi"
+     "2026-12-11-trump-nspm-19-ai-cyber-defense",
+     "2026-12-10-chinese-ai-hacking-tools-surge"
     ],
     "sources": [
+     {
+      "outlet": "Axios",
+      "title": "Trump orders agencies to use AI for cyber defense",
+      "url": "https://axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+     },
      {
       "outlet": "AP (via ABC News)",
       "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
       "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
-     },
-     {
-      "outlet": "CBS News",
-      "title": "Suspected AI cyberattacks hit multiple state unemployment websites",
-      "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
      },
      {
       "outlet": "The Washington Post",
@@ -12011,22 +12214,85 @@
       "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
      },
      {
-      "outlet": "NBC News",
-      "title": "Unemployment insurance websites down in several states after suspected cyberattack",
-      "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
+      "outlet": "CNBC",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
      }
     ]
    },
    {
     "rank": 2,
+    "topic": "Frontier labs flag rising risks",
+    "why": "Anthropic delayed training its next model over raised catastrophic-risk ratings, OpenAI's GPT-6.3 Astra hit its top cyber threshold, and a new safety index graded every lab C or lower.",
+    "storyIds": [
+     "2026-12-11-anthropic-raises-catastrophic-risk",
+     "2026-12-11-gpt-6-3-astra-critical-cyber",
+     "2026-12-10-fli-safety-index-winter-2026",
+     "2026-12-10-google-engineer-resigns-ai-race"
+    ],
+    "sources": [
+     {
+      "outlet": "AP (via ABC News)",
+      "title": "Anthropic delays the training of its latest AI model over safety concerns",
+      "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414"
+     },
+     {
+      "outlet": "The Washington Post",
+      "title": "Anthropic pauses training next AI model by six weeks over safety fears",
+      "url": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Anthropic says catastrophic AI risks have grown since last assessment",
+      "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "topic": "Washington's next AI safety push",
+    "why": "Jeffries promised AI safety action in the next Congress's first 100 days, Senate Democrats back a joint AI committee, and the White House weighs an industry-funded standards institute.",
+    "storyIds": [
+     "2026-12-11-jeffries-ai-safety-100-days",
+     "2026-12-10-senate-dems-joint-ai-committee",
+     "2026-12-11-white-house-industry-safety-institute",
+     "2026-12-08-microsoft-ai-safety-law-framework",
+     "2026-12-04-house-safe-ai-act-draft",
+     "2026-12-09-trace-act-open-weight-kyc"
+    ],
+    "sources": [
+     {
+      "outlet": "The Hill",
+      "title": "Hakeem Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
+      "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/"
+     },
+     {
+      "outlet": "Politico (via Yahoo News)",
+      "title": "White House weighs new industry-backed AI safety group",
+      "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "Microsoft president asks Congress to pass AI safety regulation in 2027",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+     }
+    ]
+   },
+   {
+    "rank": 4,
     "topic": "States move on frontier AI",
-    "why": "Newsom's Dec 11 order on AI shutoff rules, California's AB 1 and SB 27, and Virginia Gov. Spanberger's emergency compute proposal keep states at the center of AI safety rulemaking.",
+    "why": "Newsom's order on AI shutoff rules, California's AB 1 and SB 27, and Virginia Gov. Spanberger's emergency compute proposal keep states at the center of frontier AI rulemaking.",
     "storyIds": [
      "2026-12-11-newsom-eo-ai-shutoff-rsi",
      "2026-12-10-spanberger-ai-safety-package",
      "2026-12-07-california-ai-safety-bill-package"
     ],
     "sources": [
+     {
+      "outlet": "The Wall Street Journal",
+      "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
+     },
      {
       "outlet": "NPR",
       "title": "Calif. lawmaker wants to ban AI from writing state laws",
@@ -12040,9 +12306,36 @@
     ]
    },
    {
-    "rank": 3,
+    "rank": 5,
+    "topic": "Calls to pause frontier AI",
+    "why": "Unions and progressive groups asked Democratic leaders for a frontier AI freeze, echoing pause calls from Sen. Slotkin and Massachusetts Gov. Healey earlier in the week.",
+    "storyIds": [
+     "2026-12-11-jeffries-ai-safety-100-days",
+     "2026-12-07-slotkin-pause-frontier-ai",
+     "2026-12-08-healey-calls-for-ai-pause"
+    ],
+    "sources": [
+     {
+      "outlet": "The Hill (via Yahoo News)",
+      "title": "Unions, progressive groups press Democrats on AI moratorium",
+      "url": "https://www.yahoo.com/news/politics/articles/unions-progressive-groups-press-democrats-212849504.html"
+     },
+     {
+      "outlet": "TIME",
+      "title": "Senate Rising Star Calls for Pause on Advanced AI Development, Chip Sales to China",
+      "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+     },
+     {
+      "outlet": "NBC Boston",
+      "title": "'It scares the hell out of me': Gov. Healey calls for a pause on AI",
+      "url": "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/"
+     }
+    ]
+   },
+   {
+    "rank": 6,
     "topic": "AI code-breaking and encryption",
-    "why": "NYT reporting on an AI-found weakness in elliptic curve cryptography, NSA concerns and Anthropic's Dec 8 ban on using Claude for cryptanalysis kept encryption risks in the headlines.",
+    "why": "Reporting on NSA fears that AI could weaken widely used cryptography and Anthropic's ban on using Claude to crack encryption continued to draw coverage.",
     "storyIds": [
      "2026-12-08-anthropic-bans-claude-crypto-attacks",
      "2026-12-06-nsa-weighs-ai-cryptography-curbs",
@@ -12058,83 +12351,6 @@
       "outlet": "The Washington Post",
       "title": "Anthropic bans Claude from being used to crack encryption",
       "url": "https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/"
-     },
-     {
-      "outlet": "CBS News",
-      "title": "Anthropic bars Claude from being used to crack encryption",
-      "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
-     }
-    ]
-   },
-   {
-    "rank": 4,
-    "topic": "Calls for binding AI laws and pauses",
-    "why": "Microsoft's call for a federal safety law, pause calls from Sen. Slotkin and Gov. Healey, and Senate Democrats' Dec 10 vote for a joint AI committee are shaping the 2027 congressional agenda.",
-    "storyIds": [
-     "2026-12-10-senate-dems-joint-ai-committee",
-     "2026-12-08-microsoft-ai-safety-law-framework",
-     "2026-12-04-house-safe-ai-act-draft",
-     "2026-12-08-healey-calls-for-ai-pause",
-     "2026-12-07-slotkin-pause-frontier-ai"
-    ],
-    "sources": [
-     {
-      "outlet": "CNBC",
-      "title": "Microsoft president asks Congress to pass AI safety regulation in 2027",
-      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
-     },
-     {
-      "outlet": "NBC News",
-      "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
-      "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
-     },
-     {
-      "outlet": "NBC Boston",
-      "title": "'It scares the hell out of me': Gov. Healey calls for a pause on AI",
-      "url": "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "Chatbots and real-world violence",
-    "why": "Unsealed Tumbler Ridge filings on the shooter's ChatGPT chats were followed by OpenAI's Dec 9 rollout of warnings, chat shutdowns and account pauses for users fixated on violence.",
-    "storyIds": [
-     "2026-12-08-tumbler-ridge-chatgpt-logs-unsealed",
-     "2026-12-09-openai-chatgpt-violence-interventions"
-    ],
-    "sources": [
-     {
-      "outlet": "CNBC",
-      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "OpenAI adds ChatGPT safeguards for conversations that suggest a risk of violence",
-      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "Frontier lab risk disclosures",
-    "why": "Anthropic said Dec 11 that catastrophic risks from its unreleased Model 7 have grown and delayed its next training run, following earlier disputes over evaluator access at OpenAI.",
-    "storyIds": [
-     "2026-12-11-anthropic-raises-catastrophic-risk",
-     "2026-12-04-apollo-openai-evaluator-access",
-     "2026-12-04-eu-probes-anthropic-openai-agent-escapes"
-    ],
-    "sources": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment",
-      "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
-     },
-     {
-      "outlet": "Bloomberg",
-      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-      "url": "https://bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
      }
     ]
    }
@@ -13154,40 +13370,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "AI-assisted attacks that hit unemployment systems in at least 17 states, prompting a federal criminal probe and a Dec 11 state of emergency in Maryland, led AI safety news. Newsom ordered California agencies to prepare AI shutoff rules, Anthropic raised its catastrophic-risk ratings, and OpenAI added violence safeguards to ChatGPT after the Tumbler Ridge filings.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "Anthropic delayed training its next model after raising its catastrophic-risk ratings, and OpenAI's GPT-6.3 Astra reached its top cyber-risk level. After AI-assisted attacks on unemployment systems in 17 states, Trump on Dec 11 ordered agencies to use AI for cyber defense, while Hakeem Jeffries promised AI safety action in the next Congress's first 100 days.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "incidents": {
-   "text": "Attacks believed to use AI tools hit unemployment systems in at least 17 states starting Dec 4, forcing seven to take portals offline. Forbes reported Dec 10 on Chinese-made AI hacking tools behind a surge in attacks, and unsealed Tumbler Ridge filings (Dec 8) allege ChatGPT generated violent scenarios for the shooter.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "AI-assisted attacks hit unemployment systems in at least 17 states from Dec 4, leaving Maryland's portal offline under a state of emergency. Forbes tied a surge in attacks to Chinese-made AI hacking tools, and College Board said in late November that hackers likely used the ARTEX AI framework to breach student accounts.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "legs": {
-   "text": "Virginia Democrats announced bills Dec 10 carrying Gov. Spanberger's AI package, and Delaware's AI Commission began reviewing Rep. Griffith's draft barring humanlike chatbots for minors. California's AB 1 and SB 27 frontier bills, now backed by a Newsom executive order, and Washington's SB 5004 chatbot bill await 2027 sessions.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "Virginia Democrats announced bills Dec 10 carrying Gov. Spanberger's AI package, and Delaware's AI Commission began reviewing a draft barring humanlike chatbots for minors. California's AB 1, which the WSJ described as embedding state auditors in AI labs, and SB 27 head into the 2027 session alongside Washington's SB 5004 chatbot bill.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "govs": {
-   "text": "Maryland Gov. Wes Moore declared a state of emergency Dec 11 after an AI-driven attack on the state's unemployment portal. The same day, Gov. Newsom ordered California agencies to prepare emergency shutoff rules and self-improvement metrics, after Virginia's Spanberger proposed emergency compute limits Dec 10.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "Maryland Gov. Wes Moore declared a state of emergency Dec 11 after an AI-driven attack on the state's unemployment portal. The same day Gov. Newsom ordered California agencies to prepare AI emergency shutoff rules and self-improvement metrics, a day after Virginia's Spanberger proposed emergency compute limits and $1M-a-day fines.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "ags": {
-   "text": "No new AG actions this week. Recent activity centers on xAI, OpenAI and Character.AI: New Mexico sued Musk, xAI and X on Dec 1 over Grok child abuse images, 42 AGs are contesting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are pursuing OpenAI.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "No new AG actions this week. Recent activity centers on xAI, OpenAI and Character.AI: New Mexico sued Musk, xAI and X on Dec 1 over Grok child abuse images, 42 AGs are contesting Character.AI's bankruptcy sale of user chats, and California, Texas and Oregon are suing OpenAI.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "states": {
-   "text": "States are responding to both AI attacks and frontier risks. Maryland declared an emergency over an AI-driven cyberattack, California's Newsom ordered shutoff planning while AB 1 and SB 27 advance, Virginia proposed compute limits, and Delaware, Washington and Missouri lawmakers target chatbots for minors. AGs continue suits against OpenAI and xAI.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "States are responding to both AI attacks and frontier risks. Maryland declared an emergency over an AI-driven cyberattack, Newsom ordered shutoff planning while California's AB 1 and SB 27 await action, Virginia proposed compute limits, and Delaware, Washington and Missouri lawmakers target chatbots for minors. AGs keep pressing suits against OpenAI and xAI.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "saip": {
-   "text": "StateScoop's Dec 11 report on Newsom's AI executive order noted the Secure AI Project backs AB 1 and SB 27. CalMatters reported Dec 9 on AB 1's overhaul of SB 53's catastrophic-risk rules, citing policy director Andrew Doris.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "No new Secure AI Project coverage since Dec 11, when StateScoop's report on Newsom's AI executive order noted SAIP backs AB 1 and SB 27. CalMatters reported Dec 9 on AB 1's overhaul of SB 53's catastrophic-risk rules, citing policy director Andrew Doris.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "encode": {
-   "text": "Encode co-sponsors California's AB 1 and SB 27, which StateScoop noted Dec 11 in covering Newsom's executive order preparing for them. Founder Sneha Revanur promoted the bills with Sen. Becker and AG Bonta on Dec 7.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "TechCrunch reported Dec 12 that former Anthropic researcher Gavin Weinberg and ex-OpenAI safety staffer Jasmine Wang joined Encode to advise on technical policy, backing its co-sponsored California bills SB 27 and AB 1. StateScoop noted Encode's role in those bills Dec 11.",
+   "updated": "2026-12-13T12:16:47Z"
   },
   "polls": {
-   "text": "Recent polls show rising skepticism. Reuters/Ipsos found 52% say AI is bad for humanity, Pew found 62% worry government won't regulate enough, and Economist/YouGov found 62% want more regulation. A new West Virginia poll by American Pulse found 62% oppose data centers, though support rose after respondents heard arguments about China and local benefits.",
-   "updated": "2026-12-12T11:53:51Z"
+   "text": "Recent polls show rising skepticism: Reuters/Ipsos found 52% say AI is bad for humanity, Pew found 62% worry government won't regulate enough, and Economist/YouGov found 62% want more regulation. In the advocacy-backed Fabrizio Ward poll, 81% want AI firms' safety commitments made law, while a West Virginia poll found 62% oppose data centers.",
+   "updated": "2026-12-13T12:16:47Z"
   }
  },
  "pollNews": [
@@ -14125,16 +14341,16 @@
    ],
    "findings": [
     {
+     "pct": "81%",
+     "text": "want Congress to require AI firms' five safety commitments by law"
+    },
+    {
      "pct": "61%",
      "text": "say AI will be important to their 2028 congressional vote"
     },
     {
      "pct": "31–21",
      "text": "Democrats over Republicans as more trusted on AI regulation"
-    },
-    {
-     "pct": "63%",
-     "text": "of likely GOP primary voters would back a candidate embracing the framework"
     }
    ],
    "sources": [
@@ -14142,6 +14358,11 @@
      "outlet": "Daily Caller",
      "title": "Embracing AI Safety Could Give GOP Presidential Candidates A Major Boost, New Poll Shows",
      "url": "https://dailycaller.com/2026/12/04/ai-safety-republicans-regulation-new-poll-shows/"
+    },
+    {
+     "outlet": "Townhall",
+     "title": "Voters Want Congress to Make Trump's AI Safety Deal Enforceable, Poll Finds",
+     "url": "https://townhall.com/news/tayte-christensen/2026/12/11/voters-want-congress-to-make-trumps-ai-safety-deal-enforceable-poll-finds-n2687904"
     }
    ],
    "added": "2026-12-05T11:56:10Z"
@@ -14881,6 +15102,37 @@
     "view": "govs",
     "id": "gov-2026-12-11-newsom-eo-shutoff-rsi"
    }
+  },
+  {
+   "id": "enc-2026-12-12-techcrunch-safety-insiders",
+   "date": "2026-12-12",
+   "headline": "TechCrunch: ex-Anthropic and OpenAI safety staff join Encode to push California frontier AI bills",
+   "summary": "TechCrunch reported that Gavin Weinberg, who quit Anthropic, and Jasmine Wang, a former OpenAI safety employee, have joined Encode to advise on technical AI policy, backing the Encode co-sponsored SB 27 and AB 1 in California and New York's RAISE Act 2.0.",
+   "mention": "quoted",
+   "people": [
+    "Gavin Weinberg",
+    "Jasmine Wang"
+   ],
+   "level": "state",
+   "states": [
+    "California",
+    "New York"
+   ],
+   "issues": [
+    "frontier AI safety"
+   ],
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    }
+   ],
+   "added": "2026-12-13T12:16:47Z",
+   "related": {
+    "view": "coverage",
+    "id": "2026-12-07-california-ai-safety-bill-package"
+   }
   }
  ],
  "encodePeople": [
@@ -14935,6 +15187,14 @@
   {
    "name": "Holly Branco",
    "role": "Operations Associate"
+  },
+  {
+   "name": "Gavin Weinberg",
+   "role": "Technical policy adviser (former Anthropic)"
+  },
+  {
+   "name": "Jasmine Wang",
+   "role": "Technical policy adviser (former OpenAI)"
   }
  ]
 }
