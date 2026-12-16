@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-15T11:59:33Z",
+ "lastRun": "2026-12-16T12:05:33Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -7121,6 +7121,117 @@
     }
    ],
    "added": "2026-12-15T11:59:33Z"
+  },
+  {
+   "id": "2026-12-15-allstate-ai-driven-cyberattacks",
+   "date": "2026-12-15",
+   "kind": "incident",
+   "headline": "Allstate says weeks-long outage was caused by suspected AI-driven cyberattacks",
+   "summary": "In an SEC filing and a letter from CEO Tom Wilson, Allstate said AI tools built to break into or disable systems attacked it almost continuously for weeks after suspicious activity was spotted on Nov. 18, forcing it to take applications offline before Thanksgiving. The insurer has called in forensic experts and law enforcement, expects no material financial hit, and is compensating agents and customers.",
+   "actor": "Unattributed",
+   "occurred": "November to December 2026",
+   "topline": "Attackers using AI tools hit Allstate's systems almost continuously for weeks, forcing the insurer to take applications and other systems offline nationwide.",
+   "sources": [
+    {
+     "outlet": "Reuters (via StreetInsider)",
+     "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+     "url": "https://www.streetinsider.com/Reuters/Allstate+investigates+AI-driven+cyberattacks,+sees+no+material+financial+impact/27480322.html"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+     "outlet": "Bloomberg",
+     "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    },
+    {
+     "outlet": "Allstate (SEC Form 8-K)",
+     "title": "ALLSTATE CORP - Form 8-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "2026-12-15-russian-firm-ai-war-recruitment",
+   "date": "2026-12-15",
+   "kind": "incident",
+   "headline": "Anthropic, OpenAI and Meta say a Moscow firm used their AI to lure foreign men into Russia's war",
+   "summary": "The companies said a Moscow software firm, which they named as Skala Technologies, used their models and products to run fake job ads, news sites and social media marketing targeting economically vulnerable men in up to 20 countries with promises of noncombat work, while the recruits were meant for the front. The firms banned the accounts; Anthropic counted at least 190 people entering the pipeline in September and one completed enlistment. Skala denies the claims.",
+   "actor": "Anthropic, OpenAI, Meta",
+   "occurred": "2025 to September 2026",
+   "topline": "A Moscow firm misused Anthropic, OpenAI and Meta AI tools to run deceptive recruitment campaigns that funneled foreign job-seekers toward enlistment in Russia's army.",
+   "sources": [
+    {
+     "outlet": "Reuters (via KFGO)",
+     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+     "url": "https://kfgo.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Russian Firm Used AI to Lure Foreign Men to Fight in Ukraine, AI Companies Say",
+     "url": "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536"
+    },
+    {
+     "outlet": "Reuters (via WTBX)",
+     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+     "url": "https://wtbx.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "2026-12-15-g20-closes-trump-rejects-ai-regime",
+   "date": "2026-12-15",
+   "kind": "policy",
+   "headline": "G20 ends without AI rules as Trump rejects a 'globalist' AI regime and Burnham warns of imminent incident",
+   "summary": "On the summit's final day, Trump said the US totally rejects any global regime to restrict AI, though he left room for guardrail talks with China's Xi, who said Beijing is ready to cooperate. UK Prime Minister Andy Burnham warned a dangerous AI incident could be weeks or months away and said AI will top Britain's 2027 G20 presidency, while the joint declaration only indirectly touched his push.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Europe and allies start writing AI rules while the US and China stall",
+     "url": "https://thenextweb.com/news/g20-ai-rules-without-us-china"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "2026-12-15-openai-federal-ai-agency-pitch",
+   "date": "2026-12-15",
+   "kind": "policy",
+   "headline": "OpenAI's Altman and Brockman pitch Washington on a new federal AI safety agency and global body",
+   "summary": "OpenAI proposed a federal agency that could set limits on the most powerful AI systems, inspect development directly or through independent experts, and make companies fix risks before proceeding, paired with an international body for common standards. Altman floated it to G20 leaders and took it to Congress and the administration, adding that OpenAI will work with California and other states in the meantime.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+     "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "OpenAI pitches new federal AI safety agency, international panel",
+     "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/"
+    },
+    {
+     "outlet": "Quartz",
+     "title": "OpenAI proposes a new U.S. federal AI agency and global body",
+     "url": "https://qz.com/openai-federal-ai-agency-global-body-proposal-121526"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
   }
  ],
  "agActions": [
@@ -8788,7 +8899,7 @@
     "Character.AI (Character Technologies)"
    ],
    "type": "court filing",
-   "status": "Objection pending; Dec 2 Character.AI announced sale to Smirks and Pangs (over $32M) plus a $20M Disney-affiliate license, saying no under-18 accounts or data transfer; needs court approval at Dec 7-8 hearing",
+   "status": "Sale hearing opened Dec 14; AGs agreed to tentative privacy and safety terms for the Disney and platform sales; court approval pending",
    "headline": "42 AGs move to block Character.AI's bankruptcy sale of users' private chats",
    "summary": "A 42-state coalition, including California, Maryland, Connecticut and Minnesota, objected to the proposed sale of chat logs from more than 21 million US accounts, about 2.1 million registered to minors. They say the plan lacks any duty for the buyer to honor privacy policies, any chance for users to delete data, or limits on resale.",
    "issues": [
@@ -8952,6 +9063,67 @@
     }
    ],
    "added": "2026-12-15T11:59:33Z"
+  },
+  {
+   "id": "ag-2026-12-14-states-agree-character-ai-sale-terms",
+   "date": "2026-12-14",
+   "states": [
+    "Multistate coalition (40+ AGs)"
+   ],
+   "stateCount": 42,
+   "leadAg": null,
+   "targets": [
+    "Character.AI",
+    "Disney"
+   ],
+   "type": "settlement",
+   "status": "Tentative privacy and safety terms announced at Dec 14 sale hearing (D. Del. Bankruptcy Court); court approval pending",
+   "headline": "States agree to privacy and safety terms letting Character.AI sell assets to Disney and a buyer",
+   "summary": "At the bankruptcy sale hearing, Character.AI said it reached tentative deals over users' personal data, and a coalition of state attorneys general agreed to privacy and safety language allowing the license to Disney and the platform sale to an Octave Advisors-backed buyer.",
+   "issues": [
+    "child safety",
+    "privacy"
+   ],
+   "sources": [
+    {
+     "outlet": "Bloomberg Law",
+     "title": "States Agree to Character.ai Sales to Disney, Investment Firm",
+     "url": "https://news.bgov.com/ip-law/states-agree-to-character-ai-sales-to-disney-investment-firm"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "ag-2026-12-15-ny-james-subpoena-nvidia",
+   "date": "2026-12-15",
+   "states": [
+    "New York"
+   ],
+   "stateCount": 1,
+   "leadAg": "Letitia James (NY)",
+   "targets": [
+    "Nvidia"
+   ],
+   "type": "subpoena",
+   "status": "Subpoena issued in November, reported Dec 15; investigation ongoing",
+   "headline": "New York AG subpoenaed Nvidia over board's knowledge of Huang dealings with suspected chip smuggler",
+   "summary": "The Wall Street Journal reported that Letitia James's office subpoenaed Nvidia last month, probing what the board and executives knew about CEO Jensen Huang's personal affairs and his dealings with a customer US officials suspect of smuggling AI chips to China.",
+   "issues": [
+    "national security / export controls"
+   ],
+   "sources": [
+    {
+     "outlet": "Reuters (via WSAU)",
+     "title": "New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports",
+     "url": "https://wsau.com/2026/12/15/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-customer-dealings-wsj-reports/"
+    },
+    {
+     "outlet": "Reuters (via 93.3 The Drive)",
+     "title": "New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports",
+     "url": "https://www.933thedrive.com/2026/12/15/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-customer-dealings-wsj-reports/"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
   }
  ],
  "govActions": [
@@ -11497,6 +11669,42 @@
     }
    ],
    "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "gov-2026-12-15-spanberger-readiness-complex",
+   "date": "2026-12-15",
+   "states": [
+    "Virginia"
+   ],
+   "stateCount": 1,
+   "governor": "Abigail Spanberger (VA)",
+   "targets": [],
+   "type": "directive",
+   "measure": "Commonwealth Readiness Complex; Virginia National Guard cyber team activation",
+   "status": "Announced Dec 15; ~$500,000 staffing request in budget",
+   "headline": "Spanberger creates cyber 'readiness' hub and calls up Guard cyber team after AI-linked attack wave",
+   "summary": "After an AI-driven attack on Virginia's unemployment system failed and a separate intrusion reached eight state systems, Spanberger announced a 24/7 hub in Richmond to coordinate cyber and emergency response and activated a National Guard cyber team.",
+   "issues": [
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "Cardinal News",
+     "title": "Governor announces central 'hub' to mitigate threats on heels of recent cyberattacks",
+     "url": "https://cardinalnews.org/2026/12/16/governor-announces-central-hub-to-mitigate-threats-on-heels-of-recent-cyberattacks/"
+    },
+    {
+     "outlet": "FOX 5 DC (via Yahoo News)",
+     "title": "Virginia launches 24/7 readiness center, confirms state systems were hit in recent cyberattacks",
+     "url": "https://www.yahoo.com/news/us/articles/virginia-launches-24-7-readiness-155206477.html"
+    },
+    {
+     "outlet": "13News Now",
+     "title": "Virginia announces new cybersecurity plan as attacks target government systems nationwide",
+     "url": "https://www.13newsnow.com/article/tech/virginia-announces-new-cybersecurity-plan-as-attacks-target-government-systems-nationwide/291-febff1f1-e2c6-4029-a822-2ef011ec560f"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
   }
  ],
  "legActions": [
@@ -12437,22 +12645,32 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-15T11:59:33Z",
-  "window": "Dec 8-15, 2026",
+  "updated": "2026-12-16T12:05:33Z",
+  "window": "Dec 9-16, 2026",
   "topics": [
    {
     "rank": 1,
     "topic": "AI-driven cyberattacks spread",
-    "why": "After AI-assisted attacks hit state unemployment portals and Australian retailers, Reuters and AP reported a new AI-aided hacking wave that breached dozens of US federal, state and local agency servers.",
+    "why": "Allstate blamed a weeks-long outage on AI-driven attacks, adding to the AI-aided hacking wave that hit some 80 US agencies and the attacks on state unemployment portals.",
     "storyIds": [
+     "2026-12-15-allstate-ai-driven-cyberattacks",
      "2026-12-14-ai-hacking-wave-us-agencies-iis",
      "2026-12-09-state-unemployment-ai-attacks",
-     "2026-12-09-australia-ai-linked-cyberattack-wave",
      "2026-12-11-maryland-emergency-ai-cyberattack",
-     "2026-12-11-trump-nspm-19-ai-cyber-defense",
-     "2026-12-10-chinese-ai-hacking-tools-surge"
+     "2026-12-09-australia-ai-linked-cyberattack-wave",
+     "2026-12-11-trump-nspm-19-ai-cyber-defense"
     ],
     "sources": [
+     {
+      "outlet": "Reuters (via StreetInsider)",
+      "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+      "url": "https://www.streetinsider.com/Reuters/Allstate+investigates+AI-driven+cyberattacks,+sees+no+material+financial+impact/27480322.html"
+     },
+     {
+      "outlet": "Bloomberg",
+      "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
+     },
      {
       "outlet": "Reuters (via The Korea Times)",
       "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
@@ -12462,28 +12680,24 @@
       "outlet": "AP (via WTAE)",
       "title": "Hackers exploited Microsoft flaw to target U.S. government agencies, security firms say",
       "url": "https://www.wtae.com/article/microsoft-flaw-government-agencies-cyberattacks/74702278"
-     },
-     {
-      "outlet": "Axios",
-      "title": "AI-fueled chaos marches into everyday life",
-      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
-     },
-     {
-      "outlet": "AP (via ABC News)",
-      "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
-      "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
      }
     ]
    },
    {
     "rank": 2,
-    "topic": "World leaders seek AI guardrails",
-    "why": "At the G20 near Miami, leaders warned of rogue AI and pressed AI chiefs on cyberattacks, and UK Prime Minister Burnham said he will seek a global AI pact during Britain's presidency.",
+    "topic": "G20 splits on global AI rules",
+    "why": "The Miami G20 closed with Trump rejecting any global AI regime while Burnham warned a dangerous AI incident may be weeks away and vowed to make AI the UK's G20 priority.",
     "storyIds": [
+     "2026-12-15-g20-closes-trump-rejects-ai-regime",
      "2026-12-14-g20-leaders-ai-guardrails",
      "2026-12-13-g20-leaders-press-ai-ceos-cyber"
     ],
     "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+     },
      {
       "outlet": "AP (via MPR News)",
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
@@ -12493,26 +12707,54 @@
       "outlet": "Reuters (via Arab News)",
       "title": "Britain's Burnham heads to G20 with ambitious AI aims",
       "url": "https://www.arabnews.pk/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims-3009853"
-     },
-     {
-      "outlet": "ABC News (Australia)",
-      "title": "Albanese pushes for frontier AI model access in meeting with Anthropic, OpenAI, Google CEOs in Miami",
-      "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
      }
     ]
    },
    {
     "rank": 3,
+    "topic": "Washington weighs AI oversight",
+    "why": "OpenAI pitched a new federal AI safety agency as senators push a bill letting Commerce halt risky frontier models and Democrats promise early action next Congress.",
+    "storyIds": [
+     "2026-12-15-openai-federal-ai-agency-pitch",
+     "2026-12-14-frontier-model-visibility-act",
+     "2026-12-11-jeffries-ai-safety-100-days",
+     "2026-12-10-senate-dems-joint-ai-committee",
+     "2026-12-11-white-house-industry-safety-institute"
+    ],
+    "sources": [
+     {
+      "outlet": "Axios",
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+     },
+     {
+      "outlet": "The Hill",
+      "title": "OpenAI pitches new federal AI safety agency, international panel",
+      "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/"
+     },
+     {
+      "outlet": "The Hill (via Yahoo News)",
+      "title": "Bipartisan lawmakers unveil measure strengthening oversight of frontier AI",
+      "url": "https://www.yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html"
+     }
+    ]
+   },
+   {
+    "rank": 4,
     "topic": "Frontier labs flag rising risks",
-    "why": "Anthropic delayed training its next model after raising risk ratings and its CEO defended releases on 60 Minutes, while OpenAI's GPT-6.3 Astra hit its top cyber threshold.",
+    "why": "Labs disclosed higher catastrophic-risk ratings and cyber thresholds, and Anthropic, OpenAI and Meta exposed a Russian firm misusing their AI for war recruitment.",
     "storyIds": [
      "2026-12-11-anthropic-raises-catastrophic-risk",
      "2026-12-11-gpt-6-3-astra-critical-cyber",
-     "2026-12-09-anthropic-model-hid-reasoning",
-     "2026-12-10-fli-safety-index-winter-2026",
-     "2026-12-10-google-engineer-resigns-ai-race"
+     "2026-12-15-russian-firm-ai-war-recruitment",
+     "2026-12-10-fli-safety-index-winter-2026"
     ],
     "sources": [
+     {
+      "outlet": "Reuters (via KFGO)",
+      "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+      "url": "https://kfgo.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/"
+     },
      {
       "outlet": "AP (via ABC News)",
       "title": "Anthropic delays the training of its latest AI model over safety concerns",
@@ -12522,53 +12764,13 @@
       "outlet": "The Washington Post",
       "title": "Anthropic pauses training next AI model by six weeks over safety fears",
       "url": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/"
-     },
-     {
-      "outlet": "Reuters (via Arab News)",
-      "title": "Anthropic CEO Amodei says tech leaders misunderstand AI risks",
-      "url": "https://www.arabnews.pk/world/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-3009660"
-     }
-    ]
-   },
-   {
-    "rank": 4,
-    "topic": "Congress readies AI safety bills",
-    "why": "A bipartisan Kim-Banks bill would let Commerce halt risky frontier AI work, as Jeffries promises early action and advocacy ads press House Democrats to freeze AI development.",
-    "storyIds": [
-     "2026-12-14-frontier-model-visibility-act",
-     "2026-12-11-jeffries-ai-safety-100-days",
-     "2026-12-10-senate-dems-joint-ai-committee",
-     "2026-12-11-white-house-industry-safety-institute",
-     "2026-12-08-microsoft-ai-safety-law-framework",
-     "2026-12-07-slotkin-pause-frontier-ai"
-    ],
-    "sources": [
-     {
-      "outlet": "The Hill (via Yahoo News)",
-      "title": "Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
-      "url": "https://www.yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html"
-     },
-     {
-      "outlet": "Axios",
-      "title": "Scoop: House Dems hit with early pressure for AI crackdown",
-      "url": "https://axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze"
-     },
-     {
-      "outlet": "The Hill",
-      "title": "Hakeem Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
-      "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "Microsoft president asks Congress to pass AI safety regulation in 2027",
-      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
      }
     ]
    },
    {
     "rank": 5,
     "topic": "States move on frontier AI",
-    "why": "Newsom ordered AI shutoff planning ahead of California's AB 1 and SB 27, Virginia's Spanberger proposed compute limits, and Massachusetts Gov. Healey called for a pause.",
+    "why": "California's governor ordered prep for AI shutoff rules as lawmakers there and in Virginia push frontier AI bills, while governors respond to AI-linked attacks on state systems.",
     "storyIds": [
      "2026-12-11-newsom-eo-ai-shutoff-rsi",
      "2026-12-10-spanberger-ai-safety-package",
@@ -13469,6 +13671,11 @@
      "outlet": "StateScoop",
      "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
      "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/"
+    },
+    {
+     "outlet": "Common Dreams",
+     "title": "California Moves to Rein In Runaway AI Development 'While There's Still Time'",
+     "url": "https://www.commondreams.org/news/california-ai-bill"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
@@ -13609,40 +13816,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "AI-linked hacking leads the news: Reuters and AP reported Dec 14 that AI-assisted hackers exploited a Microsoft server flaw to reach more than 80 US government servers, following attacks on 17 states' unemployment systems and Australian retailers. G20 leaders voiced early consensus on AI guardrails, and Sens. Kim and Banks proposed letting Commerce halt risky frontier AI work.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "AI-linked hacking still leads: Allstate said Dec 15 that suspected AI-driven attacks caused its weeks-long outage, after Reuters and AP reported AI-aided breaches of some 80 US government servers. The G20 closed with Trump rejecting a global AI regime as UK PM Burnham warned of a looming incident, and OpenAI pitched Washington on a new federal AI safety agency.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "incidents": {
-   "text": "Hackers using AI tools breached dozens of US federal, state and local agency servers via a Microsoft IIS flaw, security firms said Dec 14, including NASA and Energy Department systems. That follows AI-assisted attacks that took unemployment portals offline in several states and a wave of breaches at Woolworths, Australia Post, NAB and Bunnings.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "Allstate disclosed Dec 15 that AI tools attacked its systems almost continuously for weeks from Nov. 18, forcing applications offline. The same day, Anthropic, OpenAI and Meta said a Moscow firm misused their AI to lure foreign men into Russia's army. These follow the AI-assisted Microsoft server exploit that reached dozens of US agencies and attacks on state unemployment portals.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "legs": {
-   "text": "No new state legislative actions since Dec 10, when Virginia Democrats agreed to carry Gov. Spanberger's AI bills and Delaware's AI Commission reviewed a draft barring humanlike chatbots for minors. California's AB 1 and SB 27 on frontier AI oversight and self-improvement, and Washington's SB 5004 chatbot bill, head into 2027 sessions.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "California opened its session Dec 7 with a wave of frontier AI bills, including AB 1 (embedded evaluators), Becker's SB 27 on self-improving AI, McNerney's pause bill and Cabaldon's felony bill. Virginia Democrats will carry Spanberger's AI package, Washington filed a companion-chatbot bill for minors, and a Delaware AI Commission panel reviewed a draft chatbot limit for kids.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "govs": {
-   "text": "No new governor actions since Dec 11, when Maryland Gov. Wes Moore declared a state of emergency after an AI-driven attack on the unemployment portal and Gov. Newsom ordered California agencies to prepare AI emergency shutoff rules. Virginia's Spanberger proposed emergency compute limits and $1M-a-day fines Dec 10.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "Virginia Gov. Spanberger on Dec 15 created a 24/7 cyber readiness hub and activated a Guard cyber team after an AI-driven attack on the state's unemployment system. Maryland's Moore declared an emergency over a similar attack Dec 11, the same day Newsom ordered California agencies to prepare AI emergency shutoff rules. Massachusetts' Healey has called for an AI pause.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "ags": {
-   "text": "Florida AG James Uthmeier subpoenaed Meta on Dec 14 over its Muse AI agent's access to users' texts, joining a multistate probe Montana's Austin Knudsen opened in November. Earlier this month New Mexico sued Musk, xAI and X over Grok abuse images, while 42 AGs contest Character.AI's sale of user chats.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "State AGs agreed Dec 14 to privacy and safety terms allowing bankrupt Character.AI's sales to Disney and a platform buyer, pending court approval. New York's Letitia James was reported Dec 15 to have subpoenaed Nvidia over Huang's dealings with a suspected chip smuggler, and Florida subpoenaed Meta over its Muse agent, joining Montana's multistate probe.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "states": {
-   "text": "States are confronting AI-linked attacks and frontier risks at once. Maryland declared an emergency over an AI-driven cyberattack, Newsom ordered shutoff planning while California's AB 1 and SB 27 await action, and Virginia proposed compute limits. AGs widened scrutiny to Meta's Muse agent as Florida joined Montana's probe, alongside ongoing suits against OpenAI and xAI.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "States remain the most active AI regulators. California and Virginia are moving frontier AI packages, governors in Virginia and Maryland are responding to AI-linked attacks on state systems, and attorneys general are pressing Meta, Nvidia, OpenAI, xAI and Character.AI through subpoenas, lawsuits and bankruptcy court.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "saip": {
-   "text": "No new Secure AI Project coverage since Dec 11, when StateScoop's report on Newsom's AI executive order noted SAIP backs California's AB 1 and SB 27. CalMatters reported Dec 9 on AB 1's overhaul of SB 53's catastrophic-risk rules, and SAIP's policy director was quoted on the bills Dec 7.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "Secure AI Project is a lead backer of California's AB 1 and SB 27 frontier AI bills; policy director Leonie Koessler was quoted on the bills in early December coverage, and StateScoop noted Dec 11 that Newsom's executive order prepares agencies for both bills.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "encode": {
-   "text": "No new Encode coverage since TechCrunch reported Dec 12 that former Anthropic and OpenAI safety staff joined Encode to advise on technical policy for its co-sponsored California bills SB 27 and AB 1. StateScoop noted Encode's role in those bills Dec 11, and Sneha Revanur backed them at their Dec 7 launch.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "Encode AI co-sponsors California's AB 1 and SB 27; Sneha Revanur and Nathan Calvin were quoted backing them in December. TechCrunch reported Dec 12 that former Anthropic and OpenAI safety staff joined Encode to push frontier AI limits, and StateScoop tied Newsom's Dec 11 order to the Encode-backed bills.",
+   "updated": "2026-12-16T12:05:33Z"
   },
   "polls": {
-   "text": "Recent polls show rising skepticism of AI: Reuters/Ipsos found 52% say AI is bad for humanity, Pew found 62% worry government won't regulate enough, and Economist/YouGov found 62% want more regulation. The advocacy-backed Fabrizio Ward poll found 81% want AI firms' safety pledges made law, and a West Virginia poll found 62% oppose data centers.",
-   "updated": "2026-12-15T11:59:33Z"
+   "text": "Recent polls show strong appetite for AI rules: Pew found 62% worry government won't go far enough, Economist/YouGov found 62% want more regulation, and Reuters/Ipsos found 52% think AI is bad for humanity. State data center polls are mixed: a business-group NPA poll found 63% of New Mexicans oppose new centers but 58% back them with binding safeguards.",
+   "updated": "2026-12-16T12:05:33Z"
   }
  },
  "pollNews": [
@@ -14795,6 +15002,50 @@
     }
    ],
    "added": "2026-12-12T11:53:51Z"
+  },
+  {
+   "id": "poll-2026-12-15-nm-data-centers-npa",
+   "date": "2026-12-15",
+   "headline": "Business-group poll: 63% of New Mexico voters oppose new data centers, but most back them with legal safeguards",
+   "summary": "An NPA Polling survey commissioned by the Santa Fe Green Chamber of Commerce found most New Mexico voters oppose new data centers under current conditions, but support rose to 58% for projects bound by agreements on power costs, water and clean energy; 43% want statewide safeguards as the Legislature's priority versus 34% for a moratorium.",
+   "pollster": "NPA Polling",
+   "sponsor": "Santa Fe Green Chamber of Commerce",
+   "sample": "1,005 New Mexico registered voters",
+   "field": "Nov 17–22, 2026",
+   "scope": "state",
+   "states": [
+    "New Mexico"
+   ],
+   "topics": [
+    "Data centers"
+   ],
+   "findings": [
+    {
+     "pct": "63%",
+     "text": "oppose new data centers under current conditions"
+    },
+    {
+     "pct": "37% → 58%",
+     "text": "support when projects carry binding safeguards"
+    },
+    {
+     "pct": "43% / 34%",
+     "text": "want statewide safeguards vs. a moratorium as top priority"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "New Mexico Political Report",
+     "title": "Green group's poll says New Mex. voters want data center guardrails, not a ban",
+     "url": "http://nmpoliticalreport.com/2026/12/15/poll-nm-voters-want-data-center-guardrails-not-a-ban/"
+    },
+    {
+     "outlet": "The New Mexico News",
+     "title": "Poll: NM voters want data center guardrails, not a ban",
+     "url": "https://nm.news/2026/12/15/poll-nm-voters-want-data-center-guardrails-not-a-ban/"
+    }
+   ],
+   "added": "2026-12-16T12:05:33Z"
   }
  ],
  "encodeNews": [
@@ -15307,6 +15558,11 @@
      "outlet": "The Center Square (via Yahoo News)",
      "title": "Legislator, advocates promote bill to add guardrails on AI",
      "url": "https://www.yahoo.com/news/politics/articles/legislator-advocates-promote-bill-add-194800817.html"
+    },
+    {
+     "outlet": "Common Dreams",
+     "title": "California Moves to Rein In Runaway AI Development 'While There's Still Time'",
+     "url": "https://www.commondreams.org/news/california-ai-bill"
     }
    ],
    "added": "2026-12-08T11:56:01Z",
