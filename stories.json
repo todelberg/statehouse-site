@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-16T12:05:33Z",
+ "lastRun": "2026-12-17T11:59:45Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -7232,6 +7232,116 @@
     }
    ],
    "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
+   "date": "2026-12-16",
+   "headline": "Four states sue OpenAI, Anthropic, Google, Meta and others to halt high-risk AI training",
+   "summary": "A bipartisan group of attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire sued nine US and Chinese AI developers in federal court in Rhode Island, calling frontier AI development an 'ultrahazardous activity.' They seek an injunction pausing training and release of high-risk models until independent monitors certify them safe, plus incident disclosure and whistleblower protections; it is the first state suit aimed at frontier development itself.",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
+     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    },
+    {
+     "outlet": "Axios",
+     "title": "States sue OpenAI, Anthropic, other top companies to halt frontier AI",
+     "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    },
+    {
+     "outlet": "NPR",
+     "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+    },
+    {
+     "outlet": "PBS NewsHour (AP)",
+     "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+     "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+    },
+    {
+     "outlet": "CyberScoop",
+     "title": "Four states sued AI companies, citing 'reckless' agentic hacking spree",
+     "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "4 states sue top artificial intelligence firms over AI development",
+     "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/"
+    },
+    {
+     "outlet": "The Boston Globe",
+     "title": "AI companies sued by four states seeking more safety measures before 'high-risk' technology is released",
+     "url": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-16-house-dems-ai-bill-of-rights",
+   "date": "2026-12-16",
+   "headline": "Jeffries and House Democrats release AI 'bill of rights' with shutoff power and safety oversight",
+   "summary": "House Democrats' AI commission, backed by incoming Speaker Hakeem Jeffries, released 10 principles including a way to shut down AI that poses unacceptable risks, oversight of recursive self-improvement, whistleblower protections and child safeguards. It will be offered as a resolution in the new Congress, with a bill package promised within the first 100 days.",
+   "sources": [
+    {
+     "outlet": "Politico (via Yahoo News)",
+     "title": "House Democrats release principles for regulating AI",
+     "url": "https://www.yahoo.com/news/politics/articles/house-democrats-release-principles-regulating-173604347.html"
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "House Democrats unveil an 'AI Bill of Rights'",
+     "url": "https://www.washingtonpost.com/politics/2026/12/16/house-democrats-unveil-an-ai-bill-rights/"
+    },
+    {
+     "outlet": "CoinDesk",
+     "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+     "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+    },
+    {
+     "outlet": "House Democratic Leader (statement)",
+     "title": "Speaker-designate Jeffries, House Democratic Commission on AI and the Innovation Economy Release AI Bill of Rights",
+     "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-16-amazon-microsoft-join-wh-accord",
+   "date": "2026-12-16",
+   "headline": "Amazon and Microsoft to sign Trump's voluntary White House AI safety accord",
+   "summary": "Trump said Amazon and Microsoft will sign the White House Accord on Super Intelligence, the non-binding pact already joined by OpenAI, Nvidia and others that calls for independent outside assessments and internal monitoring of models' cyber, bio and chemical capabilities. Both companies said they would implement it.",
+   "sources": [
+    {
+     "outlet": "Reuters (via Investing.com)",
+     "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+     "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    },
+    {
+     "outlet": "Reuters (via Yahoo News)",
+     "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-amazon-microsoft-allowed-003907432.html"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z",
+   "kind": "policy"
   }
  ],
  "agActions": [
@@ -9124,6 +9234,88 @@
     }
    ],
    "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "ag-2026-12-16-four-states-sue-frontier-labs",
+   "date": "2026-12-16",
+   "states": [
+    "Rhode Island",
+    "New Mexico",
+    "Kentucky",
+    "New Hampshire"
+   ],
+   "stateCount": 4,
+   "leadAg": "Peter Neronha (RI), Raúl Torrez (NM), Russell Coleman (KY), John Formella (NH)",
+   "targets": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "SpaceX",
+    "Alibaba",
+    "DeepSeek",
+    "Moonshot AI",
+    "Z.ai"
+   ],
+   "type": "lawsuit",
+   "status": "Filed in US District Court for Rhode Island; expedited injunction sought",
+   "headline": "Four bipartisan AGs sue nine AI developers to pause high-risk model training",
+   "summary": "The attorneys general allege frontier AI development is an ultrahazardous activity and ask a federal court to halt training and release of high-risk models until independent monitors certify them, and to require incident disclosure, whistleblower protections and safety compute. They seek no money damages.",
+   "issues": [
+    "frontier AI safety",
+    "cybersecurity / rogue agents",
+    "incident reporting",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
+     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    },
+    {
+     "outlet": "Axios",
+     "title": "States sue OpenAI, Anthropic, other top companies to halt frontier AI",
+     "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    },
+    {
+     "outlet": "NPR",
+     "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+    },
+    {
+     "outlet": "PBS NewsHour (AP)",
+     "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+     "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+    },
+    {
+     "outlet": "CyberScoop",
+     "title": "Four states sued AI companies, citing 'reckless' agentic hacking spree",
+     "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "4 states sue top artificial intelligence firms over AI development",
+     "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/"
+    },
+    {
+     "outlet": "The Boston Globe",
+     "title": "AI companies sued by four states seeking more safety measures before 'high-risk' technology is released",
+     "url": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z",
+   "storyId": "2026-12-16-four-states-sue-ai-labs-ultrahazardous"
   }
  ],
  "govActions": [
@@ -11689,6 +11881,11 @@
    ],
    "sources": [
     {
+     "outlet": "AP (via WDBO)",
+     "title": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems",
+     "url": "https://www.wdbo.com/news/technology/governors-missouri/VGF3J5FWQYYCRG7LM6BEPZUIBQ/"
+    },
+    {
      "outlet": "Cardinal News",
      "title": "Governor announces central 'hub' to mitigate threats on heels of recent cyberattacks",
      "url": "https://cardinalnews.org/2026/12/16/governor-announces-central-hub-to-mitigate-threats-on-heels-of-recent-cyberattacks/"
@@ -11705,6 +11902,42 @@
     }
    ],
    "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "gov-2026-12-15-kehoe-cyber-emergency",
+   "date": "2026-12-15",
+   "states": [
+    "Missouri"
+   ],
+   "stateCount": 1,
+   "governor": "Mike Kehoe (MO)",
+   "targets": [],
+   "type": "executive order",
+   "measure": "Executive Order 26-23 (cyber state of emergency)",
+   "status": "In effect; expires March 31, 2027",
+   "headline": "Kehoe declares Missouri state of emergency after AI-powered attacks on state systems",
+   "summary": "After AI-driven attacks hit Missouri's unemployment system and other states' networks, Kehoe declared an emergency letting the state cyber office bypass normal procurement to add staff and tools, and ordered agencies to report suspicious activity.",
+   "issues": [
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "AP (via WDBO)",
+     "title": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems",
+     "url": "https://www.wdbo.com/news/technology/governors-missouri/VGF3J5FWQYYCRG7LM6BEPZUIBQ/"
+    },
+    {
+     "outlet": "KSHB 41",
+     "title": "Missouri Gov. Mike Kehoe declares state of emergency following AI-powered cyberattacks on state systems",
+     "url": "https://www.kshb.com/news/local-news/missouri-gov-mike-kehoe-declares-state-of-emergency-following-ai-powered-cyberattacks-on-state-systems"
+    },
+    {
+     "outlet": "KCTV5",
+     "title": "Kehoe declares state of emergency to defend Missouri systems from cyberattacks",
+     "url": "https://www.kctv5.com/2026/12/15/kehoe-declares-state-emergency-defend-missouri-systems-cyberattacks/"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z"
   }
  ],
  "legActions": [
@@ -12645,13 +12878,47 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-16T12:05:33Z",
-  "window": "Dec 9-16, 2026",
+  "updated": "2026-12-17T11:59:45Z",
+  "window": "Dec 10-17, 2026",
   "topics": [
    {
-    "rank": 1,
+    "topic": "States sue to halt frontier AI",
+    "why": "Four bipartisan attorneys general sued nine US and Chinese labs to pause high-risk model training, the boldest state move yet after California's rogue-agent suit and governors' emergency AI orders.",
+    "storyIds": [
+     "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
+     "2026-11-12-nonprofits-sue-freeze-frontier-ai",
+     "2026-11-16-california-sues-openai-rogue-agents",
+     "2026-12-11-newsom-eo-ai-shutoff-rsi",
+     "2026-12-07-california-ai-safety-bill-package"
+    ],
+    "sources": [
+     {
+      "outlet": "The New York Times",
+      "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+     },
+     {
+      "outlet": "Axios",
+      "title": "States sue OpenAI, Anthropic, other top companies to halt frontier AI",
+      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+     },
+     {
+      "outlet": "CBS News",
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+      "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+     },
+     {
+      "outlet": "NPR",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+     }
+    ],
+    "rank": 1
+   },
+   {
+    "rank": 2,
     "topic": "AI-driven cyberattacks spread",
-    "why": "Allstate blamed a weeks-long outage on AI-driven attacks, adding to the AI-aided hacking wave that hit some 80 US agencies and the attacks on state unemployment portals.",
+    "why": "Missouri joined Maryland in declaring an emergency over AI-powered attacks on state systems, as Allstate blamed an outage on AI-driven hacks and agencies probe an AI-aided breach wave.",
     "storyIds": [
      "2026-12-15-allstate-ai-driven-cyberattacks",
      "2026-12-14-ai-hacking-wave-us-agencies-iis",
@@ -12661,6 +12928,11 @@
      "2026-12-11-trump-nspm-19-ai-cyber-defense"
     ],
     "sources": [
+     {
+      "outlet": "AP (via WDBO)",
+      "title": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems",
+      "url": "https://www.wdbo.com/news/technology/governors-missouri/VGF3J5FWQYYCRG7LM6BEPZUIBQ/"
+     },
      {
       "outlet": "Reuters (via StreetInsider)",
       "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
@@ -12675,67 +12947,35 @@
       "outlet": "Reuters (via The Korea Times)",
       "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
       "url": "https://www.koreatimes.co.kr/world/20261215/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows"
-     },
-     {
-      "outlet": "AP (via WTAE)",
-      "title": "Hackers exploited Microsoft flaw to target U.S. government agencies, security firms say",
-      "url": "https://www.wtae.com/article/microsoft-flaw-government-agencies-cyberattacks/74702278"
-     }
-    ]
-   },
-   {
-    "rank": 2,
-    "topic": "G20 splits on global AI rules",
-    "why": "The Miami G20 closed with Trump rejecting any global AI regime while Burnham warned a dangerous AI incident may be weeks away and vowed to make AI the UK's G20 priority.",
-    "storyIds": [
-     "2026-12-15-g20-closes-trump-rejects-ai-regime",
-     "2026-12-14-g20-leaders-ai-guardrails",
-     "2026-12-13-g20-leaders-press-ai-ceos-cyber"
-    ],
-    "sources": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
-      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
-     },
-     {
-      "outlet": "AP (via MPR News)",
-      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
-      "url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit"
-     },
-     {
-      "outlet": "Reuters (via Arab News)",
-      "title": "Britain's Burnham heads to G20 with ambitious AI aims",
-      "url": "https://www.arabnews.pk/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims-3009853"
      }
     ]
    },
    {
     "rank": 3,
     "topic": "Washington weighs AI oversight",
-    "why": "OpenAI pitched a new federal AI safety agency as senators push a bill letting Commerce halt risky frontier models and Democrats promise early action next Congress.",
+    "why": "House Democrats unveiled an AI bill of rights with shutoff power, Amazon and Microsoft agreed to join Trump's voluntary accord, and OpenAI pitched a new federal safety agency.",
     "storyIds": [
+     "2026-12-16-house-dems-ai-bill-of-rights",
+     "2026-12-16-amazon-microsoft-join-wh-accord",
      "2026-12-15-openai-federal-ai-agency-pitch",
      "2026-12-14-frontier-model-visibility-act",
-     "2026-12-11-jeffries-ai-safety-100-days",
-     "2026-12-10-senate-dems-joint-ai-committee",
-     "2026-12-11-white-house-industry-safety-institute"
+     "2026-12-11-jeffries-ai-safety-100-days"
     ],
     "sources": [
+     {
+      "outlet": "Politico (via Yahoo News)",
+      "title": "House Democrats release principles for regulating AI",
+      "url": "https://www.yahoo.com/news/politics/articles/house-democrats-release-principles-regulating-173604347.html"
+     },
+     {
+      "outlet": "Reuters (via Investing.com)",
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+     },
      {
       "outlet": "Axios",
       "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
       "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
-     },
-     {
-      "outlet": "The Hill",
-      "title": "OpenAI pitches new federal AI safety agency, international panel",
-      "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/"
-     },
-     {
-      "outlet": "The Hill (via Yahoo News)",
-      "title": "Bipartisan lawmakers unveil measure strengthening oversight of frontier AI",
-      "url": "https://www.yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html"
      }
     ]
    },
@@ -12769,29 +13009,28 @@
    },
    {
     "rank": 5,
-    "topic": "States move on frontier AI",
-    "why": "California's governor ordered prep for AI shutoff rules as lawmakers there and in Virginia push frontier AI bills, while governors respond to AI-linked attacks on state systems.",
+    "topic": "G20 splits on global AI rules",
+    "why": "Coverage of the Miami G20 is fading after Trump rejected any global AI regime, though talk of US-China AI safety talks and UK calls for a global pact continue.",
     "storyIds": [
-     "2026-12-11-newsom-eo-ai-shutoff-rsi",
-     "2026-12-10-spanberger-ai-safety-package",
-     "2026-12-07-california-ai-safety-bill-package",
-     "2026-12-08-healey-calls-for-ai-pause"
+     "2026-12-15-g20-closes-trump-rejects-ai-regime",
+     "2026-12-14-g20-leaders-ai-guardrails",
+     "2026-12-13-g20-leaders-press-ai-ceos-cyber"
     ],
     "sources": [
      {
-      "outlet": "The Wall Street Journal",
-      "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
-      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
+      "outlet": "Al Jazeera",
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
      },
      {
-      "outlet": "Los Angeles Times (via Yahoo News)",
-      "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
-      "url": "https://www.yahoo.com/news/politics/articles/flurry-ai-safety-legislation-put-232547822.html"
+      "outlet": "AP (via MPR News)",
+      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+      "url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit"
      },
      {
-      "outlet": "NBC Boston",
-      "title": "'It scares the hell out of me': Gov. Healey calls for a pause on AI",
-      "url": "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/"
+      "outlet": "Reuters (via Arab News)",
+      "title": "Britain's Burnham heads to G20 with ambitious AI aims",
+      "url": "https://www.arabnews.pk/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims-3009853"
      }
     ]
    }
@@ -13816,40 +14055,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "AI-linked hacking still leads: Allstate said Dec 15 that suspected AI-driven attacks caused its weeks-long outage, after Reuters and AP reported AI-aided breaches of some 80 US government servers. The G20 closed with Trump rejecting a global AI regime as UK PM Burnham warned of a looming incident, and OpenAI pitched Washington on a new federal AI safety agency.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "The biggest story is a Dec 16 federal suit by Rhode Island, New Mexico, Kentucky and New Hampshire seeking to pause high-risk model training at OpenAI, Anthropic, Google, Meta and five others. In Washington, House Democrats released an AI bill of rights with a shutoff right, and Amazon and Microsoft agreed to join Trump's voluntary accord. AI-driven cyberattacks on states and Allstate remain a major thread.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "incidents": {
-   "text": "Allstate disclosed Dec 15 that AI tools attacked its systems almost continuously for weeks from Nov. 18, forcing applications offline. The same day, Anthropic, OpenAI and Meta said a Moscow firm misused their AI to lure foreign men into Russia's army. These follow the AI-assisted Microsoft server exploit that reached dozens of US agencies and attacks on state unemployment portals.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "AI-linked hacking dominates recent incidents: Allstate said Dec 15 that suspected AI-driven attacks caused a weeks-long outage, after AI-assisted hackers exploited a Microsoft server flaw to breach dozens of US agencies. Anthropic, OpenAI and Meta also said a Moscow firm used their models to lure foreign men into fighting for Russia.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "legs": {
-   "text": "California opened its session Dec 7 with a wave of frontier AI bills, including AB 1 (embedded evaluators), Becker's SB 27 on self-improving AI, McNerney's pause bill and Cabaldon's felony bill. Virginia Democrats will carry Spanberger's AI package, Washington filed a companion-chatbot bill for minors, and a Delaware AI Commission panel reviewed a draft chatbot limit for kids.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "Lawmakers are lining up 2027 bills. Virginia Democrats will carry Gov. Spanberger's AI package, including open-weight misuse penalties, while Washington's SB 5004 targets companion chatbots for minors and Delaware reviewed a draft chatbot ban for kids. California's Dec 7 package, including AB 1 and Becker's compute-cap bill, remains the most ambitious frontier AI push.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "govs": {
-   "text": "Virginia Gov. Spanberger on Dec 15 created a 24/7 cyber readiness hub and activated a Guard cyber team after an AI-driven attack on the state's unemployment system. Maryland's Moore declared an emergency over a similar attack Dec 11, the same day Newsom ordered California agencies to prepare AI emergency shutoff rules. Massachusetts' Healey has called for an AI pause.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "Missouri Gov. Kehoe declared a cyber emergency on Dec 15 after AI-powered attacks on state systems, following Maryland's Moore, while Virginia's Spanberger created a readiness hub and activated a Guard cyber team. Earlier, Newsom ordered agencies to prepare AI emergency shutoff rules, and Healey called for a pause on AI.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "ags": {
-   "text": "State AGs agreed Dec 14 to privacy and safety terms allowing bankrupt Character.AI's sales to Disney and a platform buyer, pending court approval. New York's Letitia James was reported Dec 15 to have subpoenaed Nvidia over Huang's dealings with a suspected chip smuggler, and Florida subpoenaed Meta over its Muse agent, joining Montana's multistate probe.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "On Dec 16, AGs from Rhode Island, New Mexico, Kentucky and New Hampshire sued nine AI developers, seeking to halt high-risk model training until independent monitors certify safety. Days earlier, Florida subpoenaed Meta over its Muse agent, New York's AG subpoenaed Nvidia, and states agreed to terms letting Character.AI sell assets.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "states": {
-   "text": "States remain the most active AI regulators. California and Virginia are moving frontier AI packages, governors in Virginia and Maryland are responding to AI-linked attacks on state systems, and attorneys general are pressing Meta, Nvidia, OpenAI, xAI and Character.AI through subpoenas, lawsuits and bankruptcy court.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "State action is escalating on three fronts: four AGs are now asking a federal court to pause frontier AI training, governors in Missouri, Maryland and Virginia are using emergency powers against AI-driven cyberattacks, and legislators in California, Virginia, New York and elsewhere are readying 2027 frontier AI and chatbot bills.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "saip": {
-   "text": "Secure AI Project is a lead backer of California's AB 1 and SB 27 frontier AI bills; policy director Leonie Koessler was quoted on the bills in early December coverage, and StateScoop noted Dec 11 that Newsom's executive order prepares agencies for both bills.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "Recent Secure AI Project coverage centers on California: StateScoop on Dec 11 tied Newsom's AI executive order to AB 1 and SB 27, bills SAIP backs, and CalMatters on Dec 9 described AB 1's overhaul of SB 53's catastrophic-risk rules. Policy director Leonie Koessler was quoted backing the package on Dec 7.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "encode": {
-   "text": "Encode AI co-sponsors California's AB 1 and SB 27; Sneha Revanur and Nathan Calvin were quoted backing them in December. TechCrunch reported Dec 12 that former Anthropic and OpenAI safety staff joined Encode to push frontier AI limits, and StateScoop tied Newsom's Dec 11 order to the Encode-backed bills.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "Encode's recent coverage focuses on California and New York frontier AI bills. TechCrunch reported Dec 12 that former Anthropic and OpenAI safety staff joined Encode as technical advisers, StateScoop noted Encode backs AB 1 and SB 27, and Sneha Revanur warned on Dec 7 against 'sleepwalking' into an AI emergency.",
+   "updated": "2026-12-17T11:59:45Z"
   },
   "polls": {
-   "text": "Recent polls show strong appetite for AI rules: Pew found 62% worry government won't go far enough, Economist/YouGov found 62% want more regulation, and Reuters/Ipsos found 52% think AI is bad for humanity. State data center polls are mixed: a business-group NPA poll found 63% of New Mexicans oppose new centers but 58% back them with binding safeguards.",
-   "updated": "2026-12-16T12:05:33Z"
+   "text": "Recent polls show strong demand for AI oversight. CNBC found 60% disapprove of Trump's AI handling and half favor at least a temporary pause; Economist/YouGov found 52% see AI as a serious threat needing regulation; Pew found 62% fear government won't go far enough. A business-group New Mexico poll found majorities opposing data centers but open to them after arguments.",
+   "updated": "2026-12-17T11:59:45Z"
   }
  },
  "pollNews": [
@@ -15046,6 +15285,87 @@
     }
    ],
    "added": "2026-12-16T12:05:33Z"
+  },
+  {
+   "id": "poll-2026-12-16-cnbc-trump-ai-disapproval",
+   "date": "2026-12-16",
+   "headline": "CNBC survey: 60% disapprove of Trump's handling of AI; half favor at least a temporary pause",
+   "summary": "CNBC's All-America Economic Survey found Trump's rating on AI (31% approve, 60% disapprove) worse than his overall rating, and half of voters favored at least temporarily halting advanced AI development.",
+   "pollster": "Hart Research (CNBC All-America Economic Survey)",
+   "sponsor": "CNBC",
+   "sample": "National sample of US voters (size not given in coverage)",
+   "field": "Dec 4–8, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Pause",
+    "Regulation"
+   ],
+   "findings": [
+    {
+     "pct": "31–60",
+     "text": "approve vs. disapprove of Trump's handling of AI"
+    },
+    {
+     "pct": "About 50%",
+     "text": "favor at least temporarily halting advanced AI development"
+    },
+    {
+     "pct": "9%",
+     "text": "want advanced AI development stopped entirely"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+     "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html"
+    },
+    {
+     "outlet": "Audacy",
+     "title": "60% of Americans disapprove of Trump's handling of AI",
+     "url": "https://www.audacy.com/national/news/60-of-americans-disapprove-of-trumps-handling-of-ai"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z"
+  },
+  {
+   "id": "poll-2026-12-16-economist-yougov-ai-threat",
+   "date": "2026-12-16",
+   "headline": "Economist/YouGov: 52% are seriously concerned about AI's threat to humanity and want it regulated",
+   "summary": "In a mid-December Economist/YouGov poll, a majority said AI is a serious threat to humanity that needs regulation, with older adults and Democrats most concerned; 12% said AI taking over the world will definitely happen soon.",
+   "pollster": "YouGov",
+   "sponsor": "The Economist",
+   "sample": "1,606 US adult citizens",
+   "field": "Dec 11–14, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Regulation",
+    "Safety standards"
+   ],
+   "findings": [
+    {
+     "pct": "52%",
+     "text": "seriously concerned about AI's threat to humanity and want regulation"
+    },
+    {
+     "pct": "64% / 47%",
+     "text": "Democrats vs. Republicans holding that view"
+    },
+    {
+     "pct": "12%",
+     "text": "say AI taking over the world will definitely happen, soon"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Here's how many Americans think AI will take over the world",
+     "url": "https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation"
+    }
+   ],
+   "added": "2026-12-17T11:59:45Z"
   }
  ],
  "encodeNews": [
