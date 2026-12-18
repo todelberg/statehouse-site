@@ -11,7 +11,6 @@
 .act-kinds .chip.k-gov[aria-pressed="true"]{background:var(--gov);border-color:var(--gov);color:var(--paper)}
 .act-kinds .chip.k-ag[aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:var(--paper)}
 .act-kinds .chip[aria-pressed="true"] .dot{background:var(--paper)}
-.act-kinds .chip[aria-pressed="false"]{opacity:.75}
 #act-more{display:flex;justify-content:center;padding:0 0 56px}
 #act-more:empty{display:none}
 #act-list{padding-bottom:16px}
@@ -1819,13 +1818,13 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
     var allB=el('button','chip','All');allB.type='button';allB.setAttribute('aria-pressed',String(actAllOn()));
     allB.addEventListener('click',function(){actF.kinds={leg:true,gov:true,ag:true};actLimit=40;renderActView();});actKindsEl.appendChild(allB);
     ACT_KINDS.forEach(function(p){
-      var k=p[0],on=!!actF.kinds[k];
+      var k=p[0],on=!actAllOn()&&!!actF.kinds[k];
       var b=el('button','chip k-'+k);b.type='button';b.setAttribute('aria-pressed',String(on));
       b.appendChild(el('span','dot'));b.appendChild(document.createTextNode(p[1]));b.appendChild(el('span','c',String(kc[k])));
-      b.setAttribute('aria-label',(on?'Hide ':'Show ')+p[1]+', '+kc[k]+' actions');
+      b.setAttribute('aria-label',(on?'Show all actions instead of only ':'Show only ')+p[1]+', '+kc[k]+' actions');
       b.addEventListener('click',function(){
-        if(actAllOn())actOnly(k);                       // from "all", a click isolates that branch
-        else{actF.kinds[k]=!actF.kinds[k];if(!actF.kinds.leg&&!actF.kinds.gov&&!actF.kinds.ag)actF.kinds={leg:true,gov:true,ag:true};}
+        if(on)actF.kinds={leg:true,gov:true,ag:true};   // clicking the active branch again goes back to All
+        else actOnly(k);                                  // otherwise show only this branch
         actLimit=40;renderActView();
       });
       actKindsEl.appendChild(b);
