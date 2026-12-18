@@ -1,4 +1,23 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+/* ===== Combined State actions feed ===== */
+#nav-actions[aria-current="page"]{border-bottom-color:var(--ink)}
+#nav-actions[aria-current="page"] .tab-title{color:var(--ink);font-weight:700}
+#nav-actions[aria-current="page"] .tab-count{background:none;color:var(--muted);padding:0}
+.act-panel{gap:12px}
+.act-kinds .chip{display:inline-flex;align-items:center;gap:6px}
+.act-kinds .chip .dot{width:9px;height:9px;border-radius:50%;background:currentColor;flex:none}
+.act-kinds .chip.k-leg{color:var(--leg)}.act-kinds .chip.k-gov{color:var(--gov)}.act-kinds .chip.k-ag{color:var(--warn)}
+.act-kinds .chip.k-leg[aria-pressed="true"]{background:var(--leg);border-color:var(--leg);color:var(--paper)}
+.act-kinds .chip.k-gov[aria-pressed="true"]{background:var(--gov);border-color:var(--gov);color:var(--paper)}
+.act-kinds .chip.k-ag[aria-pressed="true"]{background:var(--warn);border-color:var(--warn);color:var(--paper)}
+.act-kinds .chip[aria-pressed="true"] .dot{background:var(--paper)}
+.act-kinds .chip[aria-pressed="false"]{opacity:.75}
+#act-more{display:flex;justify-content:center;padding:0 0 56px}
+#act-more:empty{display:none}
+#act-list{padding-bottom:16px}
+#act-list .ag{border-left:3px solid transparent;padding-left:16px}
+#act-list .ag.k-leg{border-left-color:var(--leg)}#act-list .ag.k-gov{border-left-color:var(--gov)}#act-list .ag.k-ag{border-left-color:var(--warn)}
+</style></head><body>
 <title>Statehouse</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -841,23 +860,10 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
         <span class="tab-title">Incidents <span class="tab-count" id="count-incidents"></span></span>
         <span class="tab-sub">Top lines on recent AI incidents</span>
       </a>
-      <div class="tab-dd" id="dd-state">
-        <button type="button" class="tab-dd-btn" id="dd-state-btn" aria-expanded="false" aria-controls="dd-state-menu" aria-haspopup="true"><span class="tab-title">State actions <span class="tab-count" id="count-stateacts"></span><svg class="dd-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
-        <div class="tab-dd-menu" id="dd-state-menu" role="group" aria-label="State actions" hidden>
-          <a href="#legs" id="nav-legs">
-            <span class="tab-title">Legislatures <span class="tab-count" id="count-legs"></span></span>
-            <span class="tab-sub">New state AI safety bills and hearings</span>
-          </a>
-          <a href="#govs" id="nav-govs">
-            <span class="tab-title">Governors <span class="tab-count" id="count-govs"></span></span>
-            <span class="tab-sub">Governor laws, vetoes and orders on AI</span>
-          </a>
-          <a href="#ags" id="nav-ags">
-            <span class="tab-title">State AGs <span class="tab-count" id="count-ags"></span></span>
-            <span class="tab-sub">Attorney general actions on AI firms</span>
-          </a>
-        </div>
-      </div>
+      <a href="#actions" id="nav-actions">
+        <span class="tab-title">State actions <span class="tab-count" id="count-stateacts"></span></span>
+        <span class="tab-sub">Legislatures, governors and AGs in one feed</span>
+      </a>
       <a href="#states" id="nav-states">
         <span class="tab-title">By state <span class="tab-count" id="count-states"></span></span>
         <span class="tab-sub">All state actions, one state at a time</span>
@@ -968,6 +974,22 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
   </section>
   <div class="ag-status" id="leg-status" aria-live="polite"></div>
   <ol class="ag-list" id="leg-list"></ol>
+</div>
+
+<div class="wrap" id="view-actions" hidden>
+  <section class="inc-head" aria-labelledby="acts-h">
+    <h1 id="acts-h">State actions on AI safety</h1>
+    <p>Every tracked move by state legislatures, governors and attorneys general in one feed, newest first. Use the filters to show only legislature, governor or attorney general actions, or narrow to one state.</p>
+  </section>
+  <div class="glance" id="act-glance"></div>
+  <section class="ag-panel act-panel" aria-labelledby="act-f-h">
+    <h2 class="section-label" id="act-f-h">Filter the feed</h2>
+    <div class="filters act-kinds" id="act-kinds" role="group" aria-label="Filter by branch"></div>
+    <div class="filters" id="act-state-wrap"><label class="flabel" for="act-state">State</label><select class="st-select" id="act-state"></select></div>
+  </section>
+  <div class="ag-status" id="act-status" aria-live="polite"></div>
+  <ol class="ag-list" id="act-list"></ol>
+  <div class="srch-more-wrap" id="act-more"></div>
 </div>
 
 <div class="wrap" id="view-states" hidden>
@@ -1687,9 +1709,9 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
       li.appendChild(b);stGrid.appendChild(li);
     });
   }
-  function stateCard(it){
+  function stateCard(it,feed){
     var a=it.a,k=it.k,srcs=srcsOf(a);
-    var li=el('li','ag');
+    var li=el('li','ag'+(feed?' k-'+k:''));if(feed)li.id='act-'+a.id;
     var d=parseDate(a.date);
     var when=el('div','inc-when');when.appendChild(el('strong',null,MONTHS[d.getMonth()]+' '+d.getDate()));when.appendChild(el('span',null,String(d.getFullYear())));
     li.appendChild(when);
@@ -1716,15 +1738,16 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
     if(k==='leg')fact('Sponsors: ',a.sponsors);
     fact('Status: ',a.status);
     if(facts.childNodes.length)body.appendChild(facts);
+    if(feed&&a.issues&&a.issues.length){var is=el('div','issues');a.issues.forEach(function(x){is.appendChild(el('span',null,x));});body.appendChild(is);}
     if(srcs.length)body.appendChild(sourceList(srcs));
-    var r=el('p','related');var ra=el('a',null,'View in the '+(k==='leg'?'Legislatures':k==='gov'?'Governors':'State AGs')+' tracker');
-    var view=k==='leg'?'legs':k==='gov'?'govs':'ags';ra.href='#'+view;
-    ra.addEventListener('click',function(e){e.preventDefault();go(view,a.id);});r.appendChild(ra);
+    var r=el('p','related');
+    if(!feed){var ra=el('a',null,'View in the State actions feed');ra.href='#actions';
+    ra.addEventListener('click',function(e){e.preventDefault();go(k==='leg'?'legs':k==='gov'?'govs':'ags',a.id);});r.appendChild(ra);}
     if(a.storyId&&stories.some(function(s){return s.id===a.storyId;})){
-      r.appendChild(document.createTextNode(' · '));
-      var sa=el('a',null,'Read the story');sa.href='#'+a.storyId;sa.addEventListener('click',function(e){e.preventDefault();go('coverage',a.storyId);});r.appendChild(sa);
+      if(r.childNodes.length)r.appendChild(document.createTextNode(' · '));
+      var sa=el('a',null,'Read the story on Top coverage');sa.href='#'+a.storyId;sa.addEventListener('click',function(e){e.preventDefault();go('coverage',a.storyId);});r.appendChild(sa);
     }
-    body.appendChild(r);
+    if(r.childNodes.length)body.appendChild(r);
     li.appendChild(body);return li;
   }
   function renderStateView(){
@@ -1767,6 +1790,70 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
   stQ.addEventListener('keydown',function(e){if(e.key==='Enter'){var b=stGrid.querySelector('button');if(b)b.click();}});
   stSelect.addEventListener('change',function(){pickState(stSelect.value);});
   document.getElementById('st-all').addEventListener('click',function(){pickState(null);});
+
+  // ===== Combined State actions feed =====
+  var actF={kinds:{leg:true,gov:true,ag:true},state:null},actLimit=40;
+  var actListEl=document.getElementById('act-list'),actGlance=document.getElementById('act-glance'),actKindsEl=document.getElementById('act-kinds'),
+      actStateEl=document.getElementById('act-state'),actStatusEl=document.getElementById('act-status'),actMoreEl=document.getElementById('act-more');
+  var ACT_KINDS=[['leg','Legislatures'],['gov','Governors'],['ag','Attorneys general']];
+  function actAll(){
+    return stateItems().sort(function(x,y){return x.a.date<y.a.date?1:x.a.date>y.a.date?-1:String(y.a.added||'').localeCompare(String(x.a.added||''));});
+  }
+  function actOnly(k){actF.kinds={leg:k==='leg',gov:k==='gov',ag:k==='ag'};}
+  function actAllOn(){return actF.kinds.leg&&actF.kinds.gov&&actF.kinds.ag;}
+  function renderActView(){
+    var all=actAll();
+    actGlance.textContent='';actKindsEl.textContent='';actListEl.textContent='';actStatusEl.textContent='';actMoreEl.textContent='';
+    if(!all.length){actListEl.appendChild(el('li','notice','No state actions recorded yet.'));return;}
+    var inState=all.filter(function(it){return !actF.state||realStates(it.a).indexOf(actF.state)>=0;});
+    var kc={leg:0,gov:0,ag:0},st={};
+    inState.forEach(function(it){kc[it.k]++;});
+    all.forEach(function(it){realStates(it.a).forEach(function(x){st[x]=(st[x]||0)+1;});});
+    tile(actGlance,all.length,'Actions tracked');
+    tile(actGlance,legs.length,'Legislature');
+    tile(actGlance,govs.length,'Governor');
+    tile(actGlance,ags.length,'Attorney general');
+    var d0=parseDate(all[0].a.date);tile(actGlance,MONTHS[d0.getMonth()]+' '+d0.getDate(),'Latest action');
+    // branch toggles
+    actKindsEl.appendChild(el('span','flabel','Show'));
+    var allB=el('button','chip','All');allB.type='button';allB.setAttribute('aria-pressed',String(actAllOn()));
+    allB.addEventListener('click',function(){actF.kinds={leg:true,gov:true,ag:true};actLimit=40;renderActView();});actKindsEl.appendChild(allB);
+    ACT_KINDS.forEach(function(p){
+      var k=p[0],on=!!actF.kinds[k];
+      var b=el('button','chip k-'+k);b.type='button';b.setAttribute('aria-pressed',String(on));
+      b.appendChild(el('span','dot'));b.appendChild(document.createTextNode(p[1]));b.appendChild(el('span','c',String(kc[k])));
+      b.setAttribute('aria-label',(on?'Hide ':'Show ')+p[1]+', '+kc[k]+' actions');
+      b.addEventListener('click',function(){
+        if(actAllOn())actOnly(k);                       // from "all", a click isolates that branch
+        else{actF.kinds[k]=!actF.kinds[k];if(!actF.kinds.leg&&!actF.kinds.gov&&!actF.kinds.ag)actF.kinds={leg:true,gov:true,ag:true};}
+        actLimit=40;renderActView();
+      });
+      actKindsEl.appendChild(b);
+    });
+    // state picker
+    actStateEl.textContent='';
+    var o0=el('option',null,'All states ('+Object.keys(st).length+')');o0.value='';actStateEl.appendChild(o0);
+    Object.keys(st).sort().forEach(function(n){var o=el('option',null,n+' ('+st[n]+')');o.value=n;if(n===actF.state)o.selected=true;actStateEl.appendChild(o);});
+    // list
+    var list=inState.filter(function(it){return actF.kinds[it.k];});
+    var parts=[];if(!actAllOn())parts.push(ACT_KINDS.filter(function(p){return actF.kinds[p[0]];}).map(function(p){return p[1];}).join(' + '));if(actF.state)parts.push(actF.state);
+    var s=el('span');s.appendChild(document.createTextNode('Showing '));s.appendChild(el('b',null,String(list.length)));
+    s.appendChild(document.createTextNode(' of '+all.length+' actions'+(parts.length?' · '+parts.join(' · '):'')));actStatusEl.appendChild(s);
+    if(parts.length){var c=el('button','linkbtn','Clear filters');c.type='button';c.addEventListener('click',function(){actF={kinds:{leg:true,gov:true,ag:true},state:null};actLimit=40;renderActView();});actStatusEl.appendChild(c);}
+    if(!list.length){actListEl.appendChild(el('li','notice','No actions match these filters.'));return;}
+    list.slice(0,actLimit).forEach(function(it){actListEl.appendChild(stateCard(it,true));});
+    if(list.length>actLimit){
+      var mb=el('button','srch-more','Show more ('+(list.length-actLimit)+' left)');mb.type='button';
+      mb.addEventListener('click',function(){actLimit+=40;renderActView();});actMoreEl.appendChild(mb);
+    }
+  }
+  actStateEl.addEventListener('change',function(){actF.state=actStateEl.value||null;actLimit=40;renderActView();});
+  // Open the feed on one item (used by old #legs/#govs/#ags links and search results)
+  function actReveal(k,id){
+    actF={kinds:{leg:true,gov:true,ag:true},state:null};if(k)actOnly(k);
+    if(id){var idx=actAll().filter(function(it){return actF.kinds[it.k];}).map(function(it){return it.a.id;}).indexOf(id);if(idx>=actLimit)actLimit=idx+10;}
+    renderActView();
+  }
 
   function renderBriefs(){
     ['coverage','incidents','ags','govs','legs','states','saip','polls','encode'].forEach(function(k){
@@ -2249,7 +2336,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
 
 
   // ===== Tab dropdowns =====
-  var DDS=['state','adv'].map(function(k){return {wrap:document.getElementById('dd-'+k),btn:document.getElementById('dd-'+k+'-btn'),menu:document.getElementById('dd-'+k+'-menu')};});
+  var DDS=['adv'].map(function(k){return {wrap:document.getElementById('dd-'+k),btn:document.getElementById('dd-'+k+'-btn'),menu:document.getElementById('dd-'+k+'-menu')};});
   var ddOpen=null;
   function ddPlace(d){var r=d.btn.getBoundingClientRect();d.menu.style.top=Math.round(r.bottom)+'px';var w=d.menu.offsetWidth||260;d.menu.style.left=Math.round(Math.max(8,Math.min(r.left,window.innerWidth-w-8)))+'px';}
   function ddClose(focusBtn){if(!ddOpen)return;var d=ddOpen;ddOpen=null;d.menu.hidden=true;d.btn.setAttribute('aria-expanded','false');if(focusBtn)d.btn.focus();}
@@ -2273,13 +2360,15 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
   window.addEventListener('scroll',function(){if(ddOpen)ddPlace(ddOpen);},{passive:true});
   document.querySelector('.tabbar .tabs').addEventListener('scroll',function(){if(ddOpen)ddPlace(ddOpen);},{passive:true});
 
-  var views={coverage:document.getElementById('view-coverage'),incidents:document.getElementById('view-incidents'),ags:document.getElementById('view-ags'),govs:document.getElementById('view-govs'),legs:document.getElementById('view-legs'),states:document.getElementById('view-states'),saip:document.getElementById('view-saip'),polls:document.getElementById('view-polls'),encode:document.getElementById('view-encode'),search:document.getElementById('view-search')};
-  var navs={coverage:document.getElementById('nav-coverage'),incidents:document.getElementById('nav-incidents'),ags:document.getElementById('nav-ags'),govs:document.getElementById('nav-govs'),legs:document.getElementById('nav-legs'),states:document.getElementById('nav-states'),saip:document.getElementById('nav-saip'),polls:document.getElementById('nav-polls'),encode:document.getElementById('nav-encode'),search:document.getElementById('nav-search')};
+  var views={coverage:document.getElementById('view-coverage'),incidents:document.getElementById('view-incidents'),ags:document.getElementById('view-ags'),govs:document.getElementById('view-govs'),legs:document.getElementById('view-legs'),actions:document.getElementById('view-actions'),states:document.getElementById('view-states'),saip:document.getElementById('view-saip'),polls:document.getElementById('view-polls'),encode:document.getElementById('view-encode'),search:document.getElementById('view-search')};
+  var navs={coverage:document.getElementById('nav-coverage'),incidents:document.getElementById('nav-incidents'),actions:document.getElementById('nav-actions'),states:document.getElementById('nav-states'),saip:document.getElementById('nav-saip'),polls:document.getElementById('nav-polls'),encode:document.getElementById('nav-encode'),search:document.getElementById('nav-search')};
   function show(name){
     setTimeout(ddSync,0);
-    Object.keys(views).forEach(function(k){views[k].hidden=(k!==name);if(k===name)navs[k].setAttribute('aria-current','page');else navs[k].removeAttribute('aria-current');});
+    Object.keys(views).forEach(function(k){views[k].hidden=(k!==name);var n=navs[k];if(!n)return;if(k===name)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current');});
   }
+  var ACT_OF={legs:'leg',govs:'gov',ags:'ag'};
   function go(name,anchor){
+    if(ACT_OF[name]){actReveal(ACT_OF[name],anchor);name='actions';if(anchor)anchor='act-'+anchor;}
     show(name);
     try{history.replaceState(null,'','#'+name);}catch(e){}
     if(anchor){var t=document.getElementById(anchor);if(t){t.scrollIntoView({block:'start'});return;}}
@@ -2287,9 +2376,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
   }
   navs.coverage.addEventListener('click',function(e){e.preventDefault();go('coverage');});
   navs.incidents.addEventListener('click',function(e){e.preventDefault();go('incidents');});
-  navs.ags.addEventListener('click',function(e){e.preventDefault();go('ags');});
-  navs.govs.addEventListener('click',function(e){e.preventDefault();go('govs');});
-  navs.legs.addEventListener('click',function(e){e.preventDefault();go('legs');});
+  navs.actions.addEventListener('click',function(e){e.preventDefault();go('actions');});
   navs.saip.addEventListener('click',function(e){e.preventDefault();go('saip');});
   navs.polls.addEventListener('click',function(e){e.preventDefault();go('polls');});
   navs.encode.addEventListener('click',function(e){e.preventDefault();go('encode');});
@@ -2299,7 +2386,8 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
     var h=location.hash;
     if(/^#states/.test(h)){var nm=null;if(/^#states\//.test(h)){try{nm=decodeURIComponent(h.slice(8));}catch(e){}}stSel=nm;stCat=null;if(stories.length||ags.length||govs.length||legs.length)renderStateView();}
     if(/^#search/.test(h)){var sq='';if(/^#search\//.test(h)){try{sq=decodeURIComponent(h.slice(8));}catch(e){}}srchQ=sq;srchCat=null;srchLimit=60;srchInput.value=sq;renderSearch();show('search');return;}
-    show(h==='#incidents'?'incidents':h==='#ags'?'ags':h==='#govs'?'govs':h==='#legs'?'legs':h==='#saip'?'saip':h==='#polls'?'polls':h==='#encode'?'encode':/^#states/.test(h)?'states':'coverage');
+    if(h==='#ags'||h==='#govs'||h==='#legs'){actReveal(ACT_OF[h.slice(1)]);try{history.replaceState(null,'','#actions');}catch(e){}show('actions');return;}
+    show(h==='#incidents'?'incidents':h==='#actions'?'actions':h==='#saip'?'saip':h==='#polls'?'polls':h==='#encode'?'encode':/^#states/.test(h)?'states':'coverage');
   }
   window.addEventListener('hashchange',fromHash);
   fromHash();
@@ -2309,14 +2397,11 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
     document.getElementById('count-adv').textContent=String(saips.length+encs.length||'');
     document.getElementById('count-incidents').textContent=String(stories.filter(function(s){return s.kind==='incident';}).length);
     document.getElementById('count-coverage').textContent=String(stories.length);
-    document.getElementById('count-ags').textContent=ags.length?String(ags.length):'';
-    document.getElementById('count-govs').textContent=govs.length?String(govs.length):'';
-    document.getElementById('count-legs').textContent=legs.length?String(legs.length):'';
-    document.getElementById('count-saip').textContent=saips.length?String(saips.length):'';
+                document.getElementById('count-saip').textContent=saips.length?String(saips.length):'';
     document.getElementById('count-polls').textContent=polls.length?String(polls.length):'';
     document.getElementById('count-encode').textContent=encs.length?String(encs.length):'';
   }
-  function renderAll(){renderBriefs();renderTrending();renderMeta();renderStories();renderIncidents();renderAgGlance();renderAgView();renderGovGlance();renderGovView();renderLegGlance();renderLegView();renderStateView();renderSaipGlance();renderSaipView();renderPollGlance();renderPollView();renderEncGlance();renderEncView();buildIndex();renderSearch();renderCounts();}
+  function renderAll(){renderBriefs();renderTrending();renderMeta();renderStories();renderIncidents();renderAgGlance();renderAgView();renderGovGlance();renderGovView();renderLegGlance();renderLegView();renderActView();renderStateView();renderSaipGlance();renderSaipView();renderPollGlance();renderPollView();renderEncGlance();renderEncView();buildIndex();renderSearch();renderCounts();}
   function unavailable(){
     incList.textContent='';glance.textContent='';
     leadEl.textContent='';feed.textContent='';metaEl.textContent='';
@@ -2328,6 +2413,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
     govListEl.appendChild(el('li','notice','Stories could not be loaded. Refresh the page to try again.'));
     legListEl.textContent='';legGlance.textContent='';
     legListEl.appendChild(el('li','notice','Stories could not be loaded. Refresh the page to try again.'));
+    actListEl.textContent='';actListEl.appendChild(el('li','notice','Stories could not be loaded. Refresh the page to try again.'));
     stGrid.textContent='';stGrid.appendChild(el('li','notice','Stories could not be loaded. Refresh the page to try again.'));
     saipListEl.textContent='';saipListEl.appendChild(el('li','notice','Stories could not be loaded. Refresh the page to try again.'));
     pollListEl.textContent='';pollListEl.appendChild(el('li','notice','Stories could not be loaded. Refresh the page to try again.'));
