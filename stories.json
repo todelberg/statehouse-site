@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-17T11:59:45Z",
+ "lastRun": "2026-12-18T12:05:32Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -7068,6 +7068,21 @@
      "outlet": "New York Post (via Yahoo News)",
      "title": "Hackers exploit Microsoft vulnerability, use AI to breach 80 government agencies, alarming data shows",
      "url": "https://www.yahoo.com/news/us/articles/hackers-exploit-microsoft-vulnerability-ai-175323635.html"
+    },
+    {
+     "outlet": "Forbes",
+     "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
+     "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+     "outlet": "Security Affairs",
+     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+     "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
     }
    ],
    "added": "2026-12-15T11:59:33Z"
@@ -7283,6 +7298,16 @@
      "outlet": "The Boston Globe",
      "title": "AI companies sued by four states seeking more safety measures before 'high-risk' technology is released",
      "url": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "States sue AI companies over alleged 'imminent' threat posed by products",
+     "url": "https://abcnews.com/Business/states-sue-ai-companies-alleged-imminent-threat-posed/story?id=138969412"
+    },
+    {
+     "outlet": "Bloomberg Law",
+     "title": "States Sue AI Giants Over 'Extinction'-Level Model Impacts",
+     "url": "https://news.bloomberglaw.com/litigation/states-sue-ai-companies-over-extinction-level-model-impacts"
     }
    ],
    "added": "2026-12-17T11:59:45Z",
@@ -7341,6 +7366,86 @@
     }
    ],
    "added": "2026-12-17T11:59:45Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-16-ex-researchers-sworn-statements-safety",
+   "date": "2026-12-16",
+   "headline": "Ex-OpenAI and Anthropic researchers say in sworn statements that labs bent safety rules to keep pace",
+   "summary": "Four former researchers, including Mrinank Sharma of Anthropic and Jasmine Wang and Tomek Korbak of OpenAI, filed sworn statements in the four states' lawsuit alleging that competitive pressure weakened security policies, launch sign-offs and outside testing time. OpenAI pointed to past training pauses and new independent evaluator deals; Anthropic said it disagreed with the suit's claims.",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+     "outlet": "The Daily Star",
+     "title": "Former OpenAI and Anthropic researchers say safety was bent to keep pace with rivals",
+     "url": "https://www.thedailystar.net/news/technology/news/former-openai-and-anthropic-researchers-say-safety-was-bent-keep-pace-rivals-4363361"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-16-google-ftc-1b-kids-gemini",
+   "date": "2026-12-16",
+   "headline": "Google to pay record $1 billion to FTC over Gemini and kids' data, let schools switch off AI search",
+   "summary": "The FTC alleged Google let children under 13 use Gemini without parental consent in violation of COPPA; Google agreed to the largest children's privacy penalty yet. Schools and parents will be able to give students a version of Search without AI Overviews or AI Mode and to turn off Gemini; the order still needs court approval.",
+   "sources": [
+    {
+     "outlet": "AP (via ABC7)",
+     "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+     "url": "https://abc7news.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/"
+    },
+    {
+     "outlet": "Stateline",
+     "title": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
+     "url": "https://stateline.org/2026/12/16/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "Google to pay $1B and let schools turn off AI search in FTC deal",
+     "url": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"
+    },
+    {
+     "outlet": "Fortune",
+     "title": "Google is paying $1 billion in the largest-ever children's privacy settlement",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-17-nj-sherrill-ai-safety-framework",
+   "date": "2026-12-17",
+   "headline": "New Jersey's Sherrill and legislative leaders unveil frontier AI safety framework with shutdown powers",
+   "summary": "Gov. Mikie Sherrill, Senate President Nicholas Scutari and Assembly Speaker Craig Coughlin outlined five principles: catastrophic-risk reporting and emergency shutdown plans, developer liability, human control over self-improving AI, developer-funded independent testing and stronger cyber defenses. No bill text or timetable was released; Sherrill said she would also pursue executive action in the coming months.",
+   "sources": [
+    {
+     "outlet": "New Jersey Globe",
+     "title": "Sherrill, legislative leaders unveil sweeping AI safety framework",
+     "url": "https://newjerseyglobe.com/governor/sherrill-legislative-leaders-unveil-sweeping-ai-safety-framework/"
+    },
+    {
+     "outlet": "The Jersey Vindicator",
+     "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+     "url": "https://jerseyvindicator.org/2026/12/17/sherrill-proposes-ai-safety-regulations-as-other-states-move-to-rein-in-tech-companies/"
+    },
+    {
+     "outlet": "ROI-NJ",
+     "title": "Sherrill and legislative leaders advance New Jersey AI safety framework",
+     "url": "https://www.roi-nj.com/2026/12/17/politics/new-jersey-ai-safety-framework/"
+    },
+    {
+     "outlet": "Insider NJ",
+     "title": "Governor Sherrill Unveils AI Safety Framework, Announces Joint Effort with Legislative Leaders to Protect New Jerseyans",
+     "url": "https://www.insidernj.com/governor-sherrill-unveils-ai-safety-framework-announces-joint-effort-with-legislative-leaders-to-protect-new-jerseyans/"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z",
    "kind": "policy"
   }
  ],
@@ -9187,7 +9292,7 @@
     "Disney"
    ],
    "type": "settlement",
-   "status": "Tentative privacy and safety terms announced at Dec 14 sale hearing (D. Del. Bankruptcy Court); court approval pending",
+   "status": "Terms announced Dec 14; judge approved sale to Smirks and Pangs on Dec 16, with privacy issues to be resolved before closing",
    "headline": "States agree to privacy and safety terms letting Character.AI sell assets to Disney and a buyer",
    "summary": "At the bankruptcy sale hearing, Character.AI said it reached tentative deals over users' personal data, and a coalition of state attorneys general agreed to privacy and safety language allowing the license to Disney and the platform sale to an Octave Advisors-backed buyer.",
    "issues": [
@@ -9258,7 +9363,7 @@
     "Z.ai"
    ],
    "type": "lawsuit",
-   "status": "Filed in US District Court for Rhode Island; expedited injunction sought",
+   "status": "Filed in US District Court for Rhode Island with emergency injunction motion against the five US labs; no hearing set",
    "headline": "Four bipartisan AGs sue nine AI developers to pause high-risk model training",
    "summary": "The attorneys general allege frontier AI development is an ultrahazardous activity and ask a federal court to halt training and release of high-risk models until independent monitors certify them, and to require incident disclosure, whistleblower protections and safety compute. They seek no money damages.",
    "issues": [
@@ -9312,10 +9417,54 @@
      "outlet": "The Boston Globe",
      "title": "AI companies sued by four states seeking more safety measures before 'high-risk' technology is released",
      "url": "https://www.bostonglobe.com/2026/12/16/metro/ai-companies-safety-lawsuit-openai-antropic-meta-google/"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "States sue AI companies over alleged 'imminent' threat posed by products",
+     "url": "https://abcnews.com/Business/states-sue-ai-companies-alleged-imminent-threat-posed/story?id=138969412"
+    },
+    {
+     "outlet": "Bloomberg Law",
+     "title": "States Sue AI Giants Over 'Extinction'-Level Model Impacts",
+     "url": "https://news.bloomberglaw.com/litigation/states-sue-ai-companies-over-extinction-level-model-impacts"
     }
    ],
    "added": "2026-12-17T11:59:45Z",
    "storyId": "2026-12-16-four-states-sue-ai-labs-ultrahazardous"
+  },
+  {
+   "id": "ag-2026-12-16-court-approves-character-ai-sale",
+   "date": "2026-12-16",
+   "states": [
+    "Multistate coalition (48 AGs)"
+   ],
+   "stateCount": 48,
+   "leadAg": null,
+   "targets": [
+    "Character.AI"
+   ],
+   "type": "other",
+   "status": "Sale approved by Delaware bankruptcy court; AG privacy and safety terms to be entered in sale order before closing",
+   "headline": "Judge approves Character.AI's $24.7M sale as 48 AGs lock in limits on kids' data and chats",
+   "summary": "A Delaware bankruptcy judge approved the sale of Character.AI's platform to Octave-backed Smirks and Pangs over a higher Justin Sun-backed bid. A bipartisan coalition of 48 attorneys general said the deal bars transfer of minors' data and chats, requires adults to opt in to keep chat histories, and mandates age assurance and crisis protocols.",
+   "issues": [
+    "child safety",
+    "privacy",
+    "chatbots"
+   ],
+   "sources": [
+    {
+     "outlet": "Reuters (via Devdiscourse)",
+     "title": "Character.AI gets court approval to sell its business for $25 million",
+     "url": "https://www.devdiscourse.com/article/international/4022451-characterai-gets-court-approval-to-sell-its-business-for-25-million"
+    },
+    {
+     "outlet": "Minnesota Attorney General (statement)",
+     "title": "Attorney General Ellison secures major privacy and AI safety protections in Character.AI bankruptcy sale",
+     "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z"
   }
  ],
  "govActions": [
@@ -11938,6 +12087,51 @@
     }
    ],
    "added": "2026-12-17T11:59:45Z"
+  },
+  {
+   "id": "gov-2026-12-17-sherrill-ai-safety-framework",
+   "date": "2026-12-17",
+   "states": [
+    "New Jersey"
+   ],
+   "stateCount": 1,
+   "governor": "Mikie Sherrill (NJ)",
+   "targets": [],
+   "type": "proposal",
+   "measure": "New Jersey AI safety framework (five principles)",
+   "status": "Framework announced with Senate President and Assembly Speaker; no bill text or timetable yet",
+   "headline": "Sherrill unveils AI safety framework with emergency shutdown, liability and independent testing",
+   "summary": "New Jersey's governor and legislative leaders proposed requiring catastrophic-risk reporting and shutdown plans, developer liability for mass-harm incidents, oversight of self-improving AI, developer-funded independent testing and stronger cyber defenses. Sherrill said she would also pursue executive action in the coming months.",
+   "issues": [
+    "frontier AI safety",
+    "incident reporting",
+    "third-party audits",
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "New Jersey Globe",
+     "title": "Sherrill, legislative leaders unveil sweeping AI safety framework",
+     "url": "https://newjerseyglobe.com/governor/sherrill-legislative-leaders-unveil-sweeping-ai-safety-framework/"
+    },
+    {
+     "outlet": "The Jersey Vindicator",
+     "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+     "url": "https://jerseyvindicator.org/2026/12/17/sherrill-proposes-ai-safety-regulations-as-other-states-move-to-rein-in-tech-companies/"
+    },
+    {
+     "outlet": "ROI-NJ",
+     "title": "Sherrill and legislative leaders advance New Jersey AI safety framework",
+     "url": "https://www.roi-nj.com/2026/12/17/politics/new-jersey-ai-safety-framework/"
+    },
+    {
+     "outlet": "Insider NJ",
+     "title": "Governor Sherrill Unveils AI Safety Framework, Announces Joint Effort with Legislative Leaders to Protect New Jerseyans",
+     "url": "https://www.insidernj.com/governor-sherrill-unveils-ai-safety-framework-announces-joint-effort-with-legislative-leaders-to-protect-new-jerseyans/"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z",
+   "storyId": "2026-12-17-nj-sherrill-ai-safety-framework"
   }
  ],
  "legActions": [
@@ -12878,18 +13072,18 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-17T11:59:45Z",
-  "window": "Dec 10-17, 2026",
+  "updated": "2026-12-18T12:05:32Z",
+  "window": "Dec 11-18, 2026",
   "topics": [
    {
     "topic": "States sue to halt frontier AI",
-    "why": "Four bipartisan attorneys general sued nine US and Chinese labs to pause high-risk model training, the boldest state move yet after California's rogue-agent suit and governors' emergency AI orders.",
+    "why": "Four bipartisan AGs asked a federal court to pause high-risk model training, and sworn statements from ex-OpenAI and Anthropic researchers alleging safety shortcuts are adding fuel.",
     "storyIds": [
      "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
-     "2026-11-12-nonprofits-sue-freeze-frontier-ai",
+     "2026-12-16-ex-researchers-sworn-statements-safety",
      "2026-11-16-california-sues-openai-rogue-agents",
-     "2026-12-11-newsom-eo-ai-shutoff-rsi",
-     "2026-12-07-california-ai-safety-bill-package"
+     "2026-11-12-nonprofits-sue-freeze-frontier-ai",
+     "2026-12-11-newsom-eo-ai-shutoff-rsi"
     ],
     "sources": [
      {
@@ -12908,9 +13102,9 @@
       "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
      },
      {
-      "outlet": "NPR",
-      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+      "outlet": "ABC News",
+      "title": "States sue AI companies over alleged 'imminent' threat posed by products",
+      "url": "https://abcnews.com/Business/states-sue-ai-companies-alleged-imminent-threat-posed/story?id=138969412"
      }
     ],
     "rank": 1
@@ -12918,16 +13112,20 @@
    {
     "rank": 2,
     "topic": "AI-driven cyberattacks spread",
-    "why": "Missouri joined Maryland in declaring an emergency over AI-powered attacks on state systems, as Allstate blamed an outage on AI-driven hacks and agencies probe an AI-aided breach wave.",
+    "why": "The Justice Department confirmed a breach in the AI-assisted Microsoft server hacking wave, as Missouri and Maryland remain under cyber emergencies and Allstate blamed AI-driven attacks for an outage.",
     "storyIds": [
-     "2026-12-15-allstate-ai-driven-cyberattacks",
      "2026-12-14-ai-hacking-wave-us-agencies-iis",
+     "2026-12-15-allstate-ai-driven-cyberattacks",
      "2026-12-09-state-unemployment-ai-attacks",
      "2026-12-11-maryland-emergency-ai-cyberattack",
-     "2026-12-09-australia-ai-linked-cyberattack-wave",
      "2026-12-11-trump-nspm-19-ai-cyber-defense"
     ],
     "sources": [
+     {
+      "outlet": "Forbes",
+      "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
+      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+     },
      {
       "outlet": "AP (via WDBO)",
       "title": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems",
@@ -12942,11 +13140,6 @@
       "outlet": "Bloomberg",
       "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
-     },
-     {
-      "outlet": "Reuters (via The Korea Times)",
-      "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-      "url": "https://www.koreatimes.co.kr/world/20261215/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows"
      }
     ]
    },
@@ -12980,7 +13173,34 @@
     ]
    },
    {
-    "rank": 4,
+    "topic": "Kids' AI privacy crackdown",
+    "why": "Google agreed to a record $1 billion FTC penalty over children's use of Gemini, and a judge approved Character.AI's sale under limits on minors' data that 48 attorneys general secured.",
+    "storyIds": [
+     "2026-12-16-google-ftc-1b-kids-gemini",
+     "2026-12-01-parents-sue-google-gemini-schools",
+     "2026-10-13-character-ai-bankruptcy"
+    ],
+    "sources": [
+     {
+      "outlet": "AP (via ABC7)",
+      "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+      "url": "https://abc7news.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/"
+     },
+     {
+      "outlet": "Fortune",
+      "title": "Google is paying $1 billion in the largest-ever children's privacy settlement",
+      "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+     },
+     {
+      "outlet": "Reuters (via Devdiscourse)",
+      "title": "Character.AI gets court approval to sell its business for $25 million",
+      "url": "https://www.devdiscourse.com/article/international/4022451-characterai-gets-court-approval-to-sell-its-business-for-25-million"
+     }
+    ],
+    "rank": 4
+   },
+   {
+    "rank": 5,
     "topic": "Frontier labs flag rising risks",
     "why": "Labs disclosed higher catastrophic-risk ratings and cyber thresholds, and Anthropic, OpenAI and Meta exposed a Russian firm misusing their AI for war recruitment.",
     "storyIds": [
@@ -13004,33 +13224,6 @@
       "outlet": "The Washington Post",
       "title": "Anthropic pauses training next AI model by six weeks over safety fears",
       "url": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "G20 splits on global AI rules",
-    "why": "Coverage of the Miami G20 is fading after Trump rejected any global AI regime, though talk of US-China AI safety talks and UK calls for a global pact continue.",
-    "storyIds": [
-     "2026-12-15-g20-closes-trump-rejects-ai-regime",
-     "2026-12-14-g20-leaders-ai-guardrails",
-     "2026-12-13-g20-leaders-press-ai-ceos-cyber"
-    ],
-    "sources": [
-     {
-      "outlet": "Al Jazeera",
-      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
-      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
-     },
-     {
-      "outlet": "AP (via MPR News)",
-      "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
-      "url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit"
-     },
-     {
-      "outlet": "Reuters (via Arab News)",
-      "title": "Britain's Burnham heads to G20 with ambitious AI aims",
-      "url": "https://www.arabnews.pk/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims-3009853"
      }
     ]
    }
@@ -13989,6 +14182,47 @@
     "view": "govs",
     "id": "gov-2026-12-11-newsom-eo-shutoff-rsi"
    }
+  },
+  {
+   "id": "saip-2026-12-17-nj-sherrill-framework",
+   "date": "2026-12-17",
+   "headline": "Secure AI Project endorses Gov. Sherrill's New Jersey AI safety framework",
+   "summary": "Secure AI Project was among the groups endorsing New Jersey's new frontier AI safety principles; policy director Trevor Odelberg said they are needed now to address the most severe risks from rapid frontier AI development.",
+   "mention": "quoted",
+   "people": [
+    "Trevor Odelberg"
+   ],
+   "level": "state",
+   "states": [
+    "New Jersey"
+   ],
+   "issues": [
+    "frontier AI safety",
+    "incident reporting",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "Insider NJ",
+     "title": "Governor Sherrill Unveils AI Safety Framework, Announces Joint Effort with Legislative Leaders to Protect New Jerseyans",
+     "url": "https://www.insidernj.com/governor-sherrill-unveils-ai-safety-framework-announces-joint-effort-with-legislative-leaders-to-protect-new-jerseyans/"
+    },
+    {
+     "outlet": "New Jersey Globe",
+     "title": "Sherrill, legislative leaders unveil sweeping AI safety framework",
+     "url": "https://newjerseyglobe.com/governor/sherrill-legislative-leaders-unveil-sweeping-ai-safety-framework/"
+    },
+    {
+     "outlet": "The Jersey Vindicator",
+     "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+     "url": "https://jerseyvindicator.org/2026/12/17/sherrill-proposes-ai-safety-regulations-as-other-states-move-to-rein-in-tech-companies/"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z",
+   "related": {
+    "view": "govs",
+    "id": "gov-2026-12-17-sherrill-ai-safety-framework"
+   }
   }
  ],
  "saipPeople": [
@@ -14051,44 +14285,48 @@
   {
    "name": "Steve Jozef",
    "role": "Chief of Staff for Implementation and Special Projects"
+  },
+  {
+   "name": "Trevor Odelberg",
+   "role": "Policy Director"
   }
  ],
  "summaries": {
   "coverage": {
-   "text": "The biggest story is a Dec 16 federal suit by Rhode Island, New Mexico, Kentucky and New Hampshire seeking to pause high-risk model training at OpenAI, Anthropic, Google, Meta and five others. In Washington, House Democrats released an AI bill of rights with a shutoff right, and Amazon and Microsoft agreed to join Trump's voluntary accord. AI-driven cyberattacks on states and Allstate remain a major thread.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "The four-state federal suit seeking to pause high-risk AI training remains the top story, now with sworn statements from former OpenAI and Anthropic researchers alleging safety shortcuts. Google agreed Dec 16 to a record $1 billion FTC penalty over kids' use of Gemini, and the Justice Department was confirmed among victims of the AI-assisted hacking wave. New Jersey's governor unveiled a frontier AI safety framework on Dec 17.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "incidents": {
-   "text": "AI-linked hacking dominates recent incidents: Allstate said Dec 15 that suspected AI-driven attacks caused a weeks-long outage, after AI-assisted hackers exploited a Microsoft server flaw to breach dozens of US agencies. Anthropic, OpenAI and Meta also said a Moscow firm used their models to lure foreign men into fighting for Russia.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "AI-assisted hacking leads recent incidents: the Justice Department's emergency alert system was among agencies breached through a Microsoft server flaw in the wave first reported Dec 14, and Allstate said Dec 15 that suspected AI-driven attacks caused a weeks-long outage. Anthropic, OpenAI and Meta also said a Moscow firm used their models to recruit foreign fighters.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "legs": {
-   "text": "Lawmakers are lining up 2027 bills. Virginia Democrats will carry Gov. Spanberger's AI package, including open-weight misuse penalties, while Washington's SB 5004 targets companion chatbots for minors and Delaware reviewed a draft chatbot ban for kids. California's Dec 7 package, including AB 1 and Becker's compute-cap bill, remains the most ambitious frontier AI push.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "No new legislative steps surfaced this week beyond New Jersey's Senate and Assembly leaders backing Gov. Sherrill's AI safety principles on Dec 17. Lawmakers are lining up 2027 bills: Virginia Democrats will carry Spanberger's package, Washington's SB 5004 targets companion chatbots for minors, and California's AB 1 and Becker's compute-cap bill remain the most ambitious frontier proposals.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "govs": {
-   "text": "Missouri Gov. Kehoe declared a cyber emergency on Dec 15 after AI-powered attacks on state systems, following Maryland's Moore, while Virginia's Spanberger created a readiness hub and activated a Guard cyber team. Earlier, Newsom ordered agencies to prepare AI emergency shutoff rules, and Healey called for a pause on AI.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "New Jersey Gov. Mikie Sherrill on Dec 17 proposed a frontier AI framework with shutdown plans, developer liability and independent testing, joining Virginia's Spanberger and California's Newsom in pushing state oversight. Missouri's Kehoe and Maryland's Moore declared emergencies over AI-driven cyberattacks earlier this month.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "ags": {
-   "text": "On Dec 16, AGs from Rhode Island, New Mexico, Kentucky and New Hampshire sued nine AI developers, seeking to halt high-risk model training until independent monitors certify safety. Days earlier, Florida subpoenaed Meta over its Muse agent, New York's AG subpoenaed Nvidia, and states agreed to terms letting Character.AI sell assets.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "Rhode Island, New Mexico, Kentucky and New Hampshire sued nine AI developers on Dec 16 and filed an emergency motion to impose monitors on the five US labs. The same day, a bankruptcy judge approved Character.AI's sale, with 48 attorneys general securing limits on minors' data and chats. Florida's Meta subpoena and New York's Nvidia subpoena are also pending.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "states": {
-   "text": "State action is escalating on three fronts: four AGs are now asking a federal court to pause frontier AI training, governors in Missouri, Maryland and Virginia are using emergency powers against AI-driven cyberattacks, and legislators in California, Virginia, New York and elsewhere are readying 2027 frontier AI and chatbot bills.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "States are moving on every front: four AGs want a federal court to pause frontier AI training, New Jersey joined Virginia and California with a governor-led frontier AI safety plan, governors in Missouri and Maryland are using emergency powers against AI-driven attacks, and lawmakers are drafting 2027 chatbot and frontier AI bills.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "saip": {
-   "text": "Recent Secure AI Project coverage centers on California: StateScoop on Dec 11 tied Newsom's AI executive order to AB 1 and SB 27, bills SAIP backs, and CalMatters on Dec 9 described AB 1's overhaul of SB 53's catastrophic-risk rules. Policy director Leonie Koessler was quoted backing the package on Dec 7.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "Secure AI Project endorsed New Jersey Gov. Sherrill's AI safety framework on Dec 17, with policy director Trevor Odelberg quoted in the governor's announcement. Earlier coverage centered on California, where StateScoop and CalMatters tied Newsom's executive order and AB 1's overhaul of SB 53 to bills SAIP backs.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "encode": {
-   "text": "Encode's recent coverage focuses on California and New York frontier AI bills. TechCrunch reported Dec 12 that former Anthropic and OpenAI safety staff joined Encode as technical advisers, StateScoop noted Encode backs AB 1 and SB 27, and Sneha Revanur warned on Dec 7 against 'sleepwalking' into an AI emergency.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "Encode endorsed New Jersey's new AI safety framework on Dec 17, with state policy director Ben Snyder urging quick action. TechCrunch reported Dec 12 that former Anthropic and OpenAI safety staff joined Encode to push California's AB 1 and SB 27, and Sneha Revanur backed the California package on Dec 7.",
+   "updated": "2026-12-18T12:05:32Z"
   },
   "polls": {
-   "text": "Recent polls show strong demand for AI oversight. CNBC found 60% disapprove of Trump's AI handling and half favor at least a temporary pause; Economist/YouGov found 52% see AI as a serious threat needing regulation; Pew found 62% fear government won't go far enough. A business-group New Mexico poll found majorities opposing data centers but open to them after arguments.",
-   "updated": "2026-12-17T11:59:45Z"
+   "text": "Recent polls show strong appetite for regulation: Economist/YouGov found 62% want more government regulation of AI (Dec 4-7) and 52% seriously concerned about AI's threat to humanity (Dec 11-14), while CNBC found 60% disapprove of Trump's AI handling. Pew found 62% worry rules won't go far enough. Business-backed polls on data centers in New Mexico and West Virginia show opposition that softens with arguments.",
+   "updated": "2026-12-18T12:05:32Z"
   }
  },
  "pollNews": [
@@ -15158,6 +15396,11 @@
      "outlet": "YouGov (release)",
      "title": "Support for an assault weapons ban, AI regulation, and more: December 4-7, 2026 Economist / YouGov Poll",
      "url": "https://yougov.com/en-us/articles/56140-support-for-an-assault-weapons-ban-ai-regulation-and-more-december-4-7-2026-economist-yougov-poll"
+    },
+    {
+     "outlet": "YouGov (release)",
+     "title": "Americans are using AI more often — and are more negative about its effects on society",
+     "url": "https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society"
     }
    ],
    "added": "2026-12-10T11:52:22Z"
@@ -15947,6 +16190,47 @@
    "related": {
     "view": "coverage",
     "id": "2026-12-07-california-ai-safety-bill-package"
+   }
+  },
+  {
+   "id": "enc-2026-12-17-nj-sherrill-framework",
+   "date": "2026-12-17",
+   "headline": "Encode endorses New Jersey AI safety framework; Ben Snyder urges quick action",
+   "summary": "Encode AI endorsed Gov. Sherrill's frontier AI safety principles; director of state policy Ben Snyder said the protections are needed to protect the public and keep humans in control, and that he hoped New Jersey and other states would act quickly.",
+   "mention": "quoted",
+   "people": [
+    "Ben Snyder"
+   ],
+   "level": "state",
+   "states": [
+    "New Jersey"
+   ],
+   "issues": [
+    "frontier AI safety",
+    "incident reporting",
+    "third-party audits"
+   ],
+   "sources": [
+    {
+     "outlet": "Insider NJ",
+     "title": "Governor Sherrill Unveils AI Safety Framework, Announces Joint Effort with Legislative Leaders to Protect New Jerseyans",
+     "url": "https://www.insidernj.com/governor-sherrill-unveils-ai-safety-framework-announces-joint-effort-with-legislative-leaders-to-protect-new-jerseyans/"
+    },
+    {
+     "outlet": "New Jersey Globe",
+     "title": "Sherrill, legislative leaders unveil sweeping AI safety framework",
+     "url": "https://newjerseyglobe.com/governor/sherrill-legislative-leaders-unveil-sweeping-ai-safety-framework/"
+    },
+    {
+     "outlet": "The Jersey Vindicator",
+     "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+     "url": "https://jerseyvindicator.org/2026/12/17/sherrill-proposes-ai-safety-regulations-as-other-states-move-to-rein-in-tech-companies/"
+    }
+   ],
+   "added": "2026-12-18T12:05:32Z",
+   "related": {
+    "view": "govs",
+    "id": "gov-2026-12-17-sherrill-ai-safety-framework"
    }
   }
  ],
