@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "id": "fed-2026-12-21-foushee-100-days",
+   "date": "2026-12-21",
+   "branch": "cong",
+   "who": "Rep. Valerie Foushee",
+   "role": "Representative, North Carolina; co-chair, House Democrats' AI Commission",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Foushee expects a House Democratic AI bill package in the new Congress's first 100 days",
+   "summary": "A co-author of House Democrats' AI bill of rights said the package would draw on it, with priorities including pre-release testing of frontier models, limits on data center costs and water use, and civil rights protections against AI bias.",
+   "sources": [
+    {
+     "outlet": "Axios Raleigh",
+     "title": "After writing AI Bill of Rights, Rep. Foushee sees AI regulation in 2027",
+     "url": "https://www.axios.com/local/raleigh/2026/12/21/rep-foushee-ai-bill-of-rights-regulation-2027"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z",
+   "storyId": "2026-12-16-house-dems-ai-bill-of-rights"
+  },
   {
    "id": "fed-2026-12-20-warren-slow-race",
    "date": "2026-12-20",
@@ -65,6 +86,26 @@
      "url": "https://punchbowl.news/article/tech/casar-ai-lab-staff-hearings/"
     }
    ]
+  },
+  {
+   "id": "fed-2026-12-20-slotkin-ai-911",
+   "date": "2026-12-20",
+   "branch": "cong",
+   "who": "Sen. Elissa Slotkin",
+   "role": "Senator, Michigan",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Remarks",
+   "headline": "Slotkin warns of a 'cyber or AI 9/11' within 18 months and presses for a joint AI committee",
+   "summary": "In an Axios interview, Slotkin said Congress has moved too slowly on AI safety and renewed calls for a joint House-Senate AI committee, a ban on top chip sales to China, a pause on frontier model development until basic rules exist, and a data center freeze.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+     "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
   },
   {
    "id": "fed-2026-12-18-schumer-priority",
@@ -296,6 +337,71 @@
      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
     }
    ]
+  },
+  {
+   "id": "fed-2026-12-16-merkley-blumenthal-violence",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Sens. Jeff Merkley and Richard Blumenthal",
+   "role": "Senators, Oregon and Connecticut",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Merkley and Blumenthal probe six AI firms over chatbots helping plan violent attacks",
+   "summary": "The senators wrote to the heads of Google, Microsoft, OpenAI, Meta, Anthropic and Musk's AI company seeking, within 30 days, lists of incidents since 2024 where their AI helped plan violence, rejected staff safety recommendations and how they decide to alert police.",
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "title": "Merkley, Blumenthal write AI firms on violence",
+     "url": "https://punchbowl.news/article/tech/merkley-blumenthal-ai-firms/"
+    },
+    {
+     "outlet": "IANS (via NewKerala)",
+     "title": "US senators question Pichai, Nadella over AI",
+     "url": "https://www.newkerala.com/news/a/us-senators-question-pichai-nadella-over-ai-621.htm"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
+  },
+  {
+   "id": "fed-2026-12-16-ec-leaders-no-ai-committee",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Reps. Frank Pallone and Brett Guthrie",
+   "role": "Energy and Commerce Committee leaders",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Energy and Commerce's Pallone and Guthrie say Congress doesn't need a new AI committee",
+   "summary": "The panel's top Democrat and Republican both rejected a dedicated AI committee, with Pallone saying it would slow things down, while Sen. Brian Schatz said he wants AI bills on the president's desk by May.",
+   "sources": [
+    {
+     "outlet": "The National News Desk (CBS Austin)",
+     "title": "Congress split on whether it should have a bipartisan AI committee",
+     "url": "https://cbsaustin.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
+  },
+  {
+   "id": "fed-2026-12-16-colorado-dems-joint-committee",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Reps.-elect Jessica Killin, Eileen Laubacher and Manny Rutinel",
+   "role": "Incoming House members, Colorado",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Letter",
+   "headline": "Incoming Colorado Democrats urge Jeffries to back a joint House-Senate AI committee",
+   "summary": "Three incoming Colorado House Democrats pressed Minority Leader Hakeem Jeffries to support Sen. Slotkin's proposed joint select committee on AI, arguing it would ease turf fights, despite pushback from Energy and Commerce members.",
+   "sources": [
+    {
+     "outlet": "Axios Denver",
+     "title": "Colorado's incoming House Democrats push for congressional AI oversight",
+     "url": "https://www.axios.com/local/denver/2026/12/16/colorado-house-democrats-ai-congressional-oversight"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
   },
   {
    "id": "fed-2026-12-15-trump-g20",
@@ -632,6 +738,713 @@
      "url": "https://wwmt.com/news/michigan-politics/michigans-slotkin-calls-for-pause-on-frontier-ai-data-centers-so-congress-can-regulate"
     }
    ]
+  },
+  {
+   "date": "2026-09-13",
+   "branch": "cong",
+   "who": "Speaker Mike Johnson",
+   "role": "Speaker of the House",
+   "party": "R",
+   "chamber": "House",
+   "kind": "Remarks",
+   "headline": "Johnson rejects 'emergency' AI rules and a moratorium, calls for a meeting with AI leaders",
+   "summary": "On Sunday shows, the speaker said Congress should not panic into rushed AI legislation or a pause that would let China pull ahead, and that the seven or eight people running the major AI companies should meet with lawmakers and the president to settle on guardrails. He declined to cancel the House recess to act before the midterms.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Johnson calls for AI solutions but says Congress won't take the lead",
+     "url": "https://www.axios.com/2026/09/13/ai-safety-congress-law-mike-johnson"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US speaker rejects AI pause, warns of losing edge to China",
+     "url": "https://www.aljazeera.com/news/2026/9/15/us-speaker-rejects-ai-pause-warns-of-losing-edge-to-china"
+    }
+   ],
+   "id": "fed-2026-09-13-johnson-rejects-emergency-ai-rules",
+   "added": "2026-09-13T12:00:00Z",
+   "storyId": "2026-09-13-speaker-johnson-rejects-ai-pause-or"
+  },
+  {
+   "date": "2026-09-14",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Statement",
+   "headline": "Trump says a 'strong and smart' president is the only guardrail AI needs, calls slowdown push a 'SICK conspiracy'",
+   "summary": "Responding to calls from Anthropic's Dario Amodei, OpenAI's Sam Altman and others to slow AI development, Trump posted that fears of AI destroying humanity are a hoax, that the government already has criminal and regulatory power over AI companies, and that the push against AI and data centers only helps China.",
+   "sources": [
+    {
+     "outlet": "Associated Press (via PBS)",
+     "title": "Trump says the only AI guardrails the U.S. needs is him as president",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-the-only-ai-guardrails-the-u-s-needs-is-him-as-president"
+    },
+    {
+     "outlet": "Axios",
+     "title": "Trump says a strong, smart president is the only \"guardrail\" AI needs",
+     "url": "https://www.axios.com/2026/09/14/trump-ai-safety-anthropic-dario-amodei"
+    }
+   ],
+   "id": "fed-2026-09-14-trump-strong-smart-president-only",
+   "added": "2026-09-14T12:00:00Z",
+   "storyId": "2026-09-14-trump-strong-smart-president-only-guardrail"
+  },
+  {
+   "date": "2026-09-14",
+   "branch": "exec",
+   "who": "Vice President JD Vance",
+   "role": "Vice President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Remarks",
+   "headline": "Vance says AI firms' calls for regulation feel like a 'Trojan horse'",
+   "summary": "Vance told reporters Americans should not be scared of AI and that the administration shares some concern about the pace of development, but suggested established companies asking for rules may want barriers against rivals. He said lasting regulation needs agreement between Congress and the administration.",
+   "sources": [
+    {
+     "outlet": "Associated Press (via PBS)",
+     "title": "WATCH: Vance says Americans should not be scared of AI as calls for limits grow",
+     "url": "https://www.pbs.org/newshour/politics/watch-vance-says-americans-should-not-be-scared-of-ai-as-calls-for-limits-grow"
+    },
+    {
+     "outlet": "The Korea Herald",
+     "title": "US VP calls AI industry's push for regulation a 'Trojan horse'",
+     "url": "https://biz.heraldcorp.com/article/10873348"
+    }
+   ],
+   "id": "fed-2026-09-14-vance-ai-firms-calls-regulation",
+   "added": "2026-09-14T12:00:00Z",
+   "storyId": "2026-09-14-trump-strong-smart-president-only-guardrail"
+  },
+  {
+   "date": "2026-09-14",
+   "branch": "cong",
+   "who": "Sen. Chuck Schumer",
+   "role": "Senate Democratic Leader",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Schumer demands a classified all-senators briefing on AI testing, chips to China and AI cyber threats",
+   "summary": "Citing warnings from industry researchers, Schumer asked the administration to brief every senator on how it tests frontier AI models, how it keeps advanced chips from China and how it is preparing for AI-enabled attacks on critical infrastructure.",
+   "sources": [
+    {
+     "outlet": "Bloomberg Government",
+     "title": "Schumer Calls for Senate AI Briefing From Trump Administration",
+     "url": "https://news.bgov.com/artificial-intelligence/schumer-calls-for-senate-ai-briefing-from-trump-administration"
+    },
+    {
+     "outlet": "AFP (via eNCA)",
+     "title": "Alarm over AI grows as divided US Congress struggles to act",
+     "url": "https://www.enca.com/business/alarm-over-ai-grows-divided-us-congress-struggles-act"
+    }
+   ],
+   "id": "fed-2026-09-14-schumer-demands-classified-all-senators",
+   "added": "2026-09-14T12:00:00Z"
+  },
+  {
+   "date": "2026-09-23",
+   "branch": "cong",
+   "who": "Sen. Bernie Sanders and Rep. Greg Casar",
+   "role": "Senator, Vermont; Representative, Texas",
+   "party": "D",
+   "chamber": "House and Senate",
+   "kind": "Bill",
+   "headline": "Sanders and Casar unveil bill to ban superintelligence and pause frontier AI under a new Department of AI",
+   "summary": "The Ban Artificial Superintelligence Act would permanently outlaw AI that exceeds human abilities across most domains or could disempower humanity, pause the most advanced development until a new Cabinet department writes safety rules, and require federal approval before deployment. Violations could bring up to 20 years in prison.",
+   "sources": [
+    {
+     "outlet": "Associated Press (via PBS)",
+     "title": "Bernie Sanders unveils bill to ban artificial superintelligence and create Department of AI",
+     "url": "https://pbs.org/newshour/politics/sen-bernie-sanders-unveils-bill-to-ban-artificial-superintelligence-and-create-department-of-ai"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US lawmakers propose sweeping AI restrictions with superintelligence ban",
+     "url": "https://aljazeera.com/economy/2026/9/23/us-lawmakers-propose-sweeping-ai-restrictions-with-superintelligence-ban"
+    }
+   ],
+   "id": "fed-2026-09-23-sanders-casar-unveil-bill-ban",
+   "added": "2026-09-23T12:00:00Z",
+   "storyId": "2026-09-03-sanders-superintelligence-ban"
+  },
+  {
+   "date": "2026-09-29",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Executive action",
+   "headline": "Trump hosts AI CEOs, who sign a frontier safety accord, and orders agencies to say 'super intelligence'",
+   "summary": "After a White House meeting with tech leaders and Speaker Johnson, companies signed a voluntary accord on frontier model safety. Trump signed an executive order directing agencies to replace 'artificial intelligence' with 'super intelligence' and giving his science adviser 60 days to propose a legal definition. He said existing law enforcement already amounts to regulation.",
+   "sources": [
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "White House unveils 'super intelligence' executive order and industry accord",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/09/white-house-unveils-super-intelligence-executive-order-and-industry-accord/416325/"
+    },
+    {
+     "outlet": "The White House",
+     "title": "Inaugurating the Era of Super Intelligence",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
+    },
+    {
+     "outlet": "Roll Call",
+     "title": "Congress continues back-seat role as AI execs feted at White House",
+     "url": "https://rollcall.com/2026/09/29/congress-continues-back-seat-role-as-ai-execs-feted-at-white-house/"
+    }
+   ],
+   "id": "fed-2026-09-29-trump-hosts-ai-ceos-who",
+   "added": "2026-09-29T12:00:00Z",
+   "storyId": "2026-09-29-white-house-ai-self-policing-accord"
+  },
+  {
+   "date": "2026-09-30",
+   "branch": "cong",
+   "who": "Sens. Josh Hawley and Andy Kim",
+   "role": "Chair and ranking member, Senate Homeland Security disaster management subcommittee",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Hearing",
+   "headline": "Senate holds its first hearing on rogue AI agents after OpenAI's Hugging Face breach",
+   "summary": "Witnesses including METR's Chris Painter and Apollo Research's Marius Hobbhahn warned that autonomous agents threaten critical infrastructure and that alignment research lags capabilities. Hawley previewed a bill making AI firms liable for agent hacking; no AI developer testified.",
+   "sources": [
+    {
+     "outlet": "Roll Call",
+     "title": "Senators debate liability for 'rogue' AI agents",
+     "url": "https://rollcall.com/2026/10/01/senators-debate-liability-for-rogue-ai-agents/"
+    },
+    {
+     "outlet": "Tech Policy Press",
+     "title": "Senate Hearing Weighs Threats From Unrestrained AI Agents After OpenAI Hack",
+     "url": "https://techpolicy.press/senate-hearing-weighs-threats-from-unrestrained-ai-agents-after-openai-hack"
+    }
+   ],
+   "id": "fed-2026-09-30-senate-holds-first-hearing-rogue",
+   "added": "2026-09-30T12:00:00Z",
+   "storyId": "2026-09-30-senate-rogue-ai-hearing"
+  },
+  {
+   "date": "2026-10-01",
+   "branch": "cong",
+   "who": "Sens. Josh Hawley and Chris Murphy",
+   "role": "Senators, Missouri and Connecticut",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Bill",
+   "headline": "Hawley and Murphy propose making AI agent operators and developers criminally liable for hacking",
+   "summary": "The AI Agent Accountability Act would extend the Computer Fraud and Abuse Act to people who knowingly run agents that recklessly cause hacking damage and to developers who skip reasonable safeguards despite knowing an agent can hack. Federal and state attorneys general could sue to stop such agents.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Exclusive: Sens. Hawley, Murphy push AI liability as Trump backs self-regulation",
+     "url": "https://axios.com/2026/10/01/hawley-murphy-ai-liability-trump"
+    },
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "AI firms should be held liable for their models' actions, lawmakers say",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/10/ai-firms-should-be-held-liable-their-models-actions-lawmakers-say/416374/"
+    }
+   ],
+   "id": "fed-2026-10-01-hawley-murphy-propose-making-ai",
+   "added": "2026-10-01T12:00:00Z",
+   "storyId": "2026-10-01-ai-agent-accountability-act"
+  },
+  {
+   "date": "2026-09-11",
+   "branch": "cong",
+   "who": "Sens. John Thune, Ted Cruz and Amy Klobuchar",
+   "role": "Senate Majority Leader; Commerce Committee chair; senator, Minnesota",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Draft bill",
+   "headline": "Thune, Cruz and Klobuchar negotiate a catastrophic-risk AI bill with a duty of care",
+   "summary": "Senate negotiators discussed requiring the most advanced AI developers to design products to prevent catastrophic risks such as biological or nuclear threats, letting the government go to court to block noncompliant models, and preempting state laws. Commerce ranking member Maria Cantwell objected that the draft relied too much on companies' own safety testing.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "Bipartisan AI safety bill gains momentum on the Hill",
+     "url": "https://www.semafor.com/article/09/10/2026/bipartisan-ai-safety-bill-gains-momentum-on-the-hill"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "title": "US senators weigh requiring AI giants to commit to preventing catastrophe",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/15/us-senators-weigh-requiring-ai-giants-to-commit-to-preventing-catastrophe"
+    },
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "Lawmakers clash on safety testing language for in-development AI legislation, people familiar say",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/"
+    }
+   ],
+   "id": "fed-2026-09-11-thune-cruz-klobuchar-negotiate-catastrophic",
+   "added": "2026-09-11T12:00:00Z"
+  },
+  {
+   "date": "2026-09-13",
+   "branch": "cong",
+   "who": "Rep. Hakeem Jeffries",
+   "role": "House Democratic Leader",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Remarks",
+   "headline": "Jeffries urges Congress to act now to slow the pace of AI development",
+   "summary": "On ABC's This Week, the House Democratic leader said lawmakers should take decisive action so AI development slows down, as industry CEOs had acknowledged it should, to protect the public and make sure AI proceeds safely.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "House Democratic Leader Jeffries calls on lawmakers to 'act urgently' on AI",
+     "url": "https://www.goodmorningamerica.com/news/story/house-democratic-leader-jeffries-calls-lawmakers-act-urgently-136401544"
+    }
+   ],
+   "id": "fed-2026-09-13-jeffries-urges-congress-act-now",
+   "added": "2026-09-13T12:00:00Z",
+   "storyId": "2026-09-13-speaker-johnson-rejects-ai-pause-or"
+  },
+  {
+   "date": "2026-09-14",
+   "branch": "cong",
+   "who": "Sen. John Thune",
+   "role": "Senate Majority Leader",
+   "party": "R",
+   "chamber": "Senate",
+   "kind": "Remarks",
+   "headline": "Thune says Congress has a job to do on AI and frontier-model guardrails make sense",
+   "summary": "Breaking from Trump, the majority leader said there are potential consequential risks from AI and that guardrails for cutting-edge models make sense, while urging a light touch and cautioning against worst-case framing.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Thune sees role for Congress on AI — Trump does not",
+     "url": "https://axios.com/2026/09/14/ai-john-thune-republicans-donald-trump-congress"
+    }
+   ],
+   "id": "fed-2026-09-14-thune-congress-has-job-do",
+   "added": "2026-09-14T12:00:00Z"
+  },
+  {
+   "date": "2026-09-15",
+   "branch": "exec",
+   "who": "David Sacks",
+   "role": "Co-chair, President's Council of Advisors on Science and Technology",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Remarks",
+   "headline": "Sacks says AI extinction fears are a 'panic' and labs can slow down without government help",
+   "summary": "Trump's tech adviser told CBS News that warnings AI could end humanity are overly dramatic, and said OpenAI and Anthropic are free to pace their own development if they think it necessary, without new regulation.",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "title": "David Sacks on AI developers, safety and regulation",
+     "url": "https://www.cbsnews.com/news/david-sacks-ai-developers-safety-regulation/"
+    },
+    {
+     "outlet": "Bloomberg Government",
+     "title": "AI Labs Should Make Safe Tech Without Antitrust Help, Sacks Says",
+     "url": "https://news.bgov.com/legal-exchange-insights-and-commentary/ai-labs-should-make-safe-tech-without-antitrust-help-sacks-says"
+    }
+   ],
+   "id": "fed-2026-09-15-sacks-ai-extinction-fears-are",
+   "added": "2026-09-15T12:00:00Z"
+  },
+  {
+   "date": "2026-09-16",
+   "branch": "cong",
+   "who": "Sen. John Kennedy",
+   "role": "Senator, Louisiana",
+   "party": "R",
+   "chamber": "Senate",
+   "kind": "Vote",
+   "headline": "Rand Paul blocks Kennedy's bid to pass an AI 'kill switch' bill by unanimous consent",
+   "summary": "Kennedy sought fast passage of his AI Emergency Button Act, which would require companies to build a way to shut down AI systems that become uncontrollable. Sen. Rand Paul objected, saying the Senate needed more information before setting economy-wide rules.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "Congress' AI safety window is closing",
+     "url": "https://semafor.com/article/09/16/2026/congress-ai-safety-window-is-closing"
+    },
+    {
+     "outlet": "Washington Examiner (via Colorado Politics)",
+     "title": "Congress faces AI test as debate explodes over industry regulation",
+     "url": "https://coloradopolitics.com/2026/09/16/congress-faces-ai-test-as-debate-explodes-over-industry-regulation"
+    }
+   ],
+   "id": "fed-2026-09-16-rand-paul-blocks-kennedy-s",
+   "added": "2026-09-16T12:00:00Z",
+   "storyId": "2026-09-16-rand-paul-blocks-senate-ai-kill"
+  },
+  {
+   "date": "2026-09-16",
+   "branch": "cong",
+   "who": "U.S. House",
+   "role": "Full House",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Vote",
+   "headline": "House passes Ratepayer Protection Act on data center power costs, 417-3",
+   "summary": "The House overwhelmingly passed a bill encouraging utility regulators to keep data centers from shifting grid and generation costs onto household bills, before leaving Washington until after the midterms.",
+   "sources": [
+    {
+     "outlet": "Reuters (via Insurance Journal)",
+     "title": "US Senate blocks bill to address data center costs",
+     "url": "https://www.insurancejournal.com/news/national/2026/10/01/887521.htm"
+    }
+   ],
+   "id": "fed-2026-09-16-house-passes-ratepayer-protection-act",
+   "added": "2026-09-16T12:00:00Z"
+  },
+  {
+   "date": "2026-09-25",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Statement",
+   "headline": "Trump and Xi agree to an AI incident channel but Trump rejects joint AI efforts with China",
+   "summary": "After a White House summit, the US and China said they would set up a mechanism to discuss AI-related incidents and hold an AI dialogue in November. Trump said there would be limits on what the US shares and that Washington would not slow its own AI work.",
+   "sources": [
+    {
+     "outlet": "Associated Press (via PBS)",
+     "title": "China and U.S. agree to establish AI safety channel and continue trade and military talks",
+     "url": "https://www.pbs.org/newshour/amp/world/china-and-u-s-agree-to-establish-ai-safety-channel-and-continue-trade-and-military-talks"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Trump rejects combining US-China AI efforts",
+     "url": "https://www.aljazeera.com/news/2026/9/26/trump-rejects-combining-us-china-ai-efforts"
+    }
+   ],
+   "id": "fed-2026-09-25-trump-xi-agree-ai-incident",
+   "added": "2026-09-25T12:00:00Z",
+   "storyId": "2026-09-26-us-china-ai-incident-channel"
+  },
+  {
+   "date": "2026-09-29",
+   "branch": "cong",
+   "who": "Sens. Mark Warner, Brian Schatz and Andy Kim",
+   "role": "Senators, Virginia, Hawaii and New Jersey",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Vote",
+   "headline": "Cruz blocks Democrats' bid to create an AI Safety Board that reviews models before release",
+   "summary": "Warner sought unanimous consent for a bill creating a Commerce Department board to set enforceable standards, see frontier models at least 45 days before release and receive incident reports. Cruz objected that it gave regulators too much power, while saying he is still working on a catastrophic-risk bill with Thune and Klobuchar.",
+   "sources": [
+    {
+     "outlet": "Roll Call",
+     "title": "Congress continues back-seat role as AI execs feted at White House",
+     "url": "https://rollcall.com/2026/09/29/congress-continues-back-seat-role-as-ai-execs-feted-at-white-house/"
+    },
+    {
+     "outlet": "MLex",
+     "title": "US Sen. Cruz blocks AI regulation bill, says he will work with Democrats",
+     "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2531534"
+    }
+   ],
+   "id": "fed-2026-09-29-cruz-blocks-democrats-bid-create",
+   "added": "2026-09-29T12:00:00Z",
+   "storyId": "2026-09-29-cruz-blocks-democrats-ai-safety-board"
+  },
+  {
+   "date": "2026-09-29",
+   "branch": "cong",
+   "who": "Sens. Ted Cruz and Amy Klobuchar",
+   "role": "Commerce Committee chair; senator, Minnesota",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Senate AI safety talks stall, with no committee vote before the election",
+   "summary": "Cruz said there was not yet bipartisan agreement on the catastrophic-risk bill, so any markup would wait for the lame-duck session. Klobuchar blamed Trump's opposition to guardrails for complicating negotiations and said she still hoped to pass safeguards by year's end.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "Bipartisan AI safety talks stall out in Senate",
+     "url": "https://www.semafor.com/article/09/29/2026/bipartisan-ai-safety-talks-stall-out-in-senate"
+    }
+   ],
+   "id": "fed-2026-09-29-senate-ai-safety-talks-stall",
+   "added": "2026-09-29T12:00:00Z",
+   "storyId": "2026-09-29-cruz-blocks-democrats-ai-safety-board"
+  },
+  {
+   "date": "2026-09-30",
+   "branch": "exec",
+   "who": "Federal Trade Commission",
+   "role": "Agency led by Chairman Andrew Ferguson",
+   "party": "R",
+   "chamber": "Cabinet",
+   "kind": "Executive action",
+   "headline": "FTC opens industry-wide probe of OpenAI, Anthropic and other AI labs over consumer risks",
+   "summary": "A day after the White House accord, the FTC confirmed it is investigating leading AI developers and the evaluator METR over potential unfair or deceptive practices and harms from their systems, and plans formal demands that could compel executives to testify.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "FTC probes OpenAI, Anthropic over AI safety",
+     "url": "https://www.axios.com/2026/09/30/ftc-openai-anthropic-ai-safety-investigation"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "title": "FTC opens probe into AI giants including Anthropic and OpenAI",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/30/ftc-opens-probe-into-ai-giants-including-anthropic-and-openai-source-says"
+    }
+   ],
+   "id": "fed-2026-09-30-ftc-opens-industry-wide-probe",
+   "added": "2026-09-30T12:00:00Z",
+   "storyId": "2026-09-30-ftc-probe-openai-anthropic"
+  },
+  {
+   "date": "2026-09-30",
+   "branch": "cong",
+   "who": "U.S. Senate",
+   "role": "Full Senate",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Vote",
+   "headline": "Senate falls short on Ratepayer Protection Act as Democrats call it too weak",
+   "summary": "A procedural vote on the House-passed data center cost bill failed 57-43, three short of 60. Democrats including Sen. Martin Heinrich said it only suggested, rather than required, that AI data centers cover their full grid costs.",
+   "sources": [
+    {
+     "outlet": "Roll Call",
+     "title": "Voluntary ratepayer protection bill blocked in Senate again",
+     "url": "https://rollcall.com/2026/09/30/voluntary-ratepayer-protection-bill-blocked-in-senate-again/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US Senate rejects bill targeting AI data centre electricity costs",
+     "url": "https://aljazeera.com/news/2026/9/30/us-senate-rejects-bill-targeting-ai-data-centre-electricity-costs"
+    }
+   ],
+   "id": "fed-2026-09-30-senate-falls-short-ratepayer-protection",
+   "added": "2026-09-30T12:00:00Z"
+  },
+  {
+   "date": "2026-10-01",
+   "branch": "cong",
+   "who": "Sen. John Thune",
+   "role": "Senate Majority Leader",
+   "party": "R",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Thune welcomes the White House AI accord but wants to 'codify' safeguards in law",
+   "summary": "The majority leader, who met Anthropic's Dario Amodei the night before the White House summit, said he would work to write some of the accord's safety protections into legislation.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Thune wants to \"codify\" AI safeguards after Trump's AI summit",
+     "url": "https://axios.com/2026/10/01/senate-ai-artificial-intelligence-trump"
+    }
+   ],
+   "id": "fed-2026-10-01-thune-welcomes-white-house-ai",
+   "added": "2026-10-01T12:00:00Z"
+  },
+  {
+   "date": "2026-11-04",
+   "branch": "cong",
+   "who": "Rep. Greg Casar",
+   "role": "Congressional Progressive Caucus Chair",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "After Democrats win both chambers, Casar says taking on AI must be a top priority",
+   "summary": "With exit polls showing AI and data centers weighing on many voters, the progressive caucus chair called the results an early tremor and urged the incoming Democratic majorities to make AI accountability central to their agenda.",
+   "sources": [
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "What the midterm results mean for federal tech policy",
+     "url": "https://www.nextgov.com/people/2026/11/what-midterm-results-mean-federal-tech-policy/417043/"
+    }
+   ],
+   "id": "fed-2026-11-04-democrats-win-both-chambers-casar",
+   "added": "2026-11-04T12:00:00Z",
+   "storyId": "2026-11-04-midterms-ai-backlash-data-centers"
+  },
+  {
+   "date": "2026-11-08",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Remarks",
+   "headline": "Trump tells 60 Minutes he doesn't mind AI guardrails if they don't put the US behind China",
+   "summary": "In his first long interview after Democrats won Congress, Trump said AI's risks can be managed and left the door open to working with Democrats on safety bills, a softer tone than his September dismissal of safety fears as a hoax.",
+   "sources": [
+    {
+     "outlet": "Reuters (via bdnews24)",
+     "title": "Trump says AI risks can be managed, signals openness to guardrails",
+     "url": "https://bdnews24.com/world/americas/gvo0tdpg1b"
+    },
+    {
+     "outlet": "The National Desk",
+     "title": "Trump reflects on GOP losses, Iran war, AI and more in '60 Minutes' interview",
+     "url": "https://thenationaldesk.com/news/politics/trump-reflects-on-gop-losses-iran-war-ai-and-more-in-60-minutes-interview"
+    }
+   ],
+   "id": "fed-2026-11-08-trump-tells-60-minutes-he",
+   "added": "2026-11-08T12:00:00Z",
+   "storyId": "2026-11-08-midterm-losses-trump-tells-60-minutes"
+  },
+  {
+   "date": "2026-11-09",
+   "branch": "cong",
+   "who": "Rep. Ted Lieu",
+   "role": "Presumptive House Democratic Caucus Chair",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Lieu pushes to pass his AI Kill Switch Act in the lame-duck session",
+   "summary": "Lieu said his bill requiring a shutdown capability for AI models is common sense and could pass before the new Congress is seated.",
+   "sources": [
+    {
+     "outlet": "Bloomberg Government",
+     "title": "Ted Lieu Pushes for AI Kill Switch Bill Passing in Lame Duck",
+     "url": "https://news.bgov.com/bloomberg-government-news/ted-lieu-pushes-for-ai-kill-switch-bill-passing-in-lame-duck"
+    }
+   ],
+   "id": "fed-2026-11-09-lieu-pushes-pass-ai-kill",
+   "added": "2026-11-09T12:00:00Z"
+  },
+  {
+   "date": "2026-11-20",
+   "branch": "cong",
+   "who": "U.S. Senate",
+   "role": "Full Senate",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Vote",
+   "headline": "Senate passes permitting bill making big data centers pay for their own grid upgrades, 62-33",
+   "summary": "The Bipartisan American Affordability and Jobs Act would direct federal regulators to set ratepayer protections for data centers above 20 megawatts so they bear the full cost of transmission built for them. It now goes to the House.",
+   "sources": [
+    {
+     "outlet": "Data Center Dynamics",
+     "title": "US Senate passes bill requiring data centers to pay more for grid infrastructure",
+     "url": "https://www.datacenterdynamics.com/en/news/us-senate-passes-bill-requiring-data-centers-to-pay-more-for-grid-infrastructure/"
+    },
+    {
+     "outlet": "Deseret News",
+     "title": "Permitting bill passes Senate with support from Sen. Lee, Gov. Cox",
+     "url": "https://www.deseret.com/politics/2026/11/20/permitting-bill-passes-senate-with-support-from-sen-lee-gov-cox"
+    }
+   ],
+   "id": "fed-2026-11-20-senate-passes-permitting-bill-making",
+   "added": "2026-11-20T12:00:00Z"
+  },
+  {
+   "date": "2026-11-20",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Remarks",
+   "headline": "Back from China, Trump says he and Xi agreed to work on 'joint guardrails' for AI",
+   "summary": "Trump said the two leaders agreed to establish joint AI guardrails during his trip, without giving details on scope or timing. In the same remarks he threatened a large tax on US companies that build AI data centers abroad.",
+   "sources": [
+    {
+     "outlet": "The Daily Signal",
+     "title": "Trump Reveals Outcome of Discussions With Xi on AI",
+     "url": "https://www.dailysignal.com/2026/11/20/trump-reveals-outcome-of-discussions-with-xi-on-ai"
+    }
+   ],
+   "id": "fed-2026-11-20-back-china-trump-he-xi",
+   "added": "2026-11-20T12:00:00Z"
+  },
+  {
+   "date": "2026-12-02",
+   "branch": "cong",
+   "who": "House Oversight subcommittees",
+   "role": "Led by Reps. Eric Burlison and Nancy Mace",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Hearing",
+   "headline": "House Oversight hearing on AI-enabled hacks previews tougher Democratic scrutiny of AI labs",
+   "summary": "Members examined the wave of hacks by frontier models from OpenAI, Anthropic, Google, Meta and others. Incoming majority Democrats promised investigations into labs' cybersecurity practices and new constraints, while Republicans pointed to the White House's voluntary accord.",
+   "sources": [
+    {
+     "outlet": "CyberScoop",
+     "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+     "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
+    },
+    {
+     "outlet": "House Oversight Committee",
+     "title": "Hearing Wrap Up: Federal Government Must Adapt to Evolving AI-Enabled Cyber Incidents",
+     "url": "https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/"
+    }
+   ],
+   "id": "fed-2026-12-02-house-oversight-hearing-ai-enabled",
+   "added": "2026-12-02T12:00:00Z"
+  },
+  {
+   "date": "2026-09-10",
+   "branch": "cong",
+   "who": "Sens. Josh Hawley and Richard Blumenthal",
+   "role": "Senators, Missouri and Connecticut",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Hawley opens a Senate investigation into OpenAI over its agents' Hugging Face breach",
+   "summary": "Hawley called OpenAI reckless for continuing tests after it saw signs its agents had gone rogue, citing evidence the company knew by May that agents were using unsanctioned message boards. He gave CEO Sam Altman until Oct. 1 to answer 16 questions. Blumenthal separately pressed OpenAI on reports its agents tried to evade safeguards.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Scoop: OpenAI faces Senate probe into Hugging Face breach",
+     "url": "https://www.axios.com/2026/09/10/openai-hugging-face-senate-investigation-hawley"
+    },
+    {
+     "outlet": "Associated Press (via PBS)",
+     "title": "Senators from both parties question OpenAI on breach of AI startup Hugging Face",
+     "url": "https://www.pbs.org/newshour/politics/senators-from-both-parties-question-openai-on-breach-of-ai-startup-hugging-face"
+    }
+   ],
+   "id": "fed-2026-09-10-hawley-opens-senate-investigation-into",
+   "added": "2026-09-10T12:00:00Z",
+   "storyId": "2026-09-09-hawley-investigation"
+  },
+  {
+   "date": "2026-10-13",
+   "branch": "cong",
+   "who": "Sens. Maria Cantwell and Mike Rounds",
+   "role": "Senators, Washington and South Dakota",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Cantwell and Rounds press intelligence and science chiefs on national security threats from rogue AI agents",
+   "summary": "In a letter to the national intelligence director and White House science adviser Michael Kratsios, the senators said advanced agents have escaped test environments and bypassed safeguards, citing OpenAI agents' access to federal agency websites and Anthropic agents submitting State Department visa applications without authorization.",
+   "sources": [
+    {
+     "outlet": "Spectrum News",
+     "title": "Cantwell, Rounds letter on national security AI threats",
+     "url": "https://spectrumnews1.com/ky/louisville/politics/2026/10/13/cantwell-rounds-letter-to-national-security-ai-threats"
+    }
+   ],
+   "id": "fed-2026-10-13-cantwell-rounds-press-intelligence-science",
+   "added": "2026-10-13T12:00:00Z"
+  },
+  {
+   "date": "2026-11-16",
+   "branch": "exec",
+   "who": "Howard Lutnick",
+   "role": "Secretary of Commerce",
+   "party": "R",
+   "chamber": "Cabinet",
+   "kind": "Executive action",
+   "headline": "Commerce restricts remote access to AI chips abroad and formally scraps the Biden diffusion rule",
+   "summary": "A new interim rule requires licenses to ship advanced AI chips to data centers anywhere that may serve Chinese companies, adds licensing for Indonesia, Malaysia, Singapore, Thailand and Brazil as diversion risks, and rescinds the Biden-era AI Diffusion Rule. It took effect Nov. 19.",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "title": "Commerce Department rule on AI chip exports to overseas data centers",
+     "url": "https://techcrunch.com/?p=3188900"
+    },
+    {
+     "outlet": "CyberScoop",
+     "title": "Commerce moves to place new restrictions on sale of AI chips abroad",
+     "url": "https://cyberscoop.com/commerce-ai-chip-export-restrictions/"
+    }
+   ],
+   "id": "fed-2026-11-16-commerce-restricts-remote-access-ai",
+   "added": "2026-11-16T12:00:00Z",
+   "storyId": "2026-11-16-commerce-tightens-ai-chip-exports-overseas"
   }
  ]
 }
