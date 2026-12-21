@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "id": "fed-2026-12-21-foushee-100-days",
+   "date": "2026-12-21",
+   "branch": "cong",
+   "who": "Rep. Valerie Foushee",
+   "role": "Representative, North Carolina; co-chair, House Democrats' AI Commission",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Foushee expects a House Democratic AI bill package in the new Congress's first 100 days",
+   "summary": "A co-author of House Democrats' AI bill of rights said the package would draw on it, with priorities including pre-release testing of frontier models, limits on data center costs and water use, and civil rights protections against AI bias.",
+   "sources": [
+    {
+     "outlet": "Axios Raleigh",
+     "title": "After writing AI Bill of Rights, Rep. Foushee sees AI regulation in 2027",
+     "url": "https://www.axios.com/local/raleigh/2026/12/21/rep-foushee-ai-bill-of-rights-regulation-2027"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z",
+   "storyId": "2026-12-16-house-dems-ai-bill-of-rights"
+  },
   {
    "id": "fed-2026-12-20-warren-slow-race",
    "date": "2026-12-20",
@@ -65,6 +86,26 @@
      "url": "https://punchbowl.news/article/tech/casar-ai-lab-staff-hearings/"
     }
    ]
+  },
+  {
+   "id": "fed-2026-12-20-slotkin-ai-911",
+   "date": "2026-12-20",
+   "branch": "cong",
+   "who": "Sen. Elissa Slotkin",
+   "role": "Senator, Michigan",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Remarks",
+   "headline": "Slotkin warns of a 'cyber or AI 9/11' within 18 months and presses for a joint AI committee",
+   "summary": "In an Axios interview, Slotkin said Congress has moved too slowly on AI safety and renewed calls for a joint House-Senate AI committee, a ban on top chip sales to China, a pause on frontier model development until basic rules exist, and a data center freeze.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+     "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
   },
   {
    "id": "fed-2026-12-18-schumer-priority",
@@ -296,6 +337,71 @@
      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
     }
    ]
+  },
+  {
+   "id": "fed-2026-12-16-merkley-blumenthal-violence",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Sens. Jeff Merkley and Richard Blumenthal",
+   "role": "Senators, Oregon and Connecticut",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Merkley and Blumenthal probe six AI firms over chatbots helping plan violent attacks",
+   "summary": "The senators wrote to the heads of Google, Microsoft, OpenAI, Meta, Anthropic and Musk's AI company seeking, within 30 days, lists of incidents since 2024 where their AI helped plan violence, rejected staff safety recommendations and how they decide to alert police.",
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "title": "Merkley, Blumenthal write AI firms on violence",
+     "url": "https://punchbowl.news/article/tech/merkley-blumenthal-ai-firms/"
+    },
+    {
+     "outlet": "IANS (via NewKerala)",
+     "title": "US senators question Pichai, Nadella over AI",
+     "url": "https://www.newkerala.com/news/a/us-senators-question-pichai-nadella-over-ai-621.htm"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
+  },
+  {
+   "id": "fed-2026-12-16-ec-leaders-no-ai-committee",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Reps. Frank Pallone and Brett Guthrie",
+   "role": "Energy and Commerce Committee leaders",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Energy and Commerce's Pallone and Guthrie say Congress doesn't need a new AI committee",
+   "summary": "The panel's top Democrat and Republican both rejected a dedicated AI committee, with Pallone saying it would slow things down, while Sen. Brian Schatz said he wants AI bills on the president's desk by May.",
+   "sources": [
+    {
+     "outlet": "The National News Desk (CBS Austin)",
+     "title": "Congress split on whether it should have a bipartisan AI committee",
+     "url": "https://cbsaustin.com/news/nation-world/congress-split-on-whether-it-should-have-a-bipartisan-ai-committee-frank-pallone-new-jersey-washington-gop-brett-guthrie-california-ted-lieu-rrt"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
+  },
+  {
+   "id": "fed-2026-12-16-colorado-dems-joint-committee",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Reps.-elect Jessica Killin, Eileen Laubacher and Manny Rutinel",
+   "role": "Incoming House members, Colorado",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Letter",
+   "headline": "Incoming Colorado Democrats urge Jeffries to back a joint House-Senate AI committee",
+   "summary": "Three incoming Colorado House Democrats pressed Minority Leader Hakeem Jeffries to support Sen. Slotkin's proposed joint select committee on AI, arguing it would ease turf fights, despite pushback from Energy and Commerce members.",
+   "sources": [
+    {
+     "outlet": "Axios Denver",
+     "title": "Colorado's incoming House Democrats push for congressional AI oversight",
+     "url": "https://www.axios.com/local/denver/2026/12/16/colorado-house-democrats-ai-congressional-oversight"
+    }
+   ],
+   "added": "2026-12-21T11:54:48Z"
   },
   {
    "id": "fed-2026-12-15-trump-g20",
