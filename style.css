@@ -617,3 +617,17 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
 .buzz{font-size:11.5px}
 .section-label,.filters .flabel,.brief-label,#view-coverage .brief-label,#view-incidents .brief-label,#view-actions .brief-label,#view-states .brief-label,#view-polls .brief-label,#view-saip .brief-label,#view-encode .brief-label,#view-search .brief-label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .t-other{background:var(--chip)}
+/* ===== Federal feed (preview) ===== */
+#fed-list{padding-bottom:56px}
+#fed-list .ag{border-left:3px solid transparent;padding-left:16px}
+#fed-list .ag.k-leg{border-left-color:var(--leg)}#fed-list .ag.k-exec{border-left-color:var(--exec)}
+#nav-federal[aria-current="page"]{border-bottom-color:var(--ink)}
+#nav-federal[aria-current="page"] .tab-title{color:var(--ink);font-weight:700}
+#nav-federal[aria-current="page"] .tab-count{background:none;color:var(--muted);padding:0}
+/* Executive-branch color: neutral amber, deliberately not party red/blue */
+:root{--exec:#8A5A12}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--exec:#E2B867}}
+:root[data-theme="dark"]{--exec:#E2B867}
+.cat-exec{color:var(--exec)}
+.act-kinds .chip.k-exec{color:var(--exec)}
+.act-kinds .chip.k-exec[aria-pressed="true"]{background:var(--exec);border-color:var(--exec);color:var(--paper)}
