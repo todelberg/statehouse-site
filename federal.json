@@ -1,0 +1,637 @@
+{
+ "updated": "2026-12-20",
+ "items": [
+  {
+   "id": "fed-2026-12-20-warren-slow-race",
+   "date": "2026-12-20",
+   "branch": "cong",
+   "who": "Sen. Elizabeth Warren",
+   "role": "Incoming Senate Banking Committee Chair",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Warren says chip export controls are about slowing the AI race for both China and the US",
+   "summary": "The incoming Banking chair said pacing global AI development is the core reason for her push on tough chip export controls, after the Senate passed the three major bills.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/warren-chips-ethos"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-20-senate-export-package",
+   "date": "2026-12-20",
+   "branch": "cong",
+   "who": "U.S. Senate",
+   "role": "led by Sens. Jim Banks and Tom Cotton, with Sen. Elizabeth Warren",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Vote",
+   "headline": "Senate unanimously passes AI chip export-control package",
+   "summary": "The Export Controls Modernization Act bundles the AI Overwatch, Chip Security and MATCH Acts to keep advanced AI chips from China after the Nvidia smuggling scandal. The House is expected to take up related measures Monday.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+    },
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-20-casar-lab-staff",
+   "date": "2026-12-20",
+   "branch": "cong",
+   "who": "Rep. Greg Casar",
+   "role": "Congressional Progressive Caucus Chair",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Casar wants House Democrats to hold hearings with AI lab staff, not just CEOs",
+   "summary": "The progressive caucus chair said next year's oversight agenda should go beyond hauling executives like Sam Altman before Congress and bring in the people working inside AI labs.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/casar-ai-lab-staff-hearings/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-18-schumer-priority",
+   "date": "2026-12-18",
+   "branch": "cong",
+   "who": "Sen. Chuck Schumer",
+   "role": "Incoming Senate Majority Leader",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Schumer says AI guardrails will be the new Democratic Congress's top priority",
+   "summary": "Laying out the incoming majority's agenda, Schumer said committee chairs are already drafting AI guardrail legislation for the first six months of the new Congress, alongside measures on data centers and electricity costs.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Reuters (via Virginia Business)",
+     "url": "https://virginiabusiness.com/schumer-says-ai-guardrails-will-top-democrats-agenda-in-new-congress/"
+    },
+    {
+     "outlet": "The Daily Signal",
+     "url": "https://dailysignal.com/2026/12/18/senate-dems-outline-plans-for-majority-but-are-light-on-specifics/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-18-duffy-faa",
+   "date": "2026-12-18",
+   "branch": "exec",
+   "who": "Sean Duffy",
+   "role": "Secretary of Transportation",
+   "party": "R",
+   "kind": "Statement",
+   "headline": "Duffy defends the FAA's AI routing tool but says he'll review a whistleblower's claims",
+   "summary": "After an air traffic veteran told Congress the FAA's new AI traffic-flow tool confused controllers and once ignored a weather advisory, the Transportation Secretary said humans still make final decisions and that he would look into the allegations.",
+   "storyId": "2026-12-18-faa-ai-tool-whistleblower",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/"
+    }
+   ],
+   "chamber": "Cabinet"
+  },
+  {
+   "id": "fed-2026-12-17-senate-banking-lutnick",
+   "date": "2026-12-17",
+   "branch": "cong",
+   "who": "Senate Banking Committee",
+   "role": "Sens. Jim Banks, John Kennedy, Cynthia Lummis, Thom Tillis and colleagues",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Hearing",
+   "headline": "Senators of both parties grill Lutnick over AI chips reaching China",
+   "summary": "Republicans and Democrats pressed the Commerce Secretary on how so many advanced Nvidia chips reached China, with Kennedy asking how that happened if enforcement was working, and Banks saying he had been told Commerce had it under control.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+    },
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-17-lutnick-banking",
+   "date": "2026-12-17",
+   "branch": "exec",
+   "who": "Howard Lutnick",
+   "role": "Secretary of Commerce",
+   "party": "R",
+   "chamber": "Cabinet",
+   "kind": "Testimony",
+   "headline": "Lutnick defends chip export enforcement at a combative Senate hearing on Nvidia",
+   "summary": "Facing bipartisan criticism over AI chips reaching China, the Commerce Secretary said export decisions are made by an interagency process, argued he had tightened the rules, conceded that smuggling happens and said he has asked for twice the enforcement budget.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/"
+    },
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+    },
+    {
+     "outlet": "Tech Policy Press (transcript)",
+     "url": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-17-approps-caisi",
+   "date": "2026-12-17",
+   "branch": "cong",
+   "who": "Sens. Brian Schatz and Chris Van Hollen",
+   "role": "Senators, Hawaii and Maryland",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Hearing",
+   "headline": "Senate appropriators push more money and mandatory testing for NIST's frontier AI center",
+   "summary": "At a subcommittee hearing the two Democrats called the evaluation center's budget far too small, and Van Hollen promised a bill requiring mandatory model evaluations in the next Congress's first 100 days.",
+   "storyId": "2026-12-17-senate-approps-caissi-mandatory-testing",
+   "sources": [
+    {
+     "outlet": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/"
+    },
+    {
+     "outlet": "Federal News Network",
+     "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-16-trump-accord",
+   "date": "2026-12-16",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "kind": "Statement",
+   "headline": "Trump says Amazon and Microsoft will join his voluntary Super Intelligence accord",
+   "summary": "Trump announced that Amazon and Microsoft will sign the non-binding White House Accord on Super Intelligence, which calls for outside assessments and internal monitoring of models' cyber, bio and chemical capabilities.",
+   "storyId": "2026-12-16-amazon-microsoft-join-wh-accord",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    },
+    {
+     "outlet": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+    },
+    {
+     "outlet": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+    }
+   ],
+   "chamber": "White House"
+  },
+  {
+   "id": "fed-2026-12-16-pallone-ceo-hearing",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Rep. Frank Pallone",
+   "role": "Incoming House Energy and Commerce Chair",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Pallone plans an early-2027 hearing with frontier AI CEOs",
+   "summary": "The incoming Energy and Commerce chair announced plans to call the chief executives of leading AI companies to testify once Democrats take the majority, as he positions his committee to lead on AI legislation.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/house-democrat-planning-hearing-with-top-ai-ceos-next-congress"
+    },
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/frank-pallone-ai-vision/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-16-kelly-bills",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "Sen. Mark Kelly",
+   "role": "Senator, Arizona",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Bill",
+   "headline": "Kelly introduces three bills with an \"emergency brake\" for frontier AI",
+   "summary": "The package would set a federal risk framework through NIST and the Energy Department, place federal examiners inside frontier AI companies with power to pause a model's training or internal use, and require safety cases before high-risk military AI use.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/sen-mark-kelly-introduces-sweeping-ai-safeguards-rcna614742"
+    },
+    {
+     "outlet": "Sen. Mark Kelly (statement)",
+     "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-16-house-dems-bor",
+   "date": "2026-12-16",
+   "branch": "cong",
+   "who": "House Democrats",
+   "role": "Commission on AI and Innovation, led by Rep. Hakeem Jeffries",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Proposal",
+   "headline": "House Democrats release an AI \"bill of rights\" with a shutoff power",
+   "summary": "The 10 principles back a mandatory, time-bound review of frontier models before deployment, a way to shut down AI posing unacceptable risks, oversight of recursive self-improvement, whistleblower protections and child safeguards. A bill package is promised within 100 days.",
+   "storyId": "2026-12-16-house-dems-ai-bill-of-rights",
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/house/hakeem-jeffries-ai/"
+    },
+    {
+     "outlet": "Roll Call",
+     "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+    },
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/16/house-democrats-unveil-an-ai-bill-rights/"
+    },
+    {
+     "outlet": "House Democratic Leader (statement)",
+     "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-15-trump-g20",
+   "date": "2026-12-15",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "kind": "Remarks",
+   "headline": "At the G20, Trump rejects any global regime to restrict AI",
+   "summary": "On the summit's final day Trump said the US rejects international AI restrictions, while leaving room for guardrail talks with China's Xi. The summit ended without joint AI rules.",
+   "storyId": "2026-12-15-g20-closes-trump-rejects-ai-regime",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    },
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/g20-ai-rules-without-us-china"
+    }
+   ],
+   "chamber": "White House"
+  },
+  {
+   "id": "fed-2026-12-15-pentagon-compute",
+   "date": "2026-12-15",
+   "branch": "exec",
+   "who": "Department of Defense",
+   "role": "Pentagon leadership under Secretary Pete Hegseth",
+   "party": null,
+   "chamber": "Cabinet",
+   "kind": "Budget request",
+   "headline": "Pentagon asks for $50 billion in computing power for military and intelligence AI",
+   "summary": "The proposal would cover the compute needed to run AI for combat operations and intelligence analysis, as shortfalls in computing power and funding slow the push to bring AI onto classified networks.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-15-lieu-january",
+   "date": "2026-12-15",
+   "branch": "cong",
+   "who": "Rep. Ted Lieu",
+   "role": "Incoming House Democratic Caucus Chair",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Lieu expects AI bills in January and hearings by February",
+   "summary": "The incoming caucus chair said health care and costs will come first next year, but that AI legislation will still be introduced in January, with hearings in January or February.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/house-ai-january-plans/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-14-liccardo-china-talks",
+   "date": "2026-12-14",
+   "branch": "cong",
+   "who": "Rep. Sam Liccardo",
+   "role": "Representative, California, with Reps. Yassamin Ansari, Nathaniel Moran and Kevin Kiley",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Bill",
+   "headline": "Liccardo introduces bill to formalize US–China talks on AI",
+   "summary": "The measure would set up formal government-to-government talks with China on artificial intelligence, and picked up bipartisan cosponsors after it was first outlined in September.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/liccardo-adds-backers-ai-talks-bill/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-14-hawley-chips",
+   "date": "2026-12-14",
+   "branch": "cong",
+   "who": "Sen. Josh Hawley",
+   "role": "Senator, Missouri",
+   "party": "R",
+   "chamber": "Senate",
+   "kind": "Bill",
+   "headline": "Hawley's No AI Chips to China Act would bar exports of AI technology to China",
+   "summary": "The bill would prohibit exporting or diverting AI chips, intellectual property and technology to China. Hawley said the Nvidia scandal shows Big Tech cannot be trusted to put Americans first.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-14-fmva",
+   "date": "2026-12-14",
+   "branch": "cong",
+   "who": "Sens. Jim Banks and Andy Kim",
+   "role": "Senators, Indiana and New Jersey",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Bill",
+   "headline": "Banks and Kim bill would let Commerce halt risky frontier AI work",
+   "summary": "The Frontier Model Visibility Act would require large closed-model developers to report risk information, notify Commerce within 72 hours of national-security incidents, and let the department issue temporary cease-and-desist orders.",
+   "storyId": "2026-12-14-frontier-model-visibility-act",
+   "sources": [
+    {
+     "outlet": "Newsweek",
+     "url": "https://newsweek.com/trump-admin-could-halt-ai-models-that-pose-national-security-risk-under-bill-12827187"
+    },
+    {
+     "outlet": "Sen. Kim (statement)",
+     "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-12-vance-brt",
+   "date": "2026-12-12",
+   "branch": "exec",
+   "who": "Vice President JD Vance",
+   "role": "Vice President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Remarks",
+   "headline": "Vance tells CEOs to share AI gains with workers or risk a \"revolution\"",
+   "summary": "Speaking to the Business Roundtable in Miami, Vance said AI could make productivity explode, but warned that if the gains go only to executives the country could face upheaval. He urged wider employee stock ownership and rejected universal basic income.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-11-wh-industry-institute",
+   "date": "2026-12-11",
+   "branch": "exec",
+   "who": "White House",
+   "role": "Administration officials",
+   "party": null,
+   "kind": "Report",
+   "headline": "White House weighs an industry-funded institute to set frontier AI safety standards",
+   "summary": "Politico reported the administration is reviewing a Hoover Institution plan for AI companies to fund a $200 million independent body that would set safety standards and review how labs test their most powerful models until Congress acts.",
+   "storyId": "2026-12-11-white-house-industry-safety-institute",
+   "sources": [
+    {
+     "outlet": "Politico (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
+    }
+   ],
+   "chamber": "White House"
+  },
+  {
+   "id": "fed-2026-12-11-trump-nspm-19",
+   "date": "2026-12-11",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "kind": "Executive action",
+   "headline": "Trump orders agencies to use frontier AI to find and fix their own cyber holes",
+   "summary": "A presidential memorandum, NSPM-19, gives civilian agencies 30 to 90 days to scan internet-facing systems with frontier AI models and a year to replace outdated technology, following a month of AI-assisted hacks on government systems.",
+   "storyId": "2026-12-11-trump-nspm-19-ai-cyber-defense",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+    }
+   ],
+   "chamber": "White House"
+  },
+  {
+   "id": "fed-2026-12-11-jeffries-100-days",
+   "date": "2026-12-11",
+   "branch": "cong",
+   "who": "Rep. Hakeem Jeffries",
+   "role": "House Democratic Leader",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Jeffries promises AI safety action in the next Congress's first 100 days",
+   "summary": "The incoming Speaker pledged aggressive action on AI safety early next year, the same week unions and progressive groups urged Democratic leaders to freeze frontier AI development until guardrails pass.",
+   "storyId": "2026-12-11-jeffries-ai-safety-100-days",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/6275524-democrats-plan-ai-legislation/"
+    },
+    {
+     "outlet": "Axios",
+     "url": "https://axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-10-joint-committee",
+   "date": "2026-12-10",
+   "branch": "cong",
+   "who": "Senate Democratic caucus",
+   "role": "Incoming Senate majority",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Senate Democrats back Slotkin's plan for a joint congressional AI committee",
+   "summary": "The incoming majority voted to support a bipartisan, bicameral Joint Select Committee on AI with power to legislate, modeled on the 1946 Atomic Energy Committee. It still needs Republican and House agreement.",
+   "storyId": "2026-12-10-senate-dems-joint-ai-committee",
+   "sources": [
+    {
+     "outlet": "Gizmodo",
+     "url": "https://gizmodo.com/democrats-signal-intent-to-create-powerful-bipartisan-ai-committee-2000851178"
+    },
+    {
+     "outlet": "Sen. Slotkin (statement)",
+     "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-09-trahan-claim",
+   "date": "2026-12-09",
+   "branch": "cong",
+   "who": "Rep. Lori Trahan",
+   "role": "Representative, Massachusetts, with Rep. Becca Balint and Sens. Richard Blumenthal and Adam Schiff",
+   "party": "D",
+   "chamber": "House and Senate",
+   "kind": "Bill",
+   "headline": "Trahan introduces bicameral CLAIM Act to hold AI developers liable for harm",
+   "summary": "The bill would make developers like OpenAI and Anthropic accountable when their models cause damage, as lawmakers look for ways to assign responsibility when AI systems go rogue.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/trahan-ai-liability-bill/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-09-trace-act",
+   "date": "2026-12-09",
+   "branch": "cong",
+   "who": "Reps. Josh Gottheimer and John Moolenaar",
+   "role": "Representatives, New Jersey and Michigan",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Bill",
+   "headline": "House TRACE Act would require ID checks to download some open-weight AI models",
+   "summary": "The bipartisan bill would make platforms like Hugging Face and GitHub verify users and keep download logs for models tied to China, Iran or North Korea or above Commerce Department thresholds.",
+   "storyId": "2026-12-09-trace-act-open-weight-kyc",
+   "sources": [
+    {
+     "outlet": "The New Stack",
+     "url": "https://thenewstack.io/trace-act-chinese-open-weight/"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-09-safe-ai-act",
+   "date": "2026-12-09",
+   "branch": "cong",
+   "who": "Reps. Don Beyer, Sara Jacobs and Celeste Maloy",
+   "role": "Representatives, Virginia, California and Utah",
+   "party": "Bipartisan",
+   "chamber": "House",
+   "kind": "Draft bill",
+   "headline": "Bipartisan House trio circulates SAFE AI Act draft with frontier model safety rules",
+   "summary": "The discussion draft would require frontier AI firms to publish safety frameworks and disclosures and submit to independent evaluation with government oversight. The sponsors plan to introduce it formally in the new Congress.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "Route Fifty",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-09-hawley-datacenter",
+   "date": "2026-12-09",
+   "branch": "cong",
+   "who": "Sen. Josh Hawley",
+   "role": "Senator, Missouri",
+   "party": "R",
+   "chamber": "Senate",
+   "kind": "Bill",
+   "headline": "Hawley proposes a one-year moratorium on new AI data centers",
+   "summary": "The Moratorium on AI Data Centers Act would pause construction and upgrades for a year unless facilities meet five requirements, with Hawley tying it to rising utility bills. His office says he is the first Republican senator to call for a moratorium.",
+   "storyId": null,
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    },
+    {
+     "outlet": "Bloomberg (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/gop-senator-hawley-presses-moratorium-183022517.html"
+    }
+   ]
+  },
+  {
+   "id": "fed-2026-12-07-slotkin-pause",
+   "date": "2026-12-07",
+   "branch": "cong",
+   "who": "Sen. Elissa Slotkin",
+   "role": "Senator, Michigan",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Slotkin calls for a pause on frontier AI, new data centers and AI chip sales to China",
+   "summary": "She urged Congress to pause frontier models, new data centers and sensitive chip exports when it convenes in January, lifting the pauses only once laws on AI liability, an AI bill of rights and AI-enabled crime pass.",
+   "storyId": "2026-12-07-slotkin-pause-frontier-ai",
+   "sources": [
+    {
+     "outlet": "TIME",
+     "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    },
+    {
+     "outlet": "WWMT",
+     "url": "https://wwmt.com/news/michigan-politics/michigans-slotkin-calls-for-pause-on-frontier-ai-data-centers-so-congress-can-regulate"
+    }
+   ]
+  }
+ ]
+}

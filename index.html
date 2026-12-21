@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Statehouse: AI safety news and state policy tracker">
 <meta name="twitter:description" content="Daily coverage of AI incidents, frontier AI policy, and what state legislatures, governors and attorneys general are doing about AI safety.">
 <meta name="twitter:image" content="https://statehouse.news/og-image.png?v=2">
-<link rel="stylesheet" href="/style.css?v=770ec00f"></head><body>
+<link rel="stylesheet" href="style.css?v=d271e88e"></head><body>
 <title>Statehouse | AI safety news and state policy tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +47,11 @@
         <span class="tab-title">Incidents <span class="tab-count" id="count-incidents"></span></span>
         <span class="tab-sub">Top lines on recent AI incidents</span>
       </a>
+      <a href="#federal" id="nav-federal">
+        <span class="tab-title">Federal <span class="tab-count" id="count-federal"></span></span>
+        <span class="tab-sub">What the White House and Congress are saying</span>
+      </a>
+
       <a href="#actions" id="nav-actions">
         <span class="tab-title">State actions <span class="tab-count" id="count-stateacts"></span></span>
         <span class="tab-sub">Legislatures, governors and AGs in one feed</span>
@@ -177,6 +182,20 @@
   <div class="ag-status" id="act-status" aria-live="polite"></div>
   <ol class="ag-list" id="act-list"></ol>
   <div class="srch-more-wrap" id="act-more"></div>
+</div>
+
+<div class="wrap" id="view-federal" hidden>
+  <section class="inc-head" aria-labelledby="fed-h">
+    <h1 id="fed-h">Federal leaders on AI</h1>
+    <p>What the White House, federal agencies and members of Congress are saying and doing about AI, from safety rules to chips, data centers and jobs, newest first. Filter to see only the executive branch or only Congress.</p>
+  </section>
+  <div class="glance" id="fed-glance"></div>
+  <section class="ag-panel act-panel" aria-labelledby="fed-f-h">
+    <h2 class="section-label" id="fed-f-h">Filter the feed</h2>
+    <div class="filters act-kinds" id="fed-kinds" role="group" aria-label="Filter by branch"></div>
+  </section>
+  <div class="ag-status" id="fed-status" aria-live="polite"></div>
+  <ol class="ag-list" id="fed-list"></ol>
 </div>
 
 <div class="wrap" id="view-states" hidden>
@@ -1042,6 +1061,62 @@
     renderActView();
   }
 
+  // ===== Federal feed (preview) =====
+  var fedItems=[],fedF=null;
+  var fedListEl=document.getElementById('fed-list'),fedGlance=document.getElementById('fed-glance'),fedKindsEl=document.getElementById('fed-kinds'),fedStatusEl=document.getElementById('fed-status');
+  var FED_KINDS=[['exec','Executive branch','cat-exec','Executive'],['cong','Congress','cat-leg','Congress']];
+  function fedCard(a){
+    var srcs=srcsOf(a),li=el('li','ag k-'+(a.branch==='exec'?'exec':'leg'));li.id='fed-'+a.id;
+    var d=parseDate(a.date),when=el('div','inc-when');
+    when.appendChild(el('strong',null,MONTHS[d.getMonth()]+' '+d.getDate()));when.appendChild(el('span',null,String(d.getFullYear())));li.appendChild(when);
+    var body=el('div','ag-body'),tags=el('div','ag-tags'),K=a.branch==='exec'?FED_KINDS[0]:FED_KINDS[1];
+    tags.appendChild(el('span','cat '+K[2],K[3]));
+    if(a.kind)tags.appendChild(el('span','type t-other',a.kind));
+    if(a.chamber)tags.appendChild(el('span',null,a.chamber));
+    var added=a.added?Date.parse(a.added):NaN;
+    if(a.seed!==true&&!isNaN(added)&&Date.now()-added<36*3600*1000)tags.appendChild(el('span','new','New'));
+    body.appendChild(tags);
+    body.appendChild(el('h3',null,a.headline));
+    if(a.summary)body.appendChild(el('p','summary',a.summary));
+    var facts=el('div','ag-facts'),p=el('p');p.style.margin='0';p.appendChild(el('b',null,'Who: '));
+    p.appendChild(document.createTextNode(a.who+(a.role&&a.role!==a.who?', '+a.role:'')+(a.party&&a.party.length===1?' ('+a.party+')':a.party?' ('+a.party+')':'')));facts.appendChild(p);
+    body.appendChild(facts);
+    if(srcs.length)body.appendChild(sourceList(srcs));
+    if(a.storyId&&stories.some(function(s){return s.id===a.storyId;})){
+      var r=el('p','related'),sa=el('a',null,'Read the story on Top coverage');sa.href='#'+a.storyId;
+      sa.addEventListener('click',function(e){e.preventDefault();go('coverage',a.storyId);});r.appendChild(sa);body.appendChild(r);
+    }
+    li.appendChild(body);return li;
+  }
+  function renderFedView(){
+    fedGlance.textContent='';fedKindsEl.textContent='';fedListEl.textContent='';fedStatusEl.textContent='';
+    document.getElementById('count-federal').textContent=fedItems.length?String(fedItems.length):'';
+    if(!fedItems.length){fedListEl.appendChild(el('li','notice','No federal statements recorded yet.'));return;}
+    var kc={exec:0,cong:0};fedItems.forEach(function(a){kc[a.branch]++;});
+    tile(fedGlance,fedItems.length,'Statements tracked');tile(fedGlance,kc.exec,'Executive branch');tile(fedGlance,kc.cong,'Congress');
+    var d0=parseDate(fedItems[0].date);tile(fedGlance,MONTHS[d0.getMonth()]+' '+d0.getDate(),'Latest');
+    fedKindsEl.appendChild(el('span','flabel','Show'));
+    var allB=el('button','chip','All');allB.type='button';allB.setAttribute('aria-pressed',String(!fedF));
+    allB.addEventListener('click',function(){fedF=null;renderFedView();});fedKindsEl.appendChild(allB);
+    FED_KINDS.forEach(function(p){
+      var k=p[0],on=fedF===k,b=el('button','chip k-'+(k==='exec'?'exec':'leg'));b.type='button';b.setAttribute('aria-pressed',String(on));
+      b.appendChild(el('span','dot'));b.appendChild(document.createTextNode(p[1]));b.appendChild(el('span','c',String(kc[k])));
+      b.setAttribute('aria-label',(on?'Show all statements instead of only ':'Show only ')+p[1]+', '+kc[k]+' statements');
+      b.addEventListener('click',function(){fedF=on?null:k;renderFedView();});fedKindsEl.appendChild(b);
+    });
+    var list=fedItems.filter(function(a){return !fedF||a.branch===fedF;});
+    var st=el('span');st.appendChild(document.createTextNode('Showing '));st.appendChild(el('b',null,String(list.length)));
+    st.appendChild(document.createTextNode(' of '+fedItems.length+' statements'+(fedF?' · '+(fedF==='exec'?'Executive branch':'Congress'):'')));fedStatusEl.appendChild(st);
+    if(fedF){var c=el('button','linkbtn','Clear filter');c.type='button';c.addEventListener('click',function(){fedF=null;renderFedView();});fedStatusEl.appendChild(c);}
+    list.forEach(function(a){fedListEl.appendChild(fedCard(a));});
+  }
+  function loadFederal(){
+    fetch('federal.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){
+      fedItems=(d.items||[]).filter(function(a){return a&&a.headline&&a.date;}).sort(function(x,y){return x.date<y.date?1:x.date>y.date?-1:0;});renderFedView();
+      if(srchIdx){buildIndex();if(!views.search.hidden)renderSearch();}
+    }).catch(function(){fedListEl.textContent='';fedListEl.appendChild(el('li','notice','Federal statements could not be loaded.'));});
+  }
+
   function renderBriefs(){
     ['coverage','incidents','ags','govs','legs','states','saip','polls','encode'].forEach(function(k){
       var box=document.getElementById('brief-'+k);if(!box)return;
@@ -1332,7 +1407,7 @@
       srchMoreEl=document.getElementById('srch-more-wrap');
   var srchQ='',srchCat=null,srchLimit=60,srchIdx=null,srchTimer=null;
   var ABBR={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',PR:'Puerto Rico'};
-  var SCATS=[['story','Stories','coverage','Top coverage','cat-story'],['incident','Incidents','coverage','Top coverage','cat-inc'],['leg','Legislatures','legs','Legislatures','cat-leg'],['gov','Governors','govs','Governors','cat-gov'],['ag','State AGs','ags','State AGs','cat-ag'],['poll','Polls','polls','Polls','cat-poll'],['saip','SAIP','saip','SAIP in the news','cat-saip'],['enc','Encode','encode','Encode in the news','cat-enc']];
+  var SCATS=[['story','Stories','coverage','Top coverage','cat-story'],['incident','Incidents','coverage','Top coverage','cat-inc'],['leg','Legislatures','legs','Legislatures','cat-leg'],['gov','Governors','govs','Governors','cat-gov'],['ag','State AGs','ags','State AGs','cat-ag'],['poll','Polls','polls','Polls','cat-poll'],['saip','SAIP','saip','SAIP in the news','cat-saip'],['enc','Encode','encode','Encode in the news','cat-enc'],['fed','Federal','federal','Federal','cat-fed']];
   var SCAT={};SCATS.forEach(function(c){SCAT[c[0]]={label:c[1],view:c[2],tab:c[3],cls:c[4]};});
   function flat(v){
     if(v==null)return '';
@@ -1340,7 +1415,7 @@
     if(typeof v==='object'){return Object.keys(v).filter(function(k){return k!=='url'&&k!=='added'&&k!=='seed'&&k!=='id'&&k!=='storyId'&&k!=='related';}).map(function(k){return flat(v[k]);}).join(' · ');}
     return String(v);
   }
-  var STRONG=['headline','states','targets','leadAg','governor','sponsors','people','pollster','sponsor','actor','measure','type','mention'];
+  var STRONG=['headline','states','targets','leadAg','governor','sponsors','people','pollster','sponsor','actor','measure','type','mention','who','role','kind'];
   function buildIndex(){
     srchIdx=[];
     function add(cat,item){
@@ -1354,6 +1429,7 @@
     polls.forEach(function(a){add('poll',a);});
     saips.forEach(function(a){add('saip',a);});
     encs.forEach(function(a){add('enc',a);});
+    fedItems.forEach(function(a){add('fed',a);});
   }
   function escRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
   function parseQuery(q){
@@ -1547,8 +1623,8 @@
   window.addEventListener('scroll',function(){if(ddOpen)ddPlace(ddOpen);},{passive:true});
   document.querySelector('.tabbar .tabs').addEventListener('scroll',function(){if(ddOpen)ddPlace(ddOpen);},{passive:true});
 
-  var views={coverage:document.getElementById('view-coverage'),incidents:document.getElementById('view-incidents'),ags:document.getElementById('view-ags'),govs:document.getElementById('view-govs'),legs:document.getElementById('view-legs'),actions:document.getElementById('view-actions'),states:document.getElementById('view-states'),saip:document.getElementById('view-saip'),polls:document.getElementById('view-polls'),encode:document.getElementById('view-encode'),search:document.getElementById('view-search')};
-  var navs={coverage:document.getElementById('nav-coverage'),incidents:document.getElementById('nav-incidents'),actions:document.getElementById('nav-actions'),states:document.getElementById('nav-states'),saip:document.getElementById('nav-saip'),polls:document.getElementById('nav-polls'),encode:document.getElementById('nav-encode'),search:document.getElementById('nav-search')};
+  var views={coverage:document.getElementById('view-coverage'),incidents:document.getElementById('view-incidents'),ags:document.getElementById('view-ags'),govs:document.getElementById('view-govs'),legs:document.getElementById('view-legs'),actions:document.getElementById('view-actions'),federal:document.getElementById('view-federal'),states:document.getElementById('view-states'),saip:document.getElementById('view-saip'),polls:document.getElementById('view-polls'),encode:document.getElementById('view-encode'),search:document.getElementById('view-search')};
+  var navs={coverage:document.getElementById('nav-coverage'),incidents:document.getElementById('nav-incidents'),actions:document.getElementById('nav-actions'),federal:document.getElementById('nav-federal'),states:document.getElementById('nav-states'),saip:document.getElementById('nav-saip'),polls:document.getElementById('nav-polls'),encode:document.getElementById('nav-encode'),search:document.getElementById('nav-search')};
   function show(name){
     setTimeout(ddSync,0);
     Object.keys(views).forEach(function(k){views[k].hidden=(k!==name);var n=navs[k];if(!n)return;if(k===name)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current');});
@@ -1556,6 +1632,7 @@
   var ACT_OF={legs:'leg',govs:'gov',ags:'ag'};
   function go(name,anchor){
     if(ACT_OF[name]){actReveal(ACT_OF[name],anchor);name='actions';if(anchor)anchor='act-'+anchor;}
+    if(name==='federal'&&anchor){fedF=null;renderFedView();anchor='fed-'+anchor;}
     show(name);
     try{history.replaceState(null,'','#'+name);}catch(e){}
     if(anchor){var t=document.getElementById(anchor);if(t){t.scrollIntoView({block:'start'});return;}}
@@ -1564,6 +1641,7 @@
   navs.coverage.addEventListener('click',function(e){e.preventDefault();go('coverage');});
   navs.incidents.addEventListener('click',function(e){e.preventDefault();go('incidents');});
   navs.actions.addEventListener('click',function(e){e.preventDefault();go('actions');});
+  navs.federal.addEventListener('click',function(e){e.preventDefault();go('federal');});
   navs.saip.addEventListener('click',function(e){e.preventDefault();go('saip');});
   navs.polls.addEventListener('click',function(e){e.preventDefault();go('polls');});
   navs.encode.addEventListener('click',function(e){e.preventDefault();go('encode');});
@@ -1574,7 +1652,7 @@
     if(/^#states/.test(h)){var nm=null;if(/^#states\//.test(h)){try{nm=decodeURIComponent(h.slice(8));}catch(e){}}stSel=nm;stCat=null;if(stories.length||ags.length||govs.length||legs.length)renderStateView();}
     if(/^#search/.test(h)){var sq='';if(/^#search\//.test(h)){try{sq=decodeURIComponent(h.slice(8));}catch(e){}}srchQ=sq;srchCat=null;srchLimit=60;srchInput.value=sq;renderSearch();show('search');return;}
     if(h==='#ags'||h==='#govs'||h==='#legs'){actReveal(ACT_OF[h.slice(1)]);try{history.replaceState(null,'','#actions');}catch(e){}show('actions');return;}
-    show(h==='#incidents'?'incidents':h==='#actions'?'actions':h==='#saip'?'saip':h==='#polls'?'polls':h==='#encode'?'encode':/^#states/.test(h)?'states':'coverage');
+    show(h==='#incidents'?'incidents':h==='#actions'?'actions':h==='#federal'?'federal':h==='#saip'?'saip':h==='#polls'?'polls':h==='#encode'?'encode':/^#states/.test(h)?'states':'coverage');
   }
   window.addEventListener('hashchange',fromHash);
   fromHash();
@@ -1588,7 +1666,7 @@
     document.getElementById('count-polls').textContent=polls.length?String(polls.length):'';
     document.getElementById('count-encode').textContent=encs.length?String(encs.length):'';
   }
-  function renderAll(){renderBriefs();renderTrending();renderMeta();renderStories();renderIncidents();renderAgGlance();renderAgView();renderGovGlance();renderGovView();renderLegGlance();renderLegView();renderActView();renderStateView();renderSaipGlance();renderSaipView();renderPollGlance();renderPollView();renderEncGlance();renderEncView();buildIndex();renderSearch();renderCounts();}
+  function renderAll(){renderBriefs();renderTrending();renderMeta();renderStories();renderIncidents();renderAgGlance();renderAgView();renderGovGlance();renderGovView();renderLegGlance();renderLegView();renderActView();renderStateView();loadFederal();renderSaipGlance();renderSaipView();renderPollGlance();renderPollView();renderEncGlance();renderEncView();buildIndex();renderSearch();renderCounts();}
   function unavailable(){
     incList.textContent='';glance.textContent='';
     leadEl.textContent='';feed.textContent='';metaEl.textContent='';
