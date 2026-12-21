@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Statehouse: AI safety news and state policy tracker">
 <meta name="twitter:description" content="Daily coverage of AI incidents, frontier AI policy, and what state legislatures, governors and attorneys general are doing about AI safety.">
 <meta name="twitter:image" content="https://statehouse.news/og-image.png?v=2">
-<link rel="stylesheet" href="style.css?v=d271e88e"></head><body>
+<link rel="stylesheet" href="style.css?v=d271e88e"><link rel="stylesheet" href="ask.css?v=1"></head><body>
 <title>Statehouse | AI safety news and state policy tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,6 +63,10 @@
       <a href="#polls" id="nav-polls">
         <span class="tab-title">Polls <span class="tab-count" id="count-polls"></span></span>
         <span class="tab-sub">Public opinion on AI regulation</span>
+      </a>
+      <a href="#ask" id="nav-ask">
+        <span class="tab-title">Ask</span>
+        <span class="tab-sub">AI answers from this site&#39;s data</span>
       </a>
       <div class="tab-dd" id="dd-adv">
         <button type="button" class="tab-dd-btn" id="dd-adv-btn" aria-expanded="false" aria-controls="dd-adv-menu" aria-haspopup="true"><span class="tab-title">Advocates coverage <span class="tab-count" id="count-adv"></span><svg class="dd-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
@@ -196,6 +200,20 @@
   </section>
   <div class="ag-status" id="fed-status" aria-live="polite"></div>
   <ol class="ag-list" id="fed-list"></ol>
+</div>
+
+<div class="wrap" id="view-ask" hidden>
+  <section class="inc-head" aria-labelledby="ask-h">
+    <h1 id="ask-h">Ask Statehouse <span class="ask-beta">Prototype</span></h1>
+    <p>Ask a question about anything tracked on this site. An AI model reads the matching stories and actions, writes a short answer and chooses a chart. The chart&#39;s numbers are counted directly from the site&#39;s data, and every point links to the item it came from.</p>
+  </section>
+  <form class="ask-form" id="ask-form" autocomplete="off">
+    <label class="sr-only" for="ask-q">Your question</label>
+    <textarea id="ask-q" rows="2" maxlength="400" placeholder="For example: Which states acted on AI chatbots this month?"></textarea>
+    <button type="submit" id="ask-go">Ask</button>
+  </form>
+  <div class="ask-starters" id="ask-starters"></div>
+  <div id="ask-out" aria-live="polite"></div>
 </div>
 
 <div class="wrap" id="view-states" hidden>
@@ -1623,8 +1641,8 @@
   window.addEventListener('scroll',function(){if(ddOpen)ddPlace(ddOpen);},{passive:true});
   document.querySelector('.tabbar .tabs').addEventListener('scroll',function(){if(ddOpen)ddPlace(ddOpen);},{passive:true});
 
-  var views={coverage:document.getElementById('view-coverage'),incidents:document.getElementById('view-incidents'),ags:document.getElementById('view-ags'),govs:document.getElementById('view-govs'),legs:document.getElementById('view-legs'),actions:document.getElementById('view-actions'),federal:document.getElementById('view-federal'),states:document.getElementById('view-states'),saip:document.getElementById('view-saip'),polls:document.getElementById('view-polls'),encode:document.getElementById('view-encode'),search:document.getElementById('view-search')};
-  var navs={coverage:document.getElementById('nav-coverage'),incidents:document.getElementById('nav-incidents'),actions:document.getElementById('nav-actions'),federal:document.getElementById('nav-federal'),states:document.getElementById('nav-states'),saip:document.getElementById('nav-saip'),polls:document.getElementById('nav-polls'),encode:document.getElementById('nav-encode'),search:document.getElementById('nav-search')};
+  var views={coverage:document.getElementById('view-coverage'),incidents:document.getElementById('view-incidents'),ags:document.getElementById('view-ags'),govs:document.getElementById('view-govs'),legs:document.getElementById('view-legs'),actions:document.getElementById('view-actions'),federal:document.getElementById('view-federal'),ask:document.getElementById('view-ask'),states:document.getElementById('view-states'),saip:document.getElementById('view-saip'),polls:document.getElementById('view-polls'),encode:document.getElementById('view-encode'),search:document.getElementById('view-search')};
+  var navs={coverage:document.getElementById('nav-coverage'),incidents:document.getElementById('nav-incidents'),actions:document.getElementById('nav-actions'),federal:document.getElementById('nav-federal'),ask:document.getElementById('nav-ask'),states:document.getElementById('nav-states'),saip:document.getElementById('nav-saip'),polls:document.getElementById('nav-polls'),encode:document.getElementById('nav-encode'),search:document.getElementById('nav-search')};
   function show(name){
     setTimeout(ddSync,0);
     Object.keys(views).forEach(function(k){views[k].hidden=(k!==name);var n=navs[k];if(!n)return;if(k===name)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current');});
@@ -1642,6 +1660,8 @@
   navs.incidents.addEventListener('click',function(e){e.preventDefault();go('incidents');});
   navs.actions.addEventListener('click',function(e){e.preventDefault();go('actions');});
   navs.federal.addEventListener('click',function(e){e.preventDefault();go('federal');});
+  navs.ask.addEventListener('click',function(e){e.preventDefault();go('ask');setTimeout(function(){var q=document.getElementById('ask-q');if(q)q.focus();},50);});
+  window.statehouseGo=go;window.statehouseShow=show;
   navs.saip.addEventListener('click',function(e){e.preventDefault();go('saip');});
   navs.polls.addEventListener('click',function(e){e.preventDefault();go('polls');});
   navs.encode.addEventListener('click',function(e){e.preventDefault();go('encode');});
@@ -1651,6 +1671,7 @@
     var h=location.hash;
     if(/^#states/.test(h)){var nm=null;if(/^#states\//.test(h)){try{nm=decodeURIComponent(h.slice(8));}catch(e){}}stSel=nm;stCat=null;if(stories.length||ags.length||govs.length||legs.length)renderStateView();}
     if(/^#search/.test(h)){var sq='';if(/^#search\//.test(h)){try{sq=decodeURIComponent(h.slice(8));}catch(e){}}srchQ=sq;srchCat=null;srchLimit=60;srchInput.value=sq;renderSearch();show('search');return;}
+    if(h==='#ask'||/^#r-[a-z0-9]+$/.test(h)){show('ask');return;}
     if(h==='#ags'||h==='#govs'||h==='#legs'){actReveal(ACT_OF[h.slice(1)]);try{history.replaceState(null,'','#actions');}catch(e){}show('actions');return;}
     show(h==='#incidents'?'incidents':h==='#actions'?'actions':h==='#federal'?'federal':h==='#saip'?'saip':h==='#polls'?'polls':h==='#encode'?'encode':/^#states/.test(h)?'states':'coverage');
   }
@@ -1719,4 +1740,5 @@
 })();
 </script>
 
+<script src="ask.js?v=1" defer></script>
 </body></html>

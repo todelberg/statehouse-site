@@ -1,0 +1,12 @@
+{
+ "generated": "2026-12-20",
+ "basedOn": "Daily update for Dec 20, 2026",
+ "questions": [
+  {"q": "Which governors declared emergencies over AI-driven attacks this month, and what did they do?", "why": "Maryland and Missouri declared states of emergency after AI-powered attacks on state systems."},
+  {"q": "Where are AI chatbot and kids' safety bills moving in the states right now?", "why": "New bills in Washington and Delaware target companion chatbots for minors."},
+  {"q": "How did Republicans and Democrats in Congress respond to the Nvidia chip scandal?", "why": "The Senate passed chip export controls after a combative Lutnick hearing."},
+  {"q": "Which AI companies face the most state attorney general actions?", "why": "Four AGs sued nine AI developers to pause high-risk model training."},
+  {"q": "What do December polls show about public support for AI safety rules?", "why": "Quinnipiac, YouGov, CNBC and state polls all released new numbers."},
+  {"q": "How has the pace of state AI actions changed since September?", "why": "Governors, legislatures and AGs have all been busier this month."}
+ ]
+}
