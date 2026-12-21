@@ -63,3 +63,8 @@
 .ask-empty{font:14px var(--sans);color:var(--muted)}
 @media (max-width:600px){.ask-form{flex-direction:column}.ask-form button{min-height:46px}.ask-bar{grid-template-columns:minmax(0,120px) minmax(0,1fr) 36px}.ask-title{font-size:24px}.ask-item{grid-template-columns:auto minmax(0,1fr)}.ask-item .ask-link{grid-column:1/-1}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.ask-list{list-style:none;margin:0 0 12px;padding:0}
+.ask-list li{display:grid;grid-template-columns:96px auto minmax(0,1fr);gap:2px 10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--rule-soft,var(--rule))}
+.ask-out-links{grid-column:3;display:flex;flex-wrap:wrap;gap:4px 12px;font:13px/1.45 var(--sans)}
+.ask-out-links a{color:var(--accent)}
+@media (max-width:600px){.ask-list li{grid-template-columns:auto minmax(0,1fr)}.ask-list .ask-link,.ask-out-links{grid-column:1/-1}}

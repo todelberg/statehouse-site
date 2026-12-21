@@ -40,11 +40,39 @@
   try { MAP = JSON.parse($('us-map-data').textContent); } catch (e) { MAP = null; }
   if (MAP) STATES = MAP.s.map(function (x) { return x.n; });
 
+  /* Outlets: the data labels the same publisher many ways ("The Wall Street Journal", "Reuters (via Yahoo News)",
+     "CNBC (Reuters)"), so each source is mapped to one canonical name, using the web address first. */
+  var HOSTS = { 'wsj.com': 'Wall Street Journal', 'nytimes.com': 'New York Times', 'reuters.com': 'Reuters', 'apnews.com': 'Associated Press',
+    'bloomberg.com': 'Bloomberg', 'news.bgov.com': 'Bloomberg Government', 'news.bloomberglaw.com': 'Bloomberg Law', 'washingtonpost.com': 'Washington Post',
+    'ft.com': 'Financial Times', 'bbc.com': 'BBC News', 'bbc.co.uk': 'BBC News', 'punchbowl.news': 'Punchbowl News', 'politico.com': 'Politico',
+    'axios.com': 'Axios', 'cnbc.com': 'CNBC', 'cnn.com': 'CNN', 'nbcnews.com': 'NBC News', 'cbsnews.com': 'CBS News', 'npr.org': 'NPR',
+    'theguardian.com': 'Guardian', 'theverge.com': 'The Verge', 'wired.com': 'Wired', 'techcrunch.com': 'TechCrunch', 'thehill.com': 'The Hill',
+    'rollcall.com': 'Roll Call', 'semafor.com': 'Semafor', 'time.com': 'TIME', 'fortune.com': 'Fortune', 'latimes.com': 'Los Angeles Times', 'calmatters.org': 'CalMatters' };
+  var WIRE = /^(Reuters|AP|Associated Press|Bloomberg|AFP)$/i;
+  var OUT_ALIAS = { 'ap': 'Associated Press', 'wsj': 'Wall Street Journal', 'nyt': 'New York Times', 'nytimes': 'New York Times', 'wapo': 'Washington Post',
+    'ft': 'Financial Times', 'the guardian': 'Guardian', 'bbc': 'BBC News', 'latimes': 'Los Angeles Times', 'la times': 'Los Angeles Times' };
+  function canon(label, url) {
+    var h = ''; try { h = new URL(url).hostname.replace(/^www\./, ''); } catch (e) {}
+    for (var k in HOSTS) if (h === k || h.slice(-(k.length + 1)) === '.' + k) return HOSTS[k];
+    var s = String(label || '').trim(), m;
+    if ((m = s.match(/^(.+?)\s*\(via\s+[^)]+\)$/i))) s = m[1];
+    else if ((m = s.match(/^.+?\s*\(([^)]+)\)$/)) && WIRE.test(m[1].trim())) s = m[1].trim();
+    else if ((m = s.match(/^(.+?)\s+via\s+.+$/i))) s = m[1];
+    s = s.replace(/^the\s+(?!hill$|verge$|information$|atlantic$|hacker news$|register$|star$|times$)/i, '').trim();
+    var a = OUT_ALIAS[s.toLowerCase()]; return a || s;
+  }
+  var OUTLETS = {}, OUTKEYS = [];
   function realStates(a) { return (a.states || []).filter(function (x) { return !/coalition|\(\d+/i.test(x); }); }
   function norm(t, a) {
     var r = { id: a.id, t: t, date: a.date, h: a.headline || '', s: a.summary || a.topline || '', states: realStates(a),
       issues: (a.issues || a.topics || []).slice(), who: '', party: null, branch: null, companies: [], sub: '',
-      src: (a.sources || []).filter(function (x) { return /^https:\/\//.test(x.url || ''); }).slice(0, 3) };
+      src: [], links: [], outlets: [] };
+    (a.sources || []).forEach(function (x) {
+      if (!/^https:\/\//.test(x.url || '')) return;
+      var o = canon(x.outlet, x.url), L = { o: o, label: x.outlet || o, url: x.url, title: x.title || '' };
+      r.links.push(L); if (r.outlets.indexOf(o) < 0) r.outlets.push(o);
+    });
+    r.src = r.links.slice(0, 3).map(function (L) { return { outlet: L.label, url: L.url }; });
     if (t === 'incident') { r.companies = a.actor ? [a.actor] : []; r.sub = a.occurred || ''; }
     else if (t === 'ag') { r.companies = (a.targets || []).map(function (c) { return String(c).replace(/\s*\([^)]*\)\s*$/, ''); }).filter(function (c, i, arr) { return c && arr.indexOf(c) === i; }); r.who = a.leadAg || ''; r.sub = a.type || ''; }
     else if (t === 'gov') { r.who = a.governor || ''; r.sub = a.type || ''; }
@@ -72,7 +100,8 @@
       (f.items || []).forEach(function (a) { REC.push(norm('fed', a)); });
       REC = REC.filter(function (r) { return r.id && /^\d{4}-\d{2}-\d{2}$/.test(r.date || ''); });
       REC.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
-      REC.forEach(function (r) { BYID[r.id] = r; });
+      REC.forEach(function (r) { BYID[r.id] = r; r.outlets.forEach(function (o) { OUTLETS[o] = (OUTLETS[o] || 0) + 1; }); });
+      OUTKEYS = Object.keys(OUTLETS).sort(function (a, b) { return b.length - a.length; });
       if (d.lastRun) { var lr = new Date(d.lastRun); if (!isNaN(lr)) TODAY = lr; }
     });
     return loaded;
@@ -123,7 +152,23 @@
     var states = STATES.filter(function (n) { return t.indexOf(' ' + n.toLowerCase()) >= 0; });
     var words = t.replace(/[^a-z0-9\s'-]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 2 && !STOPSET[w]; }).map(stem);
     var seen = {}; words = words.filter(function (w) { if (seen[w]) return false; seen[w] = 1; return true; });
-    return { win: parseWindow(q), types: types, states: states, words: words };
+    return { win: parseWindow(q), types: types, states: states, words: words, outlets: findOutlets(q) };
+  }
+  var COMMON = { time: 1, hill: 1, star: 1, standard: 1, register: 1, fortune: 1, guardian: 1, verge: 1, information: 1, atlantic: 1, wired: 1, mint: 1, sun: 1, post: 1, independent: 1, observer: 1, times: 1, journal: 1 };
+  function findOutlets(q) {
+    var found = [], low = ' ' + q.toLowerCase().replace(/[^a-z0-9.&' -]/g, ' ') + ' ';
+    Object.keys(OUT_ALIAS).forEach(function (k) {
+      if (k.length <= 4 && k.indexOf(' ') < 0 ? new RegExp('(^|[^A-Za-z])(' + k + '|' + k.toUpperCase() + ')([^A-Za-z]|$)').test(q) && (k !== 'ap' || /(^|[^A-Za-z])AP([^A-Za-z]|$)/.test(q)) : low.indexOf(' ' + k + ' ') >= 0) {
+        var c = OUT_ALIAS[k]; if (OUTLETS[c] && found.indexOf(c) < 0) found.push(c);
+      }
+    });
+    OUTKEYS.forEach(function (o) {
+      if (found.indexOf(o) >= 0 || o.length < 3 || /\((statement|report|release|filing|transcript|letter|order|fact sheet)\)/i.test(o)) return;
+      var ol = o.toLowerCase(), bare = ol.replace(/^the /, '');
+      if (COMMON[bare] && q.indexOf(o) < 0 && low.indexOf(' the ' + bare + ' ') < 0) return;
+      if (low.indexOf(' ' + ol + ' ') >= 0 && !found.some(function (f) { return f.toLowerCase().indexOf(ol) >= 0; })) found.push(o);
+    });
+    return found.slice(0, 4);
   }
   function pick(Q) {
     var w = Q.win, nowT = TODAY.getTime();
@@ -134,12 +179,13 @@
       Q.words.forEach(function (x) { if (head.indexOf(x) >= 0) sc += 3; else if (body.indexOf(x) >= 0) sc += 1; });
       if (Q.types.indexOf(r.t) >= 0) sc += 3;
       if (Q.states.length && r.states.some(function (s) { return Q.states.indexOf(s) >= 0; })) sc += 5;
+      if (Q.outlets.length && r.outlets.some(function (o) { return Q.outlets.indexOf(o) >= 0; })) sc += 12;
       sc += Math.max(0, 1 - (nowT - pd(r.date).getTime()) / (120 * 864e5));
       return { r: r, sc: sc };
     }).sort(function (a, b) { return b.sc - a.sc; });
-    var chosen = scored.filter(function (x) { return x.sc >= 2; }).slice(0, 60).map(function (x) { return x.r; });
+    var chosen = scored.filter(function (x) { return x.sc >= 2; }).slice(0, Q.outlets.length ? 80 : 60).map(function (x) { return x.r; });
     if (chosen.length < 25) pool.slice(0, 25).forEach(function (r) { if (chosen.indexOf(r) < 0) chosen.push(r); });
-    return { items: chosen.slice(0, 70), pool: pool };
+    return { items: chosen.slice(0, Q.outlets.length ? 80 : 70), pool: pool };
   }
   function tally(list, fn, n) {
     var c = {}; list.forEach(function (r) { fn(r).forEach(function (k) { if (k) c[k] = (c[k] || 0) + 1; }); });
@@ -155,10 +201,14 @@
       'By month and type:\n' + mlines,
       'Top states (state-level items): ' + tally(pool, function (r) { return r.states; }, 14),
       'Top issues: ' + tally(pool, function (r) { return r.issues; }, 12),
-      'Most-named companies: ' + tally(pool, function (r) { return r.companies; }, 10)
-    ].join('\n');
+      'Most-named companies: ' + tally(pool, function (r) { return r.companies; }, 10),
+      'Most-cited outlets (items citing each): ' + tally(pool, function (r) { return r.outlets; }, 15)
+    ].concat(Q.outlets.map(function (o) {
+      var hits = pool.filter(function (r) { return r.outlets.indexOf(o) >= 0; });
+      return 'Items citing ' + o + ': ' + hits.length + (hits.length ? ' (from ' + hits[hits.length - 1].date + ' to ' + hits[0].date + '; by type: ' + tally(hits, function (r) { return [r.t]; }, 9) + ')' : '');
+    })).join('\n');
     var lines = P.items.map(function (r) {
-      var extra = [r.states.join('/'), r.who, r.party ? 'party ' + r.party : '', r.branch ? 'branch ' + r.branch : '', r.companies.join('/'), r.sub, r.issues.join('/')].filter(Boolean).join(' | ');
+      var extra = [r.outlets.length ? 'outlets: ' + r.outlets.slice(0, 5).join('/') : '', r.states.join('/'), r.who, r.party ? 'party ' + r.party : '', r.branch ? 'branch ' + r.branch : '', r.companies.join('/'), r.sub, r.issues.join('/')].filter(Boolean).join(' | ');
       return r.id + ' | ' + r.t + ' | ' + r.date + ' | ' + r.h + ' | ' + r.s.slice(0, 230) + (extra ? ' | ' + extra : '');
     }).join('\n');
     return { stats: stats, lines: lines };
@@ -184,14 +234,14 @@
       ' "answer": 2-4 plain sentences that directly answer the question,',
       ' "points": 2-5 objects {"text": one specific supporting point, "ids": [1-4 item ids from the list that back it]},',
       ' "chart": the single most illuminating visual. The site computes its numbers from the full data, so you only describe it:',
-      '   {"kind": "bar" | "line" | "map" | "timeline" | "none",',
+      '   {"kind": "bar" | "line" | "map" | "timeline" | "list" | "none",',
       '    "title": chart title,',
-      '    "groupBy": for bar: "state" | "type" | "issue" | "party" | "branch" | "who" | "company" | "subtype"; for line: "week" or "month"; for map: "state",',
+      '    "groupBy": for bar: "state" | "type" | "issue" | "party" | "branch" | "who" | "company" | "outlet" | "subtype"; for line: "week" or "month"; for map: "state",',
       '    "splitBy": optional, for bar or line: "type" | "branch" | "party",',
-      '    "filter": {"types": [types], "since": "YYYY-MM-DD", "until": "YYYY-MM-DD", "states": [full state names], "issues": [issue words], "keywords": [words to match in headlines or summaries], "branch": "exec" | "cong", "party": "D" | "R"} (omit keys you do not need; keep filters loose enough to match many items),',
+      '    "filter": {"types": [types], "since": "YYYY-MM-DD", "until": "YYYY-MM-DD", "states": [full state names], "issues": [issue words], "keywords": [words to match in headlines or summaries], "outlets": [news outlet names exactly as written in the data], "branch": "exec" | "cong", "party": "D" | "R"} (omit keys you do not need; keep filters loose enough to match many items),',
       '    "ids": [for timeline only: 4-12 item ids in any order],',
       '    "top": number of bars, 5-15}',
-      '   Choose creatively: a map for anything about where; a line for change over time; a bar for comparing who, what or which; a timeline for how a story unfolded.',
+      '   Choose creatively: a map for anything about where; a line for change over time; a bar for comparing who, what or which (including which outlets); a timeline for how a story unfolded; a list (with filter) when the reader asks to pull, list or show all items or articles, e.g. everything from one outlet. A list shows every matching item with links to the articles.',
       ' "followups": 3 short, specific follow-up questions the data could answer,',
       ' "caveat": optional one short sentence on gaps in the data, or ""}'
     ].join('\n');
@@ -213,7 +263,8 @@
   }
 
   /* ---------- checking what Claude sent back ---------- */
-  var KINDS = ['bar', 'line', 'map', 'timeline', 'none'], GROUPS = ['state', 'type', 'issue', 'party', 'branch', 'who', 'company', 'subtype', 'week', 'month'];
+  var KINDS = ['bar', 'line', 'map', 'timeline', 'list', 'none'], GROUPS = ['state', 'type', 'issue', 'party', 'branch', 'who', 'company', 'outlet', 'subtype', 'week', 'month'];
+  function outletName(x) { if (OUTLETS[x]) return x; var c = canon(x, ''); if (OUTLETS[c]) return c; var l = String(x).toLowerCase(); return OUTKEYS.filter(function (o) { return o.toLowerCase() === l; })[0] || ''; }
   function str(x, n) { return typeof x === 'string' ? x.slice(0, n) : ''; }
   function strs(x, n, m) { return Array.isArray(x) ? x.filter(function (v) { return typeof v === 'string'; }).slice(0, n).map(function (v) { return v.slice(0, m || 80); }) : []; }
   function clean(o) {
@@ -230,6 +281,7 @@
         kind: kind, title: str(c.title, 120), groupBy: g, splitBy: ['type', 'branch', 'party'].indexOf(c.splitBy) >= 0 ? c.splitBy : null,
         filter: { types: strs(f.types, 12).filter(function (t) { return TYPES[t]; }), since: /^\d{4}-\d{2}-\d{2}$/.test(f.since || '') ? f.since : '', until: /^\d{4}-\d{2}-\d{2}$/.test(f.until || '') ? f.until : '',
           states: strs(f.states, 60).filter(function (s) { return STATES.indexOf(s) >= 0; }), issues: strs(f.issues, 8, 40), keywords: strs(f.keywords, 8, 40),
+          outlets: strs(f.outlets, 6, 80).map(outletName).filter(Boolean),
           branch: f.branch === 'exec' || f.branch === 'cong' ? f.branch : '', party: ['D', 'R', 'Bipartisan'].indexOf(f.party) >= 0 ? f.party : '' },
         ids: strs(c.ids, 16).filter(function (i) { return BYID[i]; }), top: Math.max(3, Math.min(20, +c.top || 10))
       },
@@ -248,6 +300,7 @@
       if (f.states.length && !r.states.some(function (s) { return f.states.indexOf(s) >= 0; })) return false;
       if (f.issues.length) { var iss = r.issues.join(' | ').toLowerCase(); if (!f.issues.some(function (x) { return iss.indexOf(x.toLowerCase()) >= 0; })) return false; }
       if (f.keywords.length) { var tx = (r.h + ' ' + r.s + ' ' + r.who + ' ' + r.companies.join(' ')).toLowerCase(); if (!f.keywords.some(function (k) { return tx.indexOf(k.toLowerCase()) >= 0; })) return false; }
+      if (f.outlets.length && !r.outlets.some(function (o) { return f.outlets.indexOf(o) >= 0; })) return false;
       if (f.branch && r.branch !== f.branch) return false;
       if (f.party && r.party !== f.party) return false;
       return true;
@@ -259,7 +312,7 @@
     switch (g) {
       case 'state': return r.states; case 'type': return [typeKey(r)]; case 'issue': return r.issues;
       case 'party': return r.party ? [r.party] : []; case 'branch': return r.branch ? [r.branch] : [];
-      case 'who': return r.who ? [r.who] : []; case 'company': return r.companies; case 'subtype': return r.sub ? [r.sub] : [];
+      case 'who': return r.who ? [r.who] : []; case 'company': return r.companies; case 'outlet': return r.outlets; case 'subtype': return r.sub ? [r.sub] : [];
       case 'month': return [r.date.slice(0, 7)]; case 'week': return [weekStart(r.date)];
     }
     return [];
@@ -393,6 +446,31 @@
     });
     box.appendChild(ol);
   }
+  function drawList(box, A, spec) {
+    var recs = A.recs.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    if (!recs.length) { box.appendChild(el('p', 'ask-empty', 'No items match.')); return; }
+    var want = spec.filter.outlets, ol = el('ol', 'ask-list'), shown = 0;
+    var moreBtn = el('button', 'chip'); moreBtn.type = 'button';
+    function more(n) {
+      recs.slice(shown, shown + n).forEach(function (r) {
+        var li = el('li');
+        li.appendChild(el('span', 'ask-item-d', nice(r.date) + ', ' + r.date.slice(0, 4)));
+        var tag = el('span', 'ask-tag', TYPES[r.t].label); tag.style.color = TYPES[r.t].color; li.appendChild(tag);
+        var b = el('button', 'ask-link', r.h); b.type = 'button'; b.addEventListener('click', function () { openItem(r); }); li.appendChild(b);
+        var ls = r.links.filter(function (L) { return !want.length || want.indexOf(L.o) >= 0; }).slice(0, 3);
+        if (ls.length) {
+          var sp = el('span', 'ask-out-links');
+          ls.forEach(function (L) { var a = el('a', null, (L.title ? L.title : L.label) + ' \u2197'); a.href = L.url; a.target = '_blank'; a.rel = 'noopener'; a.title = L.label; sp.appendChild(a); });
+          li.appendChild(sp);
+        }
+        ol.appendChild(li);
+      });
+      shown = Math.min(recs.length, shown + n);
+      moreBtn.hidden = shown >= recs.length; moreBtn.textContent = 'Show all ' + recs.length;
+    }
+    moreBtn.addEventListener('click', function () { more(recs.length); });
+    box.appendChild(ol); box.appendChild(moreBtn); more(40);
+  }
   function openItem(r) { if (window.statehouseGo) window.statehouseGo(TYPES[r.t].view, r.id); }
   function itemRow(r) {
     var li = el('li', 'ask-item');
@@ -440,17 +518,19 @@
         var head = el('p', 'ask-ev-h'); head.appendChild(el('b', null, recs.length + (recs.length === 1 ? ' item' : ' items')));
         head.appendChild(document.createTextNode(what ? ' · ' + what : ' behind this chart')); ev.appendChild(head);
         var ol = el('ul', 'ask-items'); recs.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; }).slice(0, 10).forEach(function (r) { ol.appendChild(itemRow(r)); }); ev.appendChild(ol);
-        if (recs.length > 10) ev.appendChild(el('p', 'ask-note', 'Showing the 10 most recent.'));
+        if (recs.length > 10) { var all = el('button', 'chip', 'Show all ' + recs.length); all.type = 'button'; all.addEventListener('click', function () { ol.textContent = ''; recs.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; }).forEach(function (r) { ol.appendChild(itemRow(r)); }); all.remove(); }); ev.appendChild(all); }
       }
       if (spec.kind === 'timeline') drawTimeline(box, spec);
       else {
         var A = aggregate(spec);
         if (spec.kind === 'line' && spec.groupBy === 'week' && A.list.length) { var lastW = A.list[A.list.length - 1].key; if (addDays(pd(lastW), 6) > TODAY) A.partial = true; }
-        if (spec.kind === 'map') drawMap(box, A, spec, pickList);
+        if (spec.kind === 'list') drawList(box, A, spec);
+        else if (spec.kind === 'map') drawMap(box, A, spec, pickList);
         else if (spec.kind === 'line') drawLine(box, A, spec, pickList);
         else drawBar(box, A, spec, pickList);
-        fig.appendChild(el('p', 'ask-note', (A.partial ? 'The last week is still in progress. ' : '') + 'Counted from ' + A.recs.length + ' items on Statehouse' + (spec.filter.since ? ' since ' + nice(spec.filter.since) : '') + '. Click ' + (spec.kind === 'map' ? 'a state' : 'a bar or point') + ' to see the items.'));
-        pickList(A.recs, '');
+        if (spec.kind === 'list') fig.appendChild(el('p', 'ask-note', A.recs.length + (A.recs.length === 1 ? ' item' : ' items') + ' on Statehouse' + (spec.filter.outlets.length ? ' cite ' + spec.filter.outlets.join(' or ') : ' match') + (spec.filter.since ? ' since ' + nice(spec.filter.since) : '') + '. Headlines open the item on Statehouse; the \u2197 links go to the article.'));
+        else { fig.appendChild(el('p', 'ask-note', (A.partial ? 'The last week is still in progress. ' : '') + 'Counted from ' + A.recs.length + ' items on Statehouse' + (spec.filter.since ? ' since ' + nice(spec.filter.since) : '') + '. Click ' + (spec.kind === 'map' ? 'a state' : 'a bar or point') + ' to see the items.'));
+        pickList(A.recs, ''); }
       }
       fig.appendChild(ev);
       card.appendChild(fig);
@@ -470,6 +550,7 @@
     current = { q: q, res: res };
   }
 
+  var Q = null;
   function ask(q) {
     q = String(q || '').trim().slice(0, 400);
     if (!q) return;
@@ -481,8 +562,8 @@
     Promise.all([load(), getSample()]).then(function (v) {
       var sample = v[1];
       if (!sample) { status(card, 'Asking Claude isn\u2019t available in this view. Open this page in Claude to try it.'); goBtn.disabled = false; return; }
-      var Q = readQuestion(q), P = pick(Q), C = context(P, Q);
-      status(card, 'Read ' + P.items.length + ' matching items. Writing the answer…');
+      Q = readQuestion(q); var P = pick(Q), C = context(P, Q);
+      status(card, 'Read ' + P.items.length + ' matching items' + (Q.outlets.length ? ' (including everything citing ' + Q.outlets.join(' or ') + ')' : '') + '. Writing the answer…');
       return sample(prompt(q, C), {
         modelTier: 'default', signal: my.signal, cache: true,
         onText: function (o) {
@@ -494,6 +575,9 @@
       }).then(function (r) {
         if (my !== ctrl) return;
         var res; try { res = clean(extractJSON(r.text)); } catch (e) { status(card, 'The answer came back in an unexpected shape. Please try again.'); return; }
+        if (Q.outlets.length && !res.chart.filter.outlets.length && /\b(all|list|pull|show|every|articles?|stories|pieces|coverage)\b/i.test(q))
+          res.chart = { kind: 'list', title: 'Everything citing ' + Q.outlets.join(' or '), groupBy: 'state', splitBy: null, ids: [], top: 10,
+            filter: { types: [], since: Q.win.since || '', until: Q.win.until || '', states: [], issues: [], keywords: [], outlets: Q.outlets, branch: '', party: '' } };
         render(card, q, res);
       });
     }).catch(function (e) {
