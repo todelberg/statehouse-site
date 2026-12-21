@@ -234,14 +234,14 @@
       ' "answer": 2-4 plain sentences that directly answer the question,',
       ' "points": 2-5 objects {"text": one specific supporting point, "ids": [1-4 item ids from the list that back it]},',
       ' "chart": the single most illuminating visual. The site computes its numbers from the full data, so you only describe it:',
-      '   {"kind": "bar" | "line" | "map" | "timeline" | "list" | "none",',
+      '   {"kind": "bar" | "line" | "map" | "timeline" | "list" | "bubbles" (always pick one; there is no "none"),',
       '    "title": chart title,',
-      '    "groupBy": for bar: "state" | "type" | "issue" | "party" | "branch" | "who" | "company" | "outlet" | "subtype"; for line: "week" or "month"; for map: "state",',
+      '    "groupBy": for bar: "state" | "type" | "issue" | "party" | "branch" | "who" | "company" | "outlet" | "subtype"; for line: "week" or "month"; for map: "state"; for bubbles: "theme" (topics, companies and products named in the items) | "issue" | "company" | "who" | "outlet",',
       '    "splitBy": optional, for bar or line: "type" | "branch" | "party",',
       '    "filter": {"types": [types], "since": "YYYY-MM-DD", "until": "YYYY-MM-DD", "states": [full state names], "issues": [issue words], "keywords": [words to match in headlines or summaries], "outlets": [news outlet names exactly as written in the data], "branch": "exec" | "cong", "party": "D" | "R"} (omit keys you do not need; keep filters loose enough to match many items),',
       '    "ids": [for timeline only: 4-12 item ids in any order],',
-      '    "top": number of bars, 5-15}',
-      '   Choose creatively: a map for anything about where; a line for change over time; a bar for comparing who, what or which (including which outlets); a timeline for how a story unfolded; a list (with filter) when the reader asks to pull, list or show all items or articles, e.g. everything from one outlet. A list shows every matching item with links to the articles.',
+      '    "top": number of bars (5-15) or bubbles (8-20)}',
+      '   Choose creatively: a map for anything about where; a line for change over time; a bar for comparing who, what or which (including which outlets); a timeline for how a story unfolded; bubbles for what themes, topics or companies dominate, or when nothing else fits; a list (with filter) when the reader asks to pull, list or show all items or articles, e.g. everything from one outlet. A list shows every matching item with links to the articles.',
       ' "followups": 3 short, specific follow-up questions the data could answer,',
       ' "caveat": optional one short sentence on gaps in the data, or ""}'
     ].join('\n');
@@ -263,7 +263,7 @@
   }
 
   /* ---------- checking what Claude sent back ---------- */
-  var KINDS = ['bar', 'line', 'map', 'timeline', 'list', 'none'], GROUPS = ['state', 'type', 'issue', 'party', 'branch', 'who', 'company', 'outlet', 'subtype', 'week', 'month'];
+  var KINDS = ['bar', 'line', 'map', 'timeline', 'list', 'bubbles'], GROUPS = ['theme', 'state', 'type', 'issue', 'party', 'branch', 'who', 'company', 'outlet', 'subtype', 'week', 'month'];
   function outletName(x) { if (OUTLETS[x]) return x; var c = canon(x, ''); if (OUTLETS[c]) return c; var l = String(x).toLowerCase(); return OUTKEYS.filter(function (o) { return o.toLowerCase() === l; })[0] || ''; }
   function str(x, n) { return typeof x === 'string' ? x.slice(0, n) : ''; }
   function strs(x, n, m) { return Array.isArray(x) ? x.filter(function (v) { return typeof v === 'string'; }).slice(0, n).map(function (v) { return v.slice(0, m || 80); }) : []; }
@@ -271,9 +271,11 @@
     o = o && typeof o === 'object' ? o : {};
     var c = o.chart && typeof o.chart === 'object' ? o.chart : {}, f = c.filter && typeof c.filter === 'object' ? c.filter : {};
     var kind = KINDS.indexOf(c.kind) >= 0 ? c.kind : 'none';
+    var BUBG = ['theme', 'issue', 'company', 'who', 'state', 'outlet'];
     var g = GROUPS.indexOf(c.groupBy) >= 0 ? c.groupBy : (kind === 'line' ? 'week' : 'state');
     if (kind === 'line' && g !== 'week' && g !== 'month') g = 'week';
     if (kind === 'map') g = 'state';
+    if (kind === 'bubbles' && BUBG.indexOf(c.groupBy) < 0) g = 'theme';
     var res = {
       title: str(o.title, 120) || 'Answer', answer: str(o.answer, 1500),
       points: (Array.isArray(o.points) ? o.points : []).slice(0, 6).map(function (p) { return { text: str(p && p.text, 500), ids: strs(p && p.ids, 5).filter(function (i) { return BYID[i]; }) }; }).filter(function (p) { return p.text; }),
@@ -281,13 +283,12 @@
         kind: kind, title: str(c.title, 120), groupBy: g, splitBy: ['type', 'branch', 'party'].indexOf(c.splitBy) >= 0 ? c.splitBy : null,
         filter: { types: strs(f.types, 12).filter(function (t) { return TYPES[t]; }), since: /^\d{4}-\d{2}-\d{2}$/.test(f.since || '') ? f.since : '', until: /^\d{4}-\d{2}-\d{2}$/.test(f.until || '') ? f.until : '',
           states: strs(f.states, 60).filter(function (s) { return STATES.indexOf(s) >= 0; }), issues: strs(f.issues, 8, 40), keywords: strs(f.keywords, 8, 40),
-          outlets: strs(f.outlets, 6, 80).map(outletName).filter(Boolean),
+          outlets: strs(f.outlets, 6, 80).map(outletName).filter(Boolean), ids: strs(f.ids, 100).filter(function (i) { return BYID[i]; }),
           branch: f.branch === 'exec' || f.branch === 'cong' ? f.branch : '', party: ['D', 'R', 'Bipartisan'].indexOf(f.party) >= 0 ? f.party : '' },
-        ids: strs(c.ids, 16).filter(function (i) { return BYID[i]; }), top: Math.max(3, Math.min(20, +c.top || 10))
+        ids: strs(c.ids, 16).filter(function (i) { return BYID[i]; }), top: kind === 'bubbles' ? Math.max(6, Math.min(24, +c.top || 16)) : Math.max(3, Math.min(20, +c.top || 10))
       },
       followups: strs(o.followups, 3, 160), caveat: str(o.caveat, 300)
     };
-    if (res.chart.kind === 'timeline' && res.chart.ids.length < 2) res.chart.kind = 'none';
     return res;
   }
 
@@ -300,6 +301,7 @@
       if (f.states.length && !r.states.some(function (s) { return f.states.indexOf(s) >= 0; })) return false;
       if (f.issues.length) { var iss = r.issues.join(' | ').toLowerCase(); if (!f.issues.some(function (x) { return iss.indexOf(x.toLowerCase()) >= 0; })) return false; }
       if (f.keywords.length) { var tx = (r.h + ' ' + r.s + ' ' + r.who + ' ' + r.companies.join(' ')).toLowerCase(); if (!f.keywords.some(function (k) { return tx.indexOf(k.toLowerCase()) >= 0; })) return false; }
+      if (f.ids && f.ids.length && f.ids.indexOf(r.id) < 0) return false;
       if (f.outlets.length && !r.outlets.some(function (o) { return f.outlets.indexOf(o) >= 0; })) return false;
       if (f.branch && r.branch !== f.branch) return false;
       if (f.party && r.party !== f.party) return false;
@@ -308,8 +310,34 @@
   }
   function typeKey(r) { return r.t === 'fed' ? (r.branch === 'exec' ? 'fed-exec' : 'fed-cong') : r.t; }
   function weekStart(s) { var d = pd(s); return iso(addDays(d, -d.getDay())); }
+  var TOPICS = [
+    [/chatbot|companion/, 'Chatbots'], [/\b(kids?|child|children|minors?|teens?|students?|youth)\b/, 'Kids and teens'], [/deepfake|nonconsensual|explicit image|nudif/, 'Deepfakes'],
+    [/\bchips?\b|semiconductor|export control|h20|h200|blackwell/, 'Chips and exports'], [/data cent(er|re)/, 'Data centers'], [/energy|electric|power grid|utilit/, 'Energy'],
+    [/copyright|lawsuit|sued|\bsues?\b|litigation/, 'Lawsuits'], [/\bjobs?\b|layoff|workers?|employment|workforce/, 'Jobs'], [/privacy|personal data|surveillance|facial recognition/, 'Privacy and surveillance'],
+    [/election|ballot|campaign|super pac|political ad/, 'Elections'], [/cyber|hack|ransomware|breach|malware|vulnerab/, 'Cybersecurity'], [/preempt|moratorium/, 'Preemption'],
+    [/executive order/, 'Executive orders'], [/frontier|catastrophic|superintelligen|\bagi\b/, 'Frontier AI risk'], [/\bagents?\b|agentic/, 'AI agents'],
+    [/safety (test|eval|framework|report|standard)|evaluat|audit/, 'Safety testing'], [/whistleblow/, 'Whistleblowers'], [/mental health|suicid|self-harm/, 'Mental health'],
+    [/health ?care|medical|patients?|insurer/, 'Health care'], [/bio(weapon|logical|security)|pathogen/, 'Biosecurity'], [/military|pentagon|defense department|department of war|weapons?/, 'Military'],
+    [/china|chinese|beijing/, 'China'], [/robotaxi|self-driving|autonomous vehicle|waymo/, 'Self-driving cars'], [/\bpolls?\b|survey/, 'Polling'],
+    [/investigat|subpoena|probe|attorney general/, 'Investigations'], [/disclos|transparen/, 'Transparency']
+  ];
+  var CO = ['OpenAI', 'Anthropic', 'Google', 'Meta', 'Microsoft', 'Nvidia', 'xAI', 'Apple', 'Amazon', 'Character.AI', 'Tesla', 'DeepSeek', 'TikTok', 'Perplexity', 'Mistral', 'Palantir', 'Grok', 'ChatGPT', 'Gemini', 'Claude', 'Roblox', 'Snap'];
+  var CO_ALIAS = { Grok: 'xAI', ChatGPT: 'OpenAI', Gemini: 'Google', Claude: 'Anthropic', Snap: 'Snapchat' };
+  var CO_RE = CO.map(function (c) { return [new RegExp('(^|[^A-Za-z])' + c.replace('.', '\\.') + '(?![A-Za-z])'), CO_ALIAS[c] || c]; });
+  function themesOf(r) {
+    if (r._th) return r._th;
+    var out = [], seen = {}, txt = r.h + ' ' + r.s, low = txt.toLowerCase();
+    function add(k, kind) { var n = k.toLowerCase(); if (!k || seen[n]) return; seen[n] = 1; out.push(k); THEME_KIND[k] = THEME_KIND[k] || kind; }
+    r.companies.forEach(function (c) { if (!/^(unattributed|unknown|multiple|various|n\/a|none|other)\b/i.test(c)) add(CO_ALIAS[c] || c, 'co'); });
+    CO_RE.forEach(function (p) { if (p[0].test(txt)) add(p[1], 'co'); });
+    TOPICS.forEach(function (p) { if (p[0].test(low)) add(p[1], 'topic'); });
+    r.issues.forEach(function (i) { var t = String(i).trim(); if (t && t.length < 40) add(t.charAt(0).toUpperCase() + t.slice(1), 'topic'); });
+    return (r._th = out);
+  }
+  var THEME_KIND = {};
   function keysOf(r, g) {
     switch (g) {
+      case 'theme': return themesOf(r);
       case 'state': return r.states; case 'type': return [typeKey(r)]; case 'issue': return r.issues;
       case 'party': return r.party ? [r.party] : []; case 'branch': return r.branch ? [r.branch] : [];
       case 'who': return r.who ? [r.who] : []; case 'company': return r.companies; case 'outlet': return r.outlets; case 'subtype': return r.sub ? [r.sub] : [];
@@ -434,6 +462,76 @@
     var topSt = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 5);
     if (topSt.length) box.appendChild(el('p', 'ask-note', 'Most active: ' + topSt.map(function (s) { return s + ' (' + counts[s] + ')'; }).join(', ') + '.'));
   }
+  function drawBubbles(box, A, spec, onPick) {
+    var L = A.list.filter(function (G) { return G.total > 0; });
+    if (L.filter(function (G) { return G.total > 1; }).length >= 6) L = L.filter(function (G) { return G.total > 1; });
+    if (!L.length) { box.appendChild(el('p', 'ask-empty', 'No items match this chart.')); return; }
+    var max = L[0].total, min = L[L.length - 1].total, R = L.length > 14 ? 62 : 74, r0 = 24, placed = [];
+    L.forEach(function (G, i) {
+      var r = max === min ? (R + r0) / 2 : r0 + (R - r0) * Math.sqrt((G.total - min) / (max - min));
+      var x = 0, y = 0;
+      if (i) for (var a = 0, ok = false; !ok && a < 4000; a++) {
+        var ang = a * 0.35, d = 6 + a * 1.1; x = Math.cos(ang) * d * 1.5; y = Math.sin(ang) * d * 0.8; ok = true;
+        for (var j = 0; j < placed.length; j++) { var P = placed[j]; if (Math.hypot(P.x - x, P.y - y) < P.r + r + 4) { ok = false; break; } }
+      }
+      placed.push({ x: x, y: y, r: r, G: G });
+    });
+    var x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    placed.forEach(function (P) { x0 = Math.min(x0, P.x - P.r); x1 = Math.max(x1, P.x + P.r); y0 = Math.min(y0, P.y - P.r); y1 = Math.max(y1, P.y + P.r); });
+    var pad = 4, svg = sv('svg', { viewBox: (x0 - pad) + ' ' + (y0 - pad) + ' ' + (x1 - x0 + 2 * pad) + ' ' + (y1 - y0 + 2 * pad), role: 'group', 'aria-label': spec.title || 'Topic bubbles', class: 'ask-bub' });
+    var kinds = {};
+    placed.forEach(function (P) {
+      var G = P.G, name = label(G.key, spec.groupBy), kind = spec.groupBy === 'theme' ? (THEME_KIND[G.key] || 'topic') : spec.groupBy === 'company' ? 'co' : 'topic';
+      kinds[kind] = 1;
+      var g = sv('g', { class: 'ask-bub-g', tabindex: '0', role: 'button', 'aria-label': name + ': ' + G.total + ' items. Show them.' });
+      var c = sv('circle', { cx: P.x, cy: P.y, r: P.r, class: 'ask-bub-c ' + kind }); g.appendChild(c);
+      var t = sv('title', {}); t.textContent = name + ': ' + G.total; g.appendChild(t);
+      var fs, maxCh, lines, words = name.split(' ');
+      function wrap() { var out = [], cur = ''; words.forEach(function (w) { if ((cur + ' ' + w).trim().length <= maxCh) cur = (cur + ' ' + w).trim(); else { if (cur) out.push(cur); cur = w; } }); if (cur) out.push(cur); return out; }
+      for (fs = Math.max(10, Math.min(16, P.r / 3.4)); ; fs -= 0.5) {
+        maxCh = Math.max(3, Math.floor(P.r * 1.7 / (fs * 0.57))); lines = wrap();
+        if ((lines.length <= 2 && lines.every(function (l) { return l.length <= maxCh; })) || fs <= 9) break;
+      }
+      if (lines.length > 2) { lines = lines.slice(0, 2); lines[1] = lines[1].slice(0, maxCh - 1) + '\u2026'; }
+      lines = lines.map(function (l) { return l.length > maxCh ? l.slice(0, maxCh - 1) + '\u2026' : l; });
+      var top = P.y - (lines.length * fs * 1.1 + fs * 0.95) / 2 + fs * 0.85;
+      lines.forEach(function (l, k) { var tx = sv('text', { x: P.x, y: top + k * fs * 1.1, 'text-anchor': 'middle', class: 'ask-bub-t', 'font-size': fs }); tx.textContent = l; g.appendChild(tx); });
+      var n = sv('text', { x: P.x, y: top + lines.length * fs * 1.1 + 1, 'text-anchor': 'middle', class: 'ask-bub-n', 'font-size': Math.max(10, fs * 0.82) }); n.textContent = String(G.total); g.appendChild(n);
+      function go() { onPick(G.recs, name); }
+      g.addEventListener('click', go); g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+      svg.appendChild(g);
+    });
+    if (kinds.co && kinds.topic) { var lg = el('div', 'ask-legend'); [['co', 'Companies and products'], ['topic', 'Topics']].forEach(function (k) { var s = el('span'); var i = el('i', 'ask-bub-key ' + k[0]); s.appendChild(i); s.appendChild(document.createTextNode(k[1])); lg.appendChild(s); }); box.appendChild(lg); }
+    box.appendChild(svg);
+  }
+  /* Always show a visual: if Claude chose none, or its chart matches nothing, build one from the question and the items it read. */
+  function spanGroup(recs) { if (!recs.length) return 'week'; var d = recs.map(function (r) { return r.date; }).sort(); return (pd(d[d.length - 1]) - pd(d[0])) / 864e5 > 100 ? 'month' : 'week'; }
+  function noFilter() { return { types: [], since: '', until: '', states: [], issues: [], keywords: [], outlets: [], branch: '', party: '', ids: [] }; }
+  function hasData(c) {
+    if (!c || KINDS.indexOf(c.kind) < 0) return false;
+    if (c.kind === 'timeline') return c.ids.length >= 2;
+    var A = aggregate(c); return c.kind === 'list' ? A.recs.length > 0 : A.list.some(function (G) { return G.total > 0; });
+  }
+  function ensureVisual(res, q, items) {
+    if (hasData(res.chart)) return res;
+    var QQ = readQuestion(q), t = ' ' + q.toLowerCase() + ' ', ids = (items || []).map(function (r) { return r.id; });
+    var f = noFilter(); f.types = QQ.types.slice(); f.states = QQ.states.slice(); f.outlets = QQ.outlets.slice(); f.since = QQ.win.since || ''; f.until = QQ.win.until || '';
+    var narrowed = f.types.length || f.states.length || f.outlets.length || f.since || f.until;
+    if ((!narrowed || applyFilter(f).length < 5) && ids.length) { f = noFilter(); f.ids = ids; }
+    var tl = res.chart && res.chart.ids && res.chart.ids.length ? res.chart.ids : [];
+    var want = /\b(where|which states?|states|map|geograph|regions?|nationwide|across the country)\b/.test(t) ? 'map'
+      : /(over time|trend|pace|since |per month|by month|each month|monthly|weekly|by week|growing|rising|increas|accelerat|slow(ing|ed)? down|changed?)/.test(t) ? 'line'
+      : /\b(how did|unfold|unfolded|sequence|chronolog|timeline|what happened|history of)\b/.test(t) && ids.length >= 3 ? 'timeline' : 'bubbles';
+    var tries = [want, 'bubbles', 'bar'];
+    for (var i = 0; i < tries.length; i++) {
+      var k = tries[i], c = { kind: k, title: '', groupBy: k === 'map' ? 'state' : k === 'line' ? spanGroup(applyFilter(f)) : k === 'bar' ? 'type' : 'theme', splitBy: k === 'line' ? 'type' : null, filter: f, ids: [], top: k === 'bubbles' ? 16 : 10 };
+      if (k === 'timeline') c.ids = (tl.length >= 2 ? tl : ids).slice(0, 10);
+      c.title = k === 'map' ? 'Where these items are' : k === 'line' ? 'Items over time' : k === 'timeline' ? 'How it unfolded' : k === 'bubbles' ? 'What these items are about' : 'What kinds of items these are';
+      if (hasData(c) && (k !== 'line' || aggregate(c).list.length >= 3)) { res.chart = c; res.autoChart = true; return res; }
+    }
+    var all = noFilter(); res.chart = { kind: 'bubbles', title: 'What Statehouse covers', groupBy: 'theme', splitBy: null, filter: all, ids: [], top: 16 }; res.autoChart = true;
+    return res;
+  }
   function drawTimeline(box, spec) {
     var items = spec.ids.map(function (i) { return BYID[i]; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; });
     var ol = el('ol', 'ask-tl');
@@ -508,7 +606,7 @@
       card.appendChild(ul);
     }
     var spec = res.chart;
-    if (spec.kind !== 'none') {
+    {
       var fig = el('figure', 'ask-fig');
       fig.appendChild(el('figcaption', 'ask-fig-h', spec.title || 'Chart'));
       var box = el('div', 'ask-chart'); fig.appendChild(box);
@@ -524,12 +622,19 @@
       else {
         var A = aggregate(spec);
         if (spec.kind === 'line' && spec.groupBy === 'week' && A.list.length) { var lastW = A.list[A.list.length - 1].key; if (addDays(pd(lastW), 6) > TODAY) A.partial = true; }
-        if (spec.kind === 'list') drawList(box, A, spec);
+        if (spec.kind === 'list') {
+          if (A.recs.length >= 3) {
+            var TA = aggregate({ kind: 'bubbles', groupBy: 'theme', splitBy: null, filter: Object.assign({}, spec.filter), top: 12 });
+            if (TA.list.length >= 2) { var tb = el('div', 'ask-sub'); tb.appendChild(el('p', 'ask-sub-h', 'What these articles are about')); drawBubbles(tb, TA, { groupBy: 'theme', title: 'Topics in these articles' }, function (r, w) { pickList(r, w); ev.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }); box.appendChild(tb); }
+          }
+          drawList(box, A, spec);
+        }
+        else if (spec.kind === 'bubbles') drawBubbles(box, A, spec, pickList);
         else if (spec.kind === 'map') drawMap(box, A, spec, pickList);
         else if (spec.kind === 'line') drawLine(box, A, spec, pickList);
         else drawBar(box, A, spec, pickList);
         if (spec.kind === 'list') fig.appendChild(el('p', 'ask-note', A.recs.length + (A.recs.length === 1 ? ' item' : ' items') + ' on Statehouse' + (spec.filter.outlets.length ? ' cite ' + spec.filter.outlets.join(' or ') : ' match') + (spec.filter.since ? ' since ' + nice(spec.filter.since) : '') + '. Headlines open the item on Statehouse; the \u2197 links go to the article.'));
-        else { fig.appendChild(el('p', 'ask-note', (A.partial ? 'The last week is still in progress. ' : '') + 'Counted from ' + A.recs.length + ' items on Statehouse' + (spec.filter.since ? ' since ' + nice(spec.filter.since) : '') + '. Click ' + (spec.kind === 'map' ? 'a state' : 'a bar or point') + ' to see the items.'));
+        else { fig.appendChild(el('p', 'ask-note', (A.partial ? 'The last week is still in progress. ' : '') + 'Counted from ' + A.recs.length + ' items on Statehouse' + (spec.filter.since ? ' since ' + nice(spec.filter.since) : '') + '. Click ' + (spec.kind === 'map' ? 'a state' : spec.kind === 'bubbles' ? 'a bubble' : 'a bar or point') + ' to see the items.' + (res.autoChart ? ' Chart picked automatically from the question.' : '')));
         pickList(A.recs, ''); }
       }
       fig.appendChild(ev);
@@ -578,7 +683,7 @@
         if (Q.outlets.length && !res.chart.filter.outlets.length && /\b(all|list|pull|show|every|articles?|stories|pieces|coverage)\b/i.test(q))
           res.chart = { kind: 'list', title: 'Everything citing ' + Q.outlets.join(' or '), groupBy: 'state', splitBy: null, ids: [], top: 10,
             filter: { types: [], since: Q.win.since || '', until: Q.win.until || '', states: [], issues: [], keywords: [], outlets: Q.outlets, branch: '', party: '' } };
-        render(card, q, res);
+        render(card, q, ensureVisual(res, q, P.items));
       });
     }).catch(function (e) {
       if (my !== ctrl || (e && e.name === 'AbortError')) return;
@@ -614,7 +719,7 @@
         if (!snap.exists) { status(card, 'That saved answer wasn\u2019t found.'); return; }
         var d = snap.data(); var q = str(d.q, 400) || 'Saved answer';
         card.querySelector('.ask-q-echo').textContent = q; input.value = q;
-        render(card, q, clean(d.res), { saved: d.created ? nice(String(d.created).slice(0, 10)) : 'earlier' });
+        render(card, q, ensureVisual(clean(d.res), q, null), { saved: d.created ? nice(String(d.created).slice(0, 10)) : 'earlier' });
       });
     }).catch(function () { status(card, 'Couldn\u2019t open the saved answer.'); });
   }
@@ -649,7 +754,7 @@
       '<p class="k">Statehouse · AI-generated report · ' + esc(nice(iso(new Date()))) + ', ' + new Date().getFullYear() + '</p>' +
       '<p class="q">Question: ' + esc(q) + '</p><h1>' + esc(res.title) + '</h1><p>' + esc(res.answer) + '</p>' +
       (res.points.length ? '<ul>' + res.points.map(function (p) { return '<li>' + esc(p.text) + '</li>'; }).join('') + '</ul>' : '') +
-      (res.chart.kind !== 'none' ? '<figure><figcaption>' + esc(res.chart.title || 'Chart') + '</figcaption>' + inlineChart(card.querySelector('.ask-chart')) + '</figure>' : '') +
+      (res.chart && KINDS.indexOf(res.chart.kind) >= 0 ? '<figure><figcaption>' + esc(res.chart.title || 'Chart') + '</figcaption>' + inlineChart(card.querySelector('.ask-chart')) + '</figure>' : '') +
       (res.caveat ? '<p class="n">' + esc(res.caveat) + '</p>' : '') +
       (srcHtml ? '<h2 style="font-size:18px">Items cited</h2><ul>' + srcHtml + '</ul>' : '') +
       '<p class="n">Generated by an AI model from data on statehouse.news; figures in the chart were counted directly from that data. Check the linked reporting before relying on a detail.</p></body></html>';
