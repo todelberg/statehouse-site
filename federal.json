@@ -171,29 +171,6 @@
    ]
   },
   {
-   "id": "fed-2026-12-17-ftc-doj-acquihires",
-   "date": "2026-12-17",
-   "branch": "exec",
-   "who": "FTC Chairman Andrew Ferguson",
-   "role": "Federal Trade Commission, with the Justice Department",
-   "party": "R",
-   "chamber": "Agency",
-   "kind": "Policy statement",
-   "headline": "FTC and Justice Department say AI \"reverse acquihires\" can require antitrust review",
-   "summary": "A joint policy statement says deals where a big company licenses a startup's technology and hires its key staff count as asset acquisitions that can trigger premerger filings. The agencies cited an unreported deal involving a \"super intelligence\" startup.",
-   "storyId": null,
-   "sources": [
-    {
-     "outlet": "Latham & Watkins (client alert)",
-     "url": "https://www.lw.com/en/insights/ftc-and-doj-issue-joint-policy-statement-advising-reverse-acquihire-transactions-are-hsr-reportable"
-    },
-    {
-     "outlet": "ITIF",
-     "url": "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/"
-    }
-   ]
-  },
-  {
    "id": "fed-2026-12-17-approps-caisi",
    "date": "2026-12-17",
    "branch": "cong",
@@ -253,16 +230,16 @@
    "chamber": "House",
    "kind": "Statement",
    "headline": "Pallone plans an early-2027 hearing with frontier AI CEOs",
-   "summary": "Two days after he and current chair Brett Guthrie said a national AI law should run through their committee rather than a new one, Pallone announced a hearing with frontier AI chief executives once Democrats take control.",
+   "summary": "The incoming Energy and Commerce chair announced plans to call the chief executives of leading AI companies to testify once Democrats take the majority, as he positions his committee to lead on AI legislation.",
    "storyId": null,
    "sources": [
     {
-     "outlet": "Punchbowl News",
-     "url": "https://punchbowl.news/article/tech/frank-pallone-ai-vision/"
+     "outlet": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/house-democrat-planning-hearing-with-top-ai-ceos-next-congress"
     },
     {
-     "outlet": "PPC Land",
-     "url": "https://ppc.land/guthrie-and-pallone-want-a-national-ai-law-in-2027-not-a-new-committee/"
+     "outlet": "Punchbowl News",
+     "url": "https://punchbowl.news/article/tech/frank-pallone-ai-vision/"
     }
    ]
   },
@@ -280,12 +257,12 @@
    "storyId": null,
    "sources": [
     {
-     "outlet": "Sen. Kelly (release)",
-     "url": "https://www.forth.news/lists/ussen-kelly/Ci5gfb4Gueu2VWDkBCukj"
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/sen-mark-kelly-introduces-sweeping-ai-safeguards-rcna614742"
     },
     {
-     "outlet": "Let's Data Science",
-     "url": "https://letsdatascience.com/news/sen-kelly-introduces-three-bills-with-ai-emergency-brake-ec675980"
+     "outlet": "Sen. Mark Kelly (statement)",
+     "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/"
     }
    ]
   },

@@ -18,7 +18,7 @@
 <meta name="twitter:title" content="Statehouse: AI safety news and state policy tracker">
 <meta name="twitter:description" content="Daily coverage of AI incidents, frontier AI policy, and what state legislatures, governors and attorneys general are doing about AI safety.">
 <meta name="twitter:image" content="https://statehouse.news/og-image.png?v=2">
-<link rel="stylesheet" href="/style.css?v=3ad9edf9"></head><body>
+<link rel="stylesheet" href="style.css?v=d271e88e"></head><body>
 <title>Statehouse | AI safety news and state policy tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -186,8 +186,8 @@
 
 <div class="wrap" id="view-federal" hidden>
   <section class="inc-head" aria-labelledby="fed-h">
-    <h1 id="fed-h">Federal leaders on AI safety</h1>
-    <p>What the White House, federal agencies and members of Congress are saying and doing about AI safety, newest first. Filter to see only the executive branch or only Congress.</p>
+    <h1 id="fed-h">Federal leaders on AI</h1>
+    <p>What the White House, federal agencies and members of Congress are saying and doing about AI, from safety rules to chips, data centers and jobs, newest first. Filter to see only the executive branch or only Congress.</p>
   </section>
   <div class="glance" id="fed-glance"></div>
   <section class="ag-panel act-panel" aria-labelledby="fed-f-h">
@@ -1073,6 +1073,8 @@
     tags.appendChild(el('span','cat '+K[2],K[3]));
     if(a.kind)tags.appendChild(el('span','type t-other',a.kind));
     if(a.chamber)tags.appendChild(el('span',null,a.chamber));
+    var added=a.added?Date.parse(a.added):NaN;
+    if(a.seed!==true&&!isNaN(added)&&Date.now()-added<36*3600*1000)tags.appendChild(el('span','new','New'));
     body.appendChild(tags);
     body.appendChild(el('h3',null,a.headline));
     if(a.summary)body.appendChild(el('p','summary',a.summary));
@@ -1111,6 +1113,7 @@
   function loadFederal(){
     fetch('federal.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){
       fedItems=(d.items||[]).filter(function(a){return a&&a.headline&&a.date;}).sort(function(x,y){return x.date<y.date?1:x.date>y.date?-1:0;});renderFedView();
+      if(srchIdx){buildIndex();if(!views.search.hidden)renderSearch();}
     }).catch(function(){fedListEl.textContent='';fedListEl.appendChild(el('li','notice','Federal statements could not be loaded.'));});
   }
 
@@ -1404,7 +1407,7 @@
       srchMoreEl=document.getElementById('srch-more-wrap');
   var srchQ='',srchCat=null,srchLimit=60,srchIdx=null,srchTimer=null;
   var ABBR={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',PR:'Puerto Rico'};
-  var SCATS=[['story','Stories','coverage','Top coverage','cat-story'],['incident','Incidents','coverage','Top coverage','cat-inc'],['leg','Legislatures','legs','Legislatures','cat-leg'],['gov','Governors','govs','Governors','cat-gov'],['ag','State AGs','ags','State AGs','cat-ag'],['poll','Polls','polls','Polls','cat-poll'],['saip','SAIP','saip','SAIP in the news','cat-saip'],['enc','Encode','encode','Encode in the news','cat-enc']];
+  var SCATS=[['story','Stories','coverage','Top coverage','cat-story'],['incident','Incidents','coverage','Top coverage','cat-inc'],['leg','Legislatures','legs','Legislatures','cat-leg'],['gov','Governors','govs','Governors','cat-gov'],['ag','State AGs','ags','State AGs','cat-ag'],['poll','Polls','polls','Polls','cat-poll'],['saip','SAIP','saip','SAIP in the news','cat-saip'],['enc','Encode','encode','Encode in the news','cat-enc'],['fed','Federal','federal','Federal','cat-fed']];
   var SCAT={};SCATS.forEach(function(c){SCAT[c[0]]={label:c[1],view:c[2],tab:c[3],cls:c[4]};});
   function flat(v){
     if(v==null)return '';
@@ -1412,7 +1415,7 @@
     if(typeof v==='object'){return Object.keys(v).filter(function(k){return k!=='url'&&k!=='added'&&k!=='seed'&&k!=='id'&&k!=='storyId'&&k!=='related';}).map(function(k){return flat(v[k]);}).join(' · ');}
     return String(v);
   }
-  var STRONG=['headline','states','targets','leadAg','governor','sponsors','people','pollster','sponsor','actor','measure','type','mention'];
+  var STRONG=['headline','states','targets','leadAg','governor','sponsors','people','pollster','sponsor','actor','measure','type','mention','who','role','kind'];
   function buildIndex(){
     srchIdx=[];
     function add(cat,item){
@@ -1426,6 +1429,7 @@
     polls.forEach(function(a){add('poll',a);});
     saips.forEach(function(a){add('saip',a);});
     encs.forEach(function(a){add('enc',a);});
+    fedItems.forEach(function(a){add('fed',a);});
   }
   function escRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
   function parseQuery(q){
@@ -1628,6 +1632,7 @@
   var ACT_OF={legs:'leg',govs:'gov',ags:'ag'};
   function go(name,anchor){
     if(ACT_OF[name]){actReveal(ACT_OF[name],anchor);name='actions';if(anchor)anchor='act-'+anchor;}
+    if(name==='federal'&&anchor){fedF=null;renderFedView();anchor='fed-'+anchor;}
     show(name);
     try{history.replaceState(null,'','#'+name);}catch(e){}
     if(anchor){var t=document.getElementById(anchor);if(t){t.scrollIntoView({block:'start'});return;}}
