@@ -1,0 +1,15 @@
+name = "statehouse-ask"
+main = "ask-worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+MODEL = "claude-haiku-5-5"
+DAILY_BUDGET_USD = "0.65"
+PER_IP_HOURLY = "12"
+PER_IP_DAILY = "40"
+INPUT_USD_PER_MTOK = "0.10"
+OUTPUT_USD_PER_MTOK = "0.50"
+ALLOWED_ORIGINS = "https://statehouse.news,https://www.statehouse.news"
+
+# Create the KV namespace in the dashboard (Workers & Pages > KV) and bind it as ASK_KV.
+# Add the API key as a secret named ANTHROPIC_API_KEY (Settings > Variables and Secrets). Never commit it.

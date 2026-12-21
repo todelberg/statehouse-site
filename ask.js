@@ -666,7 +666,7 @@
     out.scrollIntoView({ block: 'start', behavior: 'smooth' });
     Promise.all([load(), getSample()]).then(function (v) {
       var sample = v[1];
-      if (!sample) { status(card, 'Asking Claude isn\u2019t available in this view. Open this page in Claude to try it.'); goBtn.disabled = false; return; }
+      if (!sample) { status(card, 'Ask Statehouse isn\u2019t available right now. Please check back soon.'); goBtn.disabled = false; return; }
       Q = readQuestion(q); var P = pick(Q), C = context(P, Q);
       status(card, 'Read ' + P.items.length + ' matching items' + (Q.outlets.length ? ' (including everything citing ' + Q.outlets.join(' or ') + ')' : '') + '. Writing the answer…');
       return sample(prompt(q, C), {
@@ -688,7 +688,7 @@
     }).catch(function (e) {
       if (my !== ctrl || (e && e.name === 'AbortError')) return;
       var code = e && e.code;
-      status(card, code === 'rate_limited' ? 'Too many questions just now. Wait a minute and try again.' : code === 'not_granted' ? 'Asking Claude was not allowed. Approve it to try the feature.' : 'Something went wrong getting an answer. Please try again.');
+      status(card, code === 'rate_limited' ? 'Too many questions just now. Wait a minute and try again.' : code === 'budget' ? 'Ask has reached its daily limit. Please try again tomorrow.' : code === 'not_granted' ? 'Asking Claude was not allowed. Approve it to try the feature.' : 'Something went wrong getting an answer. Please try again.');
     }).then(function () { if (my === ctrl) goBtn.disabled = false; });
   }
 
