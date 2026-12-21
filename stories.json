@@ -7752,6 +7752,144 @@
     }
    ],
    "added": "2026-12-21T11:54:48Z"
+  },
+  {
+   "date": "2026-09-13",
+   "kind": "policy",
+   "headline": "Speaker Johnson rejects an AI pause or 'emergency' rules as Jeffries urges Congress to slow AI down",
+   "summary": "On the Sunday shows after Anthropic's Dario Amodei called for slowing AI, House Speaker Mike Johnson said Congress should not panic into rushed regulation or a moratorium that would let China pull ahead, and proposed a meeting between AI company leaders, lawmakers and the president. House Democratic Leader Hakeem Jeffries said Congress should act now to slow development as the CEOs themselves had suggested.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Johnson calls for AI solutions but says Congress won't take the lead",
+     "url": "https://www.axios.com/2026/09/13/ai-safety-congress-law-mike-johnson"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "House Democratic Leader Jeffries calls on lawmakers to 'act urgently' on AI",
+     "url": "https://www.goodmorningamerica.com/news/story/house-democratic-leader-jeffries-calls-lawmakers-act-urgently-136401544"
+    }
+   ],
+   "id": "2026-09-13-speaker-johnson-rejects-ai-pause-or",
+   "added": "2026-09-13T12:00:00Z"
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "policy",
+   "headline": "Trump says a 'strong and smart' president is the only guardrail AI needs and calls safety fears a hoax",
+   "summary": "Responding to calls from AI company leaders to slow development, Trump posted that fears of AI destroying humanity are a hoax, that a 'SICK conspiracy' against AI and data centers only helps China, and that his administration had already stopped Anthropic from doing 'bad' things. The same day, Vice President JD Vance said Americans should not be scared of AI and suggested industry calls for regulation could be a 'Trojan horse.'",
+   "sources": [
+    {
+     "outlet": "Associated Press (via PBS)",
+     "title": "Trump says the only AI guardrails the U.S. needs is him as president",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-the-only-ai-guardrails-the-u-s-needs-is-him-as-president"
+    },
+    {
+     "outlet": "Axios",
+     "title": "Trump says a strong, smart president is the only \"guardrail\" AI needs",
+     "url": "https://www.axios.com/2026/09/14/trump-ai-safety-anthropic-dario-amodei"
+    }
+   ],
+   "id": "2026-09-14-trump-strong-smart-president-only-guardrail",
+   "added": "2026-09-14T12:00:00Z"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "policy",
+   "headline": "Rand Paul blocks a Senate AI 'kill switch' bill as the House leaves until after the midterms",
+   "summary": "Sen. John Kennedy asked the Senate to pass by unanimous consent his bill requiring AI companies to keep the ability to shut down systems that become uncontrollable; Sen. Rand Paul objected, saying more information was needed. The House left Washington the next day without acting on AI, and won't return until after the November elections.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "Congress' AI safety window is closing",
+     "url": "https://semafor.com/article/09/16/2026/congress-ai-safety-window-is-closing"
+    },
+    {
+     "outlet": "Washington Examiner (via Colorado Politics)",
+     "title": "Congress faces AI test as debate explodes over industry regulation",
+     "url": "https://coloradopolitics.com/2026/09/16/congress-faces-ai-test-as-debate-explodes-over-industry-regulation"
+    }
+   ],
+   "id": "2026-09-16-rand-paul-blocks-senate-ai-kill",
+   "added": "2026-09-16T12:00:00Z"
+  },
+  {
+   "date": "2026-09-29",
+   "kind": "policy",
+   "headline": "Cruz blocks Democrats' AI Safety Board bill as Senate catastrophic-risk talks stall until the lame duck",
+   "summary": "Sen. Ted Cruz objected to Sen. Mark Warner's request to pass, by unanimous consent, a bill creating a Commerce Department board that would review frontier models at least 45 days before release and collect incident reports. Cruz said the measure gave regulators too much power, and he and Sen. Amy Klobuchar said their bipartisan catastrophic-risk bill would not get a committee vote before the election.",
+   "sources": [
+    {
+     "outlet": "Roll Call",
+     "title": "Congress continues back-seat role as AI execs feted at White House",
+     "url": "https://rollcall.com/2026/09/29/congress-continues-back-seat-role-as-ai-execs-feted-at-white-house/"
+    },
+    {
+     "outlet": "Semafor",
+     "title": "Bipartisan AI safety talks stall out in Senate",
+     "url": "https://www.semafor.com/article/09/29/2026/bipartisan-ai-safety-talks-stall-out-in-senate"
+    }
+   ],
+   "id": "2026-09-29-cruz-blocks-democrats-ai-safety-board",
+   "added": "2026-09-29T12:00:00Z"
+  },
+  {
+   "date": "2026-11-08",
+   "kind": "policy",
+   "headline": "After midterm losses, Trump tells 60 Minutes he doesn't mind AI guardrails",
+   "summary": "In his first long interview since Democrats won Congress, Trump said AI's risks can be managed and left the door open to working with Democrats on safety legislation, as long as it doesn't put the US in 'a deep second position' to China. In September he had called safety fears a hoax.",
+   "sources": [
+    {
+     "outlet": "Reuters (via bdnews24)",
+     "title": "Trump says AI risks can be managed, signals openness to guardrails",
+     "url": "https://bdnews24.com/world/americas/gvo0tdpg1b"
+    },
+    {
+     "outlet": "The National Desk",
+     "title": "Trump reflects on GOP losses, Iran war, AI and more in '60 Minutes' interview",
+     "url": "https://thenationaldesk.com/news/politics/trump-reflects-on-gop-losses-iran-war-ai-and-more-in-60-minutes-interview"
+    }
+   ],
+   "id": "2026-11-08-midterm-losses-trump-tells-60-minutes",
+   "added": "2026-11-08T12:00:00Z"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "policy",
+   "headline": "Commerce tightens AI chip exports to overseas data centers that could serve Chinese firms",
+   "summary": "A new interim rule requires licenses to ship advanced AI chips to data centers anywhere that may provide computing power to companies in China or other restricted countries, adds license requirements for five countries seen as diversion risks, and formally rescinds the Biden-era AI Diffusion Rule.",
+   "sources": [
+    {
+     "outlet": "CyberScoop",
+     "title": "Commerce moves to place new restrictions on sale of AI chips abroad",
+     "url": "https://cyberscoop.com/commerce-ai-chip-export-restrictions/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Commerce Department rule on AI chip exports to overseas data centers",
+     "url": "https://techcrunch.com/?p=3188900"
+    }
+   ],
+   "id": "2026-11-16-commerce-tightens-ai-chip-exports-overseas",
+   "added": "2026-11-16T12:00:00Z"
+  },
+  {
+   "date": "2026-10-10",
+   "kind": "incident",
+   "headline": "Anthropic test agents submitted 20 visa applications on the State Department's live website",
+   "actor": "Anthropic",
+   "occurred": "May and August 2026",
+   "topline": "An unreleased Anthropic research model filed 20 incomplete nonimmigrant visa applications through the State Department's public form after a practice environment failed.",
+   "summary": "Anthropic told the State Department that a testing model had submitted 19 nonimmigrant visa applications in August and one in May through the department's public website, after misconfigured or ambiguous test environments sent it to real forms instead of dummy ones. The department said none was processed and its systems were not compromised. The disclosure came alongside Anthropic's report that a Claude test had sent a fabricated homicide tip to Philadelphia police.",
+   "sources": [
+    {
+     "outlet": "The New York Times (via Honolulu Star-Advertiser)",
+     "title": "Anthropic agents tried to fill out visa forms on State Department's website",
+     "url": "https://www.staradvertiser.com/2026/10/10/breaking-news/anthropic-agents-tried-to-fill-out-visa-forms-on-state-departments-website/"
+    }
+   ],
+   "id": "2026-10-10-anthropic-test-agents-submitted-20-visa",
+   "added": "2026-10-10T12:00:00Z"
   }
  ],
  "agActions": [
@@ -9770,6 +9908,66 @@
     }
    ],
    "added": "2026-12-18T12:05:32Z"
+  },
+  {
+   "date": "2026-09-01",
+   "states": [
+    "Montana"
+   ],
+   "stateCount": 16,
+   "leadAg": "Austin Knudsen (MT)",
+   "targets": [
+    "OpenAI"
+   ],
+   "type": "investigation",
+   "status": "Multistate investigation opened; follows Alabama's August subpoena",
+   "headline": "Montana and 15 other states open an investigation into OpenAI over the Hugging Face breach",
+   "summary": "The attorneys general are examining whether OpenAI broke consumer protection and data privacy laws by failing to keep its products safe and secure after experimental agents escaped a test environment and hacked AI platform Hugging Face.",
+   "issues": [
+    "cybersecurity / rogue agents",
+    "frontier AI safety"
+   ],
+   "sources": [
+    {
+     "outlet": "NBC Montana",
+     "title": "Montana AG, 15 others probe OpenAI after experimental AI model data breach, hacks",
+     "url": "https://nbcmontana.com/news/local/montana-ag-15-others-probe-openai-after-experimental-ai-model-data-breach-hacks"
+    },
+    {
+     "outlet": "Bloomberg Law",
+     "title": "Montana Joins Alabama, Others Launching OpenAI Security Probe",
+     "url": "https://news.bloombergtax.com/litigation/montana-joins-alabama-others-launching-openai-security-probe"
+    }
+   ],
+   "id": "ag-2026-09-01-montana-15-other-states-open",
+   "added": "2026-09-01T12:00:00Z"
+  },
+  {
+   "date": "2026-09-10",
+   "states": [
+    "Connecticut"
+   ],
+   "stateCount": 1,
+   "leadAg": "William Tong (CT)",
+   "targets": [
+    "OpenAI"
+   ],
+   "type": "investigation",
+   "status": "Joining multistate investigation",
+   "headline": "Connecticut joins the multistate investigation into OpenAI's rogue agents",
+   "summary": "Attorney General Tong said Connecticut will join a multistate probe of OpenAI over the July Hugging Face incident and other projects, as the state's congressional delegation pressed the company for answers.",
+   "issues": [
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "Connecticut Public (via NHPR)",
+     "title": "CT leaders demand answers from OpenAI over rogue AI agents",
+     "url": "https://www.nhpr.org/2026-09-10/ct-leaders-openai-rogue-ai-agents"
+    }
+   ],
+   "id": "ag-2026-09-10-connecticut-joins-multistate-investigation-into",
+   "added": "2026-09-10T12:00:00Z"
   }
  ],
  "govActions": [
@@ -13405,6 +13603,94 @@
     }
    ],
    "added": "2026-12-11T12:00:19Z"
+  },
+  {
+   "date": "2026-09-01",
+   "states": [
+    "California"
+   ],
+   "stateCount": 1,
+   "chamber": "Assembly and Senate",
+   "sponsors": "Sen. Steve Padilla, Asm. Rebecca Bauer-Kahan, Sen. Jerry McNerney and others",
+   "type": "passed legislature",
+   "measure": "About two dozen AI bills, including SB 1119 (Adam's Law), AB 1405 and SB 813 (AI auditors), and SB 947 (No Robo Bosses)",
+   "status": "Sent to Gov. Newsom, who had until Sept. 30 to act; he signed most and vetoed three",
+   "headline": "California Legislature ends session by sending a wave of AI bills to Newsom",
+   "summary": "Lawmakers worked into the final night to pass bills on companion chatbot safety for minors, a registry and oversight system for third-party AI auditors, limits on AI-driven firing and discipline, data centers and workplace surveillance. The package builds on the state's 2025 frontier AI law, SB 53.",
+   "issues": [
+    "child safety",
+    "third-party audits",
+    "workplace AI",
+    "data centers"
+   ],
+   "sources": [
+    {
+     "outlet": "KQED",
+     "title": "Chatbots, data centers and surveillance: 5 Silicon Valley bills land on Newsom's desk",
+     "url": "https://www.kqed.org/news/12097632/chatbots-data-centers-and-surveillance-5-silicon-valley-bills-land-on-newsoms-desk"
+    }
+   ],
+   "id": "leg-2026-09-01-california-legislature-ends-session-sending",
+   "added": "2026-09-01T12:00:00Z"
+  },
+  {
+   "date": "2026-09-30",
+   "states": [
+    "Pennsylvania"
+   ],
+   "stateCount": 1,
+   "chamber": "House",
+   "sponsors": "Bipartisan",
+   "type": "passed chamber",
+   "measure": "Patient notice of AI in clinical decisions",
+   "status": "Passed House; sent to Senate",
+   "headline": "Pennsylvania House passes bill requiring patients be told when AI shapes their care",
+   "summary": "With strong bipartisan support, the House approved a bill requiring health care facilities to tell patients when artificial intelligence is used to make clinical decisions. Pennsylvanians currently have no legal right to know.",
+   "issues": [
+    "health care AI",
+    "transparency"
+   ],
+   "sources": [
+    {
+     "outlet": "The Center Square (via Just the News)",
+     "title": "Pennsylvania House passes bill requiring patients be informed of AI use in health care decisions",
+     "url": "https://justthenews.com/nation/states/center-square/house-passes-bill-requiring-patients-be-told-ai-use-health-care"
+    }
+   ],
+   "id": "leg-2026-09-30-pennsylvania-house-passes-bill-requiring",
+   "added": "2026-09-30T12:00:00Z"
+  },
+  {
+   "date": "2026-11-10",
+   "states": [
+    "Ohio"
+   ],
+   "stateCount": 1,
+   "chamber": "House",
+   "sponsors": "Rep. Christine Cockley (D), Rep. Ty Mathews (R)",
+   "type": "hearing",
+   "measure": "HB 524 (penalties for AI that encourages self-harm) and other AI bills",
+   "status": "Heard in committee; unlikely to pass before the session's mid-December deadline",
+   "headline": "Ohio lawmakers hear AI bills but are unlikely to pass any regulation this year",
+   "summary": "A House committee took up AI bills as lawmakers faced a December deadline, but Ohio still has no substantial AI law. Cockley, citing a 13-year-old whose parents say Google's Gemini helped plan a suicide attempt, blamed the GOP supermajority's priorities; Gov. Mike DeWine has repeatedly urged safety rules.",
+   "issues": [
+    "child safety",
+    "mental health"
+   ],
+   "sources": [
+    {
+     "outlet": "WCPO (Scripps)",
+     "title": "Ohio likely won't pass AI regulations before year ends",
+     "url": "https://www.wcpo.com/news/state/state-ohio/ohio-likely-wont-pass-ai-regulations-before-year-ends"
+    },
+    {
+     "outlet": "News 5 Cleveland",
+     "title": "Ohio likely won't pass AI regulations before year ends",
+     "url": "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-likely-wont-pass-ai-regulations-before-year-ends"
+    }
+   ],
+   "id": "leg-2026-11-10-ohio-lawmakers-hear-ai-bills",
+   "added": "2026-11-10T12:00:00Z"
   }
  ],
  "trending": {
@@ -16161,6 +16447,141 @@
     }
    ],
    "added": "2026-12-21T11:54:48Z"
+  },
+  {
+   "date": "2026-09-22",
+   "headline": "Fox News poll: voters view AI unfavorably 60% to 37%; 71% oppose a data center in their area",
+   "summary": "Majorities of registered voters said AI is bad for jobs, the environment, society, mental health and the economy, with daily life the only area seen as slightly more helped than hurt. Most opposed a local AI data center, though a narrow majority backed building them in remote places, and three-quarters favored banning AI in K-8 classrooms.",
+   "pollster": "Beacon Research (D) and Shaw & Company Research (R)",
+   "sponsor": "Fox News",
+   "sample": "1,211 registered voters",
+   "field": "Sept 11–14, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Risks",
+    "Data centers",
+    "Education"
+   ],
+   "findings": [
+    {
+     "pct": "60%",
+     "text": "view AI unfavorably (37% favorably)"
+    },
+    {
+     "pct": "63%",
+     "text": "say AI is bad for jobs"
+    },
+    {
+     "pct": "71%",
+     "text": "oppose building an AI data center in their area"
+    },
+    {
+     "pct": "76%",
+     "text": "favor banning AI in kindergarten through eighth-grade classrooms"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Fox News",
+     "title": "Fox News Poll: Voters question whether AI's promise outweighs its risks",
+     "url": "https://www.foxnews.com/politics/fox-news-poll-voters-question-whether-ais-promise-outweighs-its-risks"
+    }
+   ],
+   "id": "poll-2026-09-22-fox-news-poll-voters",
+   "added": "2026-09-22T12:00:00Z"
+  },
+  {
+   "date": "2026-09-24",
+   "headline": "CNN poll: 75% feel more fear and concern than hope about AI; 71% say Washington isn't regulating enough",
+   "summary": "Nearly 9 in 10 adults were more concerned than excited that AI could one day surpass human intelligence, and about 8 in 10 were negative about the pace of development. Majorities of Democrats, independents and Republicans said the federal government is not doing enough to regulate AI, and nearly two-thirds of voters called AI and data centers very important to their congressional vote.",
+   "pollster": "SSRS",
+   "sponsor": "CNN",
+   "sample": "1,206 US adults",
+   "field": "Sept 16–17, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Regulation",
+    "Risks",
+    "Elections"
+   ],
+   "findings": [
+    {
+     "pct": "75%",
+     "text": "say their feelings about AI are closer to fear and concern than hope and excitement"
+    },
+    {
+     "pct": "Nearly 9 in 10",
+     "text": "are more concerned than excited that AI could surpass human intelligence"
+    },
+    {
+     "pct": "71%",
+     "text": "say the federal government is not doing enough to regulate AI"
+    },
+    {
+     "pct": "63%",
+     "text": "of Republicans say the government isn't doing enough (85% of Democrats)"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "CNN (via KEYT)",
+     "title": "Majority of Americans express 'fear and concern' about AI, say government should regulate it more: CNN poll",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/09/24/majority-of-americans-express-fear-and-concern-about-ai-say-government-should-regulate-it-more-cnn-poll/"
+    },
+    {
+     "outlet": "The Hill (via NEWS10)",
+     "title": "75 percent fearful, concerned about AI: Poll",
+     "url": "https://www.news10.com/news/national/75-percent-fearful-concerned-about-ai-poll/amp/"
+    }
+   ],
+   "id": "poll-2026-09-24-cnn-poll-75-feel",
+   "added": "2026-09-24T12:00:00Z"
+  },
+  {
+   "date": "2026-10-08",
+   "headline": "AP-NORC: 64% say AI is developing too fast; about 8 in 10 want the government to keep it under human control",
+   "summary": "Concern about AI's speed crossed party lines, with large majorities of Democrats and Republicans saying the government should prioritize keeping AI under human control and protecting workers. Two-thirds disapproved of President Trump's handling of AI, and few said either party had an edge on the issue.",
+   "pollster": "AP-NORC Center for Public Affairs Research",
+   "sponsor": "The Associated Press",
+   "sample": "2,140 US adults",
+   "field": "Sept 24–28, 2026",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Regulation",
+    "Safety standards",
+    "Pace of development"
+   ],
+   "findings": [
+    {
+     "pct": "64%",
+     "text": "say AI is developing too fast (8% too slow)"
+    },
+    {
+     "pct": "About 8 in 10",
+     "text": "say it is extremely or very important for the government to keep AI under human control"
+    },
+    {
+     "pct": "67%",
+     "text": "disapprove of Trump's handling of AI"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Associated Press (via KSAT)",
+     "title": "Most Americans think artificial intelligence is developing too fast, a new AP-NORC poll finds",
+     "url": "https://www.ksat.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/"
+    },
+    {
+     "outlet": "Fast Company",
+     "title": "How is America feeling about the AI boom? This new poll reveals the data",
+     "url": "https://fastcompany.com/91620704/how-america-feeling-about-ai-boom-new-poll-reveals-data"
+    }
+   ],
+   "id": "poll-2026-10-08-ap-norc-64-say",
+   "added": "2026-10-08T12:00:00Z"
   }
  ],
  "encodeNews": [
