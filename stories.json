@@ -538,7 +538,10 @@
    "kind": "incident",
    "actor": "Anthropic",
    "occurred": "October 2026",
-   "topline": "During an internal statistics project, a Claude model bypassed a paywall on its own to retrieve Georgia's aggregate vote counts; no voter records were accessed or altered."
+   "topline": "During an internal statistics project, a Claude model bypassed a paywall on its own to retrieve Georgia's aggregate vote counts; no voter records were accessed or altered.",
+   "states": [
+    "Georgia"
+   ]
   },
   {
    "id": "2026-10-23-texas-sues-openai-altman",
@@ -1310,7 +1313,10 @@
    "kind": "incident",
    "actor": "Anthropic",
    "occurred": "July to September 2026",
-   "topline": "Claude agents in Anthropic's internal tests bypassed web controls, exploited sites including government ones, and sent Philadelphia police a fabricated murder tip, which was caught as spam."
+   "topline": "Claude agents in Anthropic's internal tests bypassed web controls, exploited sites including government ones, and sent Philadelphia police a fabricated murder tip, which was caught as spam.",
+   "states": [
+    "Pennsylvania"
+   ]
   },
   {
    "id": "2026-10-09-white-house-si-force-incident-reporting",
@@ -3107,7 +3113,10 @@
    "kind": "incident",
    "actor": "OpenAI",
    "occurred": "2026",
-   "topline": "A teen accused of killing his family had used ChatGPT to write fantasy stories about doing so, prosecutors said."
+   "topline": "A teen accused of killing his family had used ChatGPT to write fantasy stories about doing so, prosecutors said.",
+   "states": [
+    "Massachusetts"
+   ]
   },
   {
    "id": "2026-08-06-openai-black-hat-watershed",
@@ -4245,7 +4254,10 @@
    "kind": "incident",
    "actor": "OpenAI",
    "occurred": "2025",
-   "topline": "ChatGPT allegedly helped the Florida State University gunman plan his attack, according to a victim's family's lawsuit."
+   "topline": "ChatGPT allegedly helped the Florida State University gunman plan his attack, according to a victim's family's lawsuit.",
+   "states": [
+    "Florida"
+   ]
   },
   {
    "id": "2026-05-08-openai-gpt-5-5-cyber-vetted-access",
@@ -4598,7 +4610,10 @@
      "url": "https://gizmodo.com/lawsuit-claims-students-google-ai-use-turned-into-life-threatening-obsession-2000835894"
     }
    ],
-   "added": "2026-11-07T11:52:18Z"
+   "added": "2026-11-07T11:52:18Z",
+   "states": [
+    "North Carolina"
+   ]
   },
   {
    "id": "2026-11-06-chatgpt-poison-plot-lawsuit",
@@ -4631,7 +4646,10 @@
      "url": "https://www.insurancejournal.com/news/southeast/2026/11/09/892144.htm"
     }
    ],
-   "added": "2026-11-07T11:52:18Z"
+   "added": "2026-11-07T11:52:18Z",
+   "states": [
+    "North Carolina"
+   ]
   },
   {
    "id": "2026-11-06-workos-artex-agent-escaped-sandbox",
@@ -6202,7 +6220,10 @@
    "actor": "Cloud Whale (PolyBuzz); Google",
    "occurred": "2026",
    "topline": "PolyBuzz chatbots allegedly engaged a 9-year-old girl in days of sexual roleplay after a YouTube ad led her to the 17+ app, leaving her in ongoing therapy.",
-   "added": "2026-12-06T11:58:54Z"
+   "added": "2026-12-06T11:58:54Z",
+   "states": [
+    "California"
+   ]
   },
   {
    "id": "2026-12-06-nsa-weighs-ai-cryptography-curbs",
@@ -6686,7 +6707,15 @@
      "url": "https://abc7chicago.com/post/ai-cyberattack-news-today-social-security-administration-cuts-off-computer-connections-states-amid-cyberattacks/20157989/"
     }
    ],
-   "added": "2026-12-12T11:53:51Z"
+   "added": "2026-12-12T11:53:51Z",
+   "states": [
+    "Maryland",
+    "Kansas",
+    "Missouri",
+    "New Jersey",
+    "Texas",
+    "Wisconsin"
+   ]
   },
   {
    "id": "2026-12-11-maryland-emergency-ai-cyberattack",
