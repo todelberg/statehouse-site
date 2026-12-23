@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "fed-2026-12-22-sif-memo-existing-laws",
+   "date": "2026-12-22",
+   "branch": "exec",
+   "who": "White House Super Intelligence Force",
+   "role": "Trump administration AI task force led by Jay Clayton",
+   "party": null,
+   "chamber": "White House",
+   "kind": "Policy statement",
+   "headline": "White House AI task force tells agencies to enforce existing laws on AI and weigh new rules",
+   "summary": "A memo to agency heads lists four AI risk areas (children and families, financial crime, cyberattacks, national security) where existing authorities apply and asks agencies to dedicate staff, track AI in their sectors and consider updating rules, without imposing new requirements on developers.",
+   "sources": [
+    {
+     "outlet": "AP (via KTLA)",
+     "url": "https://ktla.com/news/politics/ap-politics/ap-under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans/"
+    },
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws"
+    },
+    {
+     "outlet": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/white-house-urges-agencies-to-enforce-weigh-updating-ai-rules"
+    },
+    {
+     "outlet": "Nextgov/FCW (via Government Executive)",
+     "url": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/"
+    }
+   ],
+   "added": "2026-12-23T11:55:25Z",
+   "storyId": "2026-12-22-white-house-memo-existing-laws-ai"
+  },
+  {
+   "id": "fed-2026-12-22-trump-chip-bill-noncommittal",
+   "date": "2026-12-22",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Remarks",
+   "headline": "Trump says 'we'll see' on signing the chip export bill, warns of a trade war",
+   "summary": "Speaking at Mar-a-Lago and in a Wall Street Journal interview, Trump declined to say whether he would sign the unanimously passed Export Controls Modernization Act, saying it could sink chip stocks and likely cause a large-scale trade war with China.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+    }
+   ],
+   "added": "2026-12-23T11:55:25Z",
+   "storyId": "2026-12-22-trump-wavers-chip-export-bill"
+  },
   {
    "id": "fed-2026-12-21-foushee-100-days",
    "date": "2026-12-21",
@@ -53,6 +113,26 @@
    ],
    "added": "2026-12-22T11:54:47Z",
    "storyId": "2026-12-21-congress-passes-chip-export-controls"
+  },
+  {
+   "id": "fed-2026-12-21-senate-dems-chalamet-guardrails",
+   "date": "2026-12-21",
+   "branch": "cong",
+   "who": "Sens. Chuck Schumer, Elissa Slotkin, Elizabeth Warren and Mark Kelly",
+   "role": "led by incoming Senate Majority Leader Chuck Schumer",
+   "party": "D",
+   "chamber": "Senate",
+   "kind": "Statement",
+   "headline": "Top Senate Democrats echo Timothée Chalamet's SNL call for AI guardrails",
+   "summary": "After the actor urged leaders on Saturday Night Live to set AI guardrails, Schumer said he was right and that the new Democratic majority will make guardrails a top priority; Slotkin renewed her call for a joint AI committee, and Warren and Kelly said AI companies can't police themselves.",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "title": "Top Democrats back Timothée Chalamet call for AI 'guardrails'",
+     "url": "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/amp/"
+    }
+   ],
+   "added": "2026-12-23T11:55:25Z"
   },
   {
    "id": "fed-2026-12-20-warren-slow-race",
