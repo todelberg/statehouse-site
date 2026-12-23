@@ -632,5 +632,4 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:2px;padding:0 1p
 .act-kinds .chip.k-exec{color:var(--exec)}
 .act-kinds .chip.k-exec[aria-pressed="true"]{background:var(--exec);border-color:var(--exec);color:var(--paper)}
 .cat-fed{color:var(--accent)}
-.t-poll{color:var(--accent);background:var(--accent-soft)}
 .t-inc{color:var(--clay);background:var(--clay-soft)}
