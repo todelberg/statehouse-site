@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "id": "fed-2026-12-23-wiener-ai-pacing-bill",
+   "date": "2026-12-23",
+   "branch": "cong",
+   "who": "Rep.-elect Scott Wiener",
+   "role": "Representative-elect, California",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Draft bill",
+   "headline": "Wiener plans January bill capping frontier AI compute and requiring safety research share",
+   "summary": "The incoming congressman says his bill would make leading AI developers devote a minimum share of compute to safety and security research, cap compute for advancing capabilities, and create an Energy Department office to set rules limiting how fast AI capabilities grow after 18 months. Reps.-elect Manny Rutinel and Micah Lasher are reportedly on board.",
+   "sources": [
+    {
+     "outlet": "Punchbowl News",
+     "title": "Scott Wiener teases AI pacing proposal",
+     "url": "https://punchbowl.news/article/tech/scott-wiener-ai-pacing-proposal/"
+    }
+   ],
+   "added": "2026-12-24T12:05:13Z"
+  },
   {
    "id": "fed-2026-12-22-sif-memo-existing-laws",
    "date": "2026-12-22",
@@ -56,10 +76,39 @@
     {
      "outlet": "The Hill",
      "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+    },
+    {
+     "outlet": "Forbes",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
     }
    ],
    "added": "2026-12-23T11:55:25Z",
    "storyId": "2026-12-22-trump-wavers-chip-export-bill"
+  },
+  {
+   "id": "fed-2026-12-22-commerce-cloud-rule-china",
+   "date": "2026-12-22",
+   "branch": "exec",
+   "who": "Commerce Department",
+   "role": "Led by Secretary Howard Lutnick",
+   "party": null,
+   "chamber": "Agency",
+   "kind": "Executive action",
+   "headline": "Commerce readies rule barring Chinese firms from remote AI compute in US data centers",
+   "summary": "Commerce is finalizing a rule to stop Chinese companies from renting AI computing power housed in American data centers, extending a November rule on overseas data centers; Lutnick told senators last week the rule had been enhanced.",
+   "sources": [
+    {
+     "outlet": "Bloomberg Government",
+     "title": "Commerce Readies Rule to Bar Chinese Firms From US Cloud Access",
+     "url": "https://news.bgov.com/bloomberg-government-news/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access"
+    },
+    {
+     "outlet": "TechRadar",
+     "title": "US looks to cut China cloud access to AWS, Azure and more",
+     "url": "https://www.techradar.com/pro/us-looks-to-cut-china-cloud-access-to-aws-azure-and-more"
+    }
+   ],
+   "added": "2026-12-24T12:05:13Z"
   },
   {
    "id": "fed-2026-12-21-foushee-100-days",
@@ -264,6 +313,31 @@
     }
    ],
    "chamber": "Cabinet"
+  },
+  {
+   "id": "fed-2026-12-18-commerce-entity-list-47",
+   "date": "2026-12-18",
+   "branch": "exec",
+   "who": "Commerce Department",
+   "role": "Bureau of Industry and Security",
+   "party": null,
+   "chamber": "Agency",
+   "kind": "Executive action",
+   "headline": "Commerce blacklists 47 foreign entities over AI chip diversion risk, including a Megaspeed unit",
+   "summary": "A day after Lutnick's combative Senate hearing, Commerce added 47 entities in countries including China, Singapore, Malaysia and the UAE to the Entity List, among them Megaspeed's Indonesian arm. The Wall Street Journal then reported the department had sat on a 2025 interagency recommendation to blacklist 20 to 30 suspected chip smugglers.",
+   "sources": [
+    {
+     "outlet": "The National Desk (via CBS Austin)",
+     "title": "Commerce adds 47 foreign entities to export blacklist amid chip smuggling concerns",
+     "url": "https://cbsaustin.com/news/nation-world/commerce-adds-47-foreign-entities-to-export-blacklist-amid-chip-smuggling-concerns"
+    },
+    {
+     "outlet": "Newsmax (via Yahoo News)",
+     "title": "Commerce Delayed Blacklisting Suspected Chip Smugglers",
+     "url": "https://www.yahoo.com/news/politics/articles/commerce-delayed-blacklisting-suspected-chip-154532170.html"
+    }
+   ],
+   "added": "2026-12-24T12:05:13Z"
   },
   {
    "id": "fed-2026-12-17-senate-banking-lutnick",
