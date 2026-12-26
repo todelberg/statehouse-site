@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "fed-2026-12-24-trump-will-sign-chip-bill",
@@ -22,10 +22,45 @@
      "outlet": "Bloomberg",
      "title": "Trump Says He Will Sign Chip Export Control Bill",
      "url": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill"
+    },
+    {
+     "outlet": "Axios",
+     "title": "Trump says he will sign bill cracking down on chip exports",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "Donald Trump says he will sign chip export bill despite warnings of trade war risks",
+     "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
     }
    ],
    "added": "2026-12-25T11:55:00Z",
    "storyId": "2026-12-24-trump-will-sign-chip-export-bill"
+  },
+  {
+   "id": "fed-2026-12-24-pentagon-cyber-strategy",
+   "date": "2026-12-24",
+   "branch": "exec",
+   "who": "Department of Defense",
+   "role": "Strategy signed by Defense Secretary Pete Hegseth",
+   "party": null,
+   "chamber": "Cabinet",
+   "kind": "Policy statement",
+   "headline": "Pentagon cyber strategy puts AI-powered attacks and frontier-model security up front",
+   "summary": "The Pentagon released a summary of its 2026 Cyber Strategy, signed by Pete Hegseth, warning that AI lets more adversaries automate exploits and speed attacks. It calls for faster AI adoption, machine-speed automated defenses and protecting frontier AI models and compute from theft or tampering.",
+   "sources": [
+    {
+     "outlet": "DefenseScoop",
+     "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+    }
+   ],
+   "added": "2026-12-26T11:53:21Z"
   },
   {
    "id": "fed-2026-12-23-wiener-ai-pacing-bill",
