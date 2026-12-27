@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "id": "fed-2026-12-24-trump-will-sign-chip-bill",
@@ -500,6 +500,30 @@
      "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/senators-eye-more-funding-stronger-role-for-nist-ai-center/"
     }
    ]
+  },
+  {
+   "id": "fed-2026-12-17-shaheen-cassidy-ai-diplomacy",
+   "date": "2026-12-17",
+   "branch": "cong",
+   "who": "Sens. Jeanne Shaheen and Bill Cassidy",
+   "role": "Foreign Relations ranking member and HELP chairman",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Shaheen and Cassidy urge Trump cabinet to pursue AI rules at home and narrow AI-risk deals with China",
+   "summary": "In a letter to Secretaries Rubio, Bessent, Lutnick and Kennedy, the two outgoing senators urged Congress to regulate advanced AI, allied joint safety testing and incident sharing, narrow verifiable AI-risk commitments with China such as DNA synthesis screening, and a crackdown on chip smuggling and model distillation.",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "title": "Outgoing senators warn Donald Trump over China, AI risks",
+     "url": "https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter/"
+    },
+    {
+     "outlet": "Senate Foreign Relations Committee (letter)",
+     "url": "https://www.foreign.senate.gov/imo/media/doc/261217_AI_diplomacy_ALL_PDF.pdf"
+    }
+   ],
+   "added": "2026-12-27T12:03:42Z"
   },
   {
    "id": "fed-2026-12-16-trump-accord",
