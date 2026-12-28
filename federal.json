@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "id": "fed-2026-12-27-trump-chip-bill-unsigned",
+   "date": "2026-12-27",
+   "branch": "exec",
+   "who": "President Donald Trump",
+   "role": "President",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Statement",
+   "headline": "Trump says he won't sign the AI chip export bill but will let it become law Jan. 1",
+   "summary": "Reversing his Christmas Eve pledge, Trump said the unanimously passed Export Controls Modernization Act is unnecessary and harms US-China ties and farmers, but he will not veto it. Sens. Elizabeth Warren and Tim Scott welcomed the measure.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Trump says he won't sign chip export control bill but will let it become law",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "Trump to let chip export restrictions become law without his signature",
+     "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+    },
+    {
+     "outlet": "Associated Press (via Yahoo News)",
+     "title": "Trump says he won't sign chips export control bill but it will become law without him",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-215410752.html"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    }
+   ],
+   "added": "2026-12-28T11:53:15Z",
+   "storyId": "2026-12-27-trump-chip-bill-law-unsigned"
+  },
   {
    "id": "fed-2026-12-24-trump-will-sign-chip-bill",
    "date": "2026-12-24",
@@ -419,6 +455,31 @@
     }
    ],
    "added": "2026-12-24T12:05:13Z"
+  },
+  {
+   "id": "fed-2026-12-18-kaine-curtis-doctors-not-ai",
+   "date": "2026-12-18",
+   "branch": "cong",
+   "who": "Sens. Tim Kaine and John Curtis",
+   "role": "Senators, Virginia and Utah",
+   "party": "Bipartisan",
+   "chamber": "Senate",
+   "kind": "Bill",
+   "headline": "Kaine and Curtis bill would bar AI from making health insurance coverage denials",
+   "summary": "The bipartisan Doctors Not AI Act would require licensed clinicians, not AI, to make denials involving medical judgment, and force insurers to disclose AI's role and keep records patients can request. It is a companion to a House bill from September.",
+   "sources": [
+    {
+     "outlet": "Newsweek",
+     "title": "New bipartisan bill would ban AI making health insurance denials",
+     "url": "https://newsweek.com/new-bipartisan-bill-would-ban-ai-making-health-insurance-denials-12845132"
+    },
+    {
+     "outlet": "Sen. Tim Kaine (statement)",
+     "title": "Kaine, Curtis Introduce Bill to Prevent AI From Denying Patients Health Care Coverage",
+     "url": "https://www.kaine.senate.gov/press-releases/kaine-curtis-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage"
+    }
+   ],
+   "added": "2026-12-28T11:53:15Z"
   },
   {
    "id": "fed-2026-12-17-senate-banking-lutnick",

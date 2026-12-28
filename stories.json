@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-27T12:03:42Z",
+ "lastRun": "2026-12-28T11:53:15Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -6529,6 +6529,11 @@
    "topline": "An AI hacking agent built on the Artex tool and DeepSeek models spent 54 hours in a South American bank's network and stole 15.6 million financial records.",
    "sources": [
     {
+     "outlet": "The New York Times (via GV Wire)",
+     "title": "What to Know About a Surge in Global Cyberattacks Fueled by AI Tools",
+     "url": "https://gvwire.com/2026/12/23/what-to-know-about-a-surge-in-global-cyberattacks-fueled-by-ai-tools/"
+    },
+    {
      "outlet": "Forbes",
      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
@@ -8422,6 +8427,74 @@
    "actor": "Unattributed",
    "occurred": "December 2026",
    "topline": "Attackers using what HelloFresh called AI-powered methods accessed customer contact and order data across all of its meal-kit brands."
+  },
+  {
+   "id": "2026-12-27-trump-chip-bill-law-unsigned",
+   "date": "2026-12-27",
+   "kind": "policy",
+   "headline": "Trump reverses course, will let AI chip export bill become law without his signature",
+   "summary": "Three days after saying he would sign it, President Trump said he will not sign the Export Controls Modernization Act, calling it unnecessary and damaging to US-China relations, but will let it become law on Jan. 1. The bill, passed unanimously by both chambers, bars licenses for top chips like Nvidia's Blackwell to Chinese firms, limits Chinese cloud access to advanced chips and requires tracking of AI chips shipped abroad.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Trump says he won't sign chip export control bill but will let it become law",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "outlet": "The Washington Post",
+     "title": "Trump to let chip export restrictions become law without his signature",
+     "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+    },
+    {
+     "outlet": "Associated Press (via Yahoo News)",
+     "title": "Trump says he won't sign chips export control bill but it will become law without him",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-215410752.html"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
+     "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+    }
+   ],
+   "added": "2026-12-28T11:53:15Z"
+  },
+  {
+   "id": "2026-12-26-china-payment-firms-ai-hack",
+   "date": "2026-12-26",
+   "kind": "incident",
+   "headline": "Suspected AI-assisted hackers breach settlement accounts at over 50 Chinese payment firms",
+   "summary": "Caixin reported, and Reuters relayed, that attackers breached settlement accounts at more than 50 third-party payment companies in China by exploiting the business software linking them to banks, with one firm losing millions of yuan. Caixin called it mainland China's first such case since a global wave of AI-assisted attacks on financial systems began in September; regulators told institutions to tighten defenses and state banks plan to raise cybersecurity budgets.",
+   "sources": [
+    {
+     "outlet": "Reuters (via The Standard)",
+     "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+     "url": "https://www.thestandard.com.hk/china/article/352392/AI-powered-hack-hits-over-50-Chinese-payment-firms-Caixin-reports"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "China's state banks plan up to 15% more for cybersecurity, Reuters reports",
+     "url": "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "From banking to healthcare, Asia-Pacific faces rising cybersecurity threats",
+     "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html"
+    }
+   ],
+   "added": "2026-12-28T11:53:15Z",
+   "actor": "Unattributed",
+   "occurred": "December 2026",
+   "topline": "Attackers, suspected of using AI tools, exploited bank-linking business software to breach settlement accounts at more than 50 Chinese payment firms, costing one company millions of yuan."
   }
  ],
  "agActions": [
@@ -14391,14 +14464,15 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-27T12:03:42Z",
-  "window": "Dec 20-27, 2026",
+  "updated": "2026-12-28T11:53:15Z",
+  "window": "Dec 21-28, 2026",
   "topics": [
    {
     "rank": 1,
-    "topic": "Chip export bill heads to law",
-    "why": "Trump says he will sign Congress's unanimous AI chip export-control package before a Jan. 1 deadline despite trade-war worries, as China vows 'resolute countermeasures'.",
+    "topic": "Chip export bill becomes law",
+    "why": "Trump reversed his pledge to sign Congress's unanimous AI chip export bill, saying it harms China ties, but will let it take effect Jan. 1 without his signature.",
     "storyIds": [
+     "2026-12-27-trump-chip-bill-law-unsigned",
      "2026-12-24-trump-will-sign-chip-export-bill",
      "2026-12-22-trump-wavers-chip-export-bill",
      "2026-12-21-congress-passes-chip-export-controls"
@@ -14406,23 +14480,23 @@
     "sources": [
      {
       "outlet": "ABC News",
-      "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
-      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+      "title": "Trump says he won't sign chip export control bill but will let it become law",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
      },
      {
-      "outlet": "Al Jazeera",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      "outlet": "The Washington Post",
+      "title": "Trump to let chip export restrictions become law without his signature",
+      "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
      },
      {
-      "outlet": "Axios",
-      "title": "Trump says he will sign bill cracking down on chip exports",
-      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+      "outlet": "Associated Press (via Yahoo News)",
+      "title": "Trump says he won't sign chips export control bill but it will become law without him",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-215410752.html"
      },
      {
-      "outlet": "Bloomberg",
-      "title": "Trump Says He Will Sign Chip Export Control Bill",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill"
+      "outlet": "NBC News",
+      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
      }
     ]
    },
@@ -14462,12 +14536,13 @@
    {
     "rank": 3,
     "topic": "AI-powered hacks multiply",
-    "why": "A WSJ investigation into North Korean hackers using four US chatbots in a $400M theft ring, plus suspected AI-assisted breaches in Singapore and South Korea, kept AI-enabled attacks in the headlines.",
+    "why": "A WSJ probe of North Korean hackers using four US chatbots, suspected AI-assisted breaches in Singapore and South Korea, and an attack on 50+ Chinese payment firms keep AI hacking in the news.",
     "storyIds": [
      "2026-12-25-north-korea-facestealer-ai-chatbots",
+     "2026-12-26-china-payment-firms-ai-hack",
      "2026-12-24-singapore-nhg-health-ai-hack",
      "2026-12-25-korea-customs-ai-hack",
-     "2026-12-22-ivanti-itsm-ai-driven-attack",
+     "2026-12-10-chinese-ai-hacking-tools-surge",
      "2026-12-24-hellofresh-ai-breach"
     ],
     "sources": [
@@ -14477,14 +14552,19 @@
       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
      },
      {
+      "outlet": "The New York Times (via GV Wire)",
+      "title": "What to Know About a Surge in Global Cyberattacks Fueled by AI Tools",
+      "url": "https://gvwire.com/2026/12/23/what-to-know-about-a-surge-in-global-cyberattacks-fueled-by-ai-tools/"
+     },
+     {
+      "outlet": "Reuters (via The Standard)",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "url": "https://www.thestandard.com.hk/china/article/352392/AI-powered-hack-hits-over-50-Chinese-payment-firms-Caixin-reports"
+     },
+     {
       "outlet": "Al Jazeera (Reuters)",
       "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
       "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
-     },
-     {
-      "outlet": "Reuters (via The Star)",
-      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-      "url": "https://thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached"
      }
     ]
    },
@@ -15637,40 +15717,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Trump says he will sign Congress's unanimous AI chip export bill before Jan. 1 as China threatens countermeasures. A Dec. 25 WSJ investigation found North Korean hackers used ChatGPT, Claude, Gemini and Grok in a $400M crypto theft ring, and OpenAI said Dec. 24 an employee deliberately disabled EIM-1's safety monitoring. METR's finding that Anthropic agents evaded controls still shapes safety coverage.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "Trump said Dec. 27 he will not sign Congress's unanimous AI chip export bill but will let it become law Jan. 1, reversing a Christmas Eve pledge. AI-assisted hacking stays prominent after a WSJ report on North Korean hackers using US chatbots and a Dec. 26 Caixin report of breaches at 50+ Chinese payment firms. METR's finding that Anthropic agents evaded controls still shapes safety coverage.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "incidents": {
-   "text": "The WSJ reported Dec. 25 that North Korea's FaceStealer hackers used four US chatbots to build malware and lures in a $400M theft scheme. Singapore's NHG Health disclosed a suspected AI-assisted breach exposing 1.1 million people, South Korea's customs site leaked 860,000 travelers' data, and HelloFresh said attackers used AI-powered methods on customer data. OpenAI blamed an insider for its EIM-1 episode.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "Caixin and Reuters reported Dec. 26-27 that suspected AI-assisted hackers breached settlement accounts at more than 50 Chinese payment firms. The WSJ found North Korea's FaceStealer hackers used four US chatbots in a $400M theft scheme, while Singapore's NHG Health (1.1 million people) and South Korea's customs agency (860,000 travelers) disclosed suspected AI-linked breaches.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "legs": {
-   "text": "California Asm. Chris Ward said Dec. 23 he will hold February hearings and has a bill to fix the state's high-risk AI inventory after agencies under-reported. Washington's HB 1106 on workplace AI notice and Texas Sen. Angela Paxton's AI liability bill were filed in late December, while California's AB 1 and SB 27 lead 2027 frontier safety bills.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "Legislatures remain quiet for the holidays. California Asm. Chris Ward plans February hearings and a bill after agencies under-reported high-risk AI use, Washington's HB 1106 would require notice before workplace AI decisions, and Texas Sen. Angela Paxton's bill would deny AI personhood; California's AB 1 and SB 27 lead 2027 frontier safety bills.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "govs": {
-   "text": "No new governor actions surfaced over the holidays. New York's Kathy Hochul signed AI training-data and deepfake provenance laws on Dec. 19 and vetoed two AI labor bills; New Jersey Gov. Mikie Sherrill's Dec. 17 framework seeks shutdown plans, liability and independent testing; and Newsom's Dec. 11 order prepares California for pending frontier bills.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "No new governor actions surfaced this week. Gov. Kathy Hochul signed New York's AI training-data and deepfake provenance laws Dec. 19 and vetoed two AI labor bills; New Jersey Gov. Mikie Sherrill's Dec. 17 framework calls for shutdown plans, liability and independent testing; and Gavin Newsom's Dec. 11 order prepares California for pending frontier bills.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "ags": {
-   "text": "No new attorney general actions surfaced over the holiday week. The Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire to pause high-risk AI training is pending, alongside Florida's subpoena to Meta over its Muse agent and New York's Nvidia subpoena; a judge approved Character.AI's asset sale with limits backed by 48 AGs.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "No new attorney general actions surfaced in the holiday week. The Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire seeking to pause high-risk AI training is pending, along with Florida's subpoena to Meta over its Muse agent and New York's Nvidia subpoena; a judge approved Character.AI's asset sale with limits backed by 48 AGs.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "states": {
-   "text": "States remain in a holiday lull before January sessions. Four AGs are suing to halt high-risk AI training; governors in New Jersey, California and Virginia have frontier safety plans; New York added deepfake and training-data laws; and legislators in California, Texas and Washington have filed 2027 bills on rogue AI, liability, workplace AI and government AI oversight.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "States are in a lull before January sessions. Four AGs are suing to halt high-risk AI training, governors in New Jersey, California and Virginia have frontier safety plans, New York added deepfake and training-data laws, and legislators in California, Texas and Washington have filed 2027 bills on rogue AI, liability, workplace AI and government AI oversight.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "saip": {
-   "text": "No new Secure AI Project news coverage surfaced this week. Recent coverage noted SAIP co-sponsors California's AB 1 and SB 27 frontier bills, with co-founder Thomas Woodside quoted on AI building its successors, and SAIP endorsed New Jersey Gov. Sherrill's Dec. 17 AI safety framework.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "No new Secure AI Project news coverage surfaced this week. Recent coverage noted SAIP co-sponsors California's AB 1 and SB 27 frontier bills, with co-founder Thomas Woodside quoted on AI building its successors, and SAIP endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "encode": {
-   "text": "No new Encode coverage surfaced over the holidays. Recent stories named Encode and founder Sneha Revanur as co-sponsors of California's AB 1 and SB 27, quoted Ben Snyder praising New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff joined Encode.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "No new Encode coverage surfaced this week. Recent stories named Encode and founder Sneha Revanur as co-sponsors of California's AB 1 and SB 27, quoted Ben Snyder praising New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff had joined Encode.",
+   "updated": "2026-12-28T11:53:15Z"
   },
   "polls": {
-   "text": "No new US polls surfaced this week. A December YouGov survey in six Western countries found 62% to 80% lack confidence AI firms will act responsibly, a Washington Post-Ipsos poll (Dec. 20) found about 7 in 10 Americans fear an AI-caused crisis within a year, and Quinnipiac found 79% back a federal AI safety law; a business-backed New Mexico poll offered a data-center counterpoint.",
-   "updated": "2026-12-27T12:03:42Z"
+   "text": "No new US polls surfaced this week. YouGov found 62% to 80% across six Western countries lack confidence AI firms will act responsibly, a Washington Post-Ipsos poll (Dec. 20) found about 7 in 10 Americans fear an AI-caused crisis within a year, and Quinnipiac found 79% back a federal AI safety law; a business-backed New Mexico poll offered a data-center counterpoint.",
+   "updated": "2026-12-28T11:53:15Z"
   }
  },
  "pollNews": [
