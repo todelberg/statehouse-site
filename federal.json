@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "fed-2026-12-27-trump-chip-bill-unsigned",
@@ -32,10 +32,66 @@
      "outlet": "NBC News",
      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Trump refuses to sign chip export controls but lets them become law",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
     }
    ],
    "added": "2026-12-28T11:53:15Z",
    "storyId": "2026-12-27-trump-chip-bill-law-unsigned"
+  },
+  {
+   "id": "fed-2026-12-27-white-house-taiwan-text",
+   "date": "2026-12-27",
+   "branch": "exec",
+   "who": "White House (on behalf of President Donald Trump)",
+   "role": "Message to Republican members of Congress",
+   "party": "R",
+   "chamber": "White House",
+   "kind": "Statement",
+   "headline": "White House text tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan 'inevitable'",
+   "summary": "A holiday message sent on Trump's behalf, obtained by Axios, warned Republicans that the Export Controls Modernization Act makes a Chinese attack on Taiwan inevitable and called the island part of China, breaking with long-standing US policy. Trump asked for an emergency meeting with lawmakers but has said he will let the bill become law Jan. 1.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+     "url": "https://axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "outlet": "TechSpot",
+     "title": "Trump will let AI chip export bill become law but warns it could trigger World War III",
+     "url": "https://www.techspot.com/news/115123-trump-ai-chip-export-bill-become-law-but.html"
+    }
+   ],
+   "added": "2026-12-29T11:54:25Z",
+   "storyId": "2026-12-27-trump-chip-bill-law-unsigned"
+  },
+  {
+   "id": "fed-2026-12-27-sanders-this-week",
+   "date": "2026-12-27",
+   "branch": "cong",
+   "who": "Sen. Bernie Sanders",
+   "role": "Senator, Vermont",
+   "party": "I",
+   "chamber": "Senate",
+   "kind": "Remarks",
+   "headline": "Sanders tells ABC's 'This Week' Congress must pass AI guardrails now, not after years of hearings",
+   "summary": "On ABC's This Week, Sanders urged Congress to act with the urgency of the moment on AI safety rules, saying he cares less about process than speed and that companies' greed cannot be allowed to endanger humanity. He was responding to warnings from Anthropic CEO Dario Amodei, who has proposed speed limits on AI.",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "title": "Bernie Sanders urges immediate action on AI safety regulations",
+     "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/"
+    },
+    {
+     "outlet": "The Hill (via Yahoo News)",
+     "title": "Sanders calls for immediate AI regulation, stresses 'urgency of the moment'",
+     "url": "https://www.yahoo.com/news/politics/articles/sanders-calls-immediate-ai-regulation-024324710.html"
+    }
+   ],
+   "added": "2026-12-29T11:54:25Z"
   },
   {
    "id": "fed-2026-12-24-trump-will-sign-chip-bill",
@@ -687,6 +743,16 @@
     {
      "outlet": "House Democratic Leader (statement)",
      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
+    },
+    {
+     "outlet": "Roll Call",
+     "title": "Jeffries unveils Democrats' AI 'bill of rights' framework",
+     "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+    },
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "House Democrats release AI Bill of Rights ahead of next Congress",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/"
     }
    ]
   },

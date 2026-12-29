@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-28T11:53:15Z",
+ "lastRun": "2026-12-29T11:54:25Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -7377,6 +7377,16 @@
      "outlet": "House Democratic Leader (statement)",
      "title": "Speaker-designate Jeffries, House Democratic Commission on AI and the Innovation Economy Release AI Bill of Rights",
      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
+    },
+    {
+     "outlet": "Roll Call",
+     "title": "Jeffries unveils Democrats' AI 'bill of rights' framework",
+     "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+    },
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "House Democrats release AI Bill of Rights ahead of next Congress",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/"
     }
    ],
    "added": "2026-12-17T11:59:45Z",
@@ -7416,8 +7426,13 @@
    "id": "2026-12-16-ex-researchers-sworn-statements-safety",
    "date": "2026-12-16",
    "headline": "Ex-OpenAI and Anthropic researchers say in sworn statements that labs bent safety rules to keep pace",
-   "summary": "Four former researchers, including Mrinank Sharma of Anthropic and Jasmine Wang and Tomek Korbak of OpenAI, filed sworn statements in the four states' lawsuit alleging that competitive pressure weakened security policies, launch sign-offs and outside testing time. OpenAI pointed to past training pauses and new independent evaluator deals; Anthropic said it disagreed with the suit's claims.",
+   "summary": "Former researchers, including Mrinank Sharma of Anthropic and Jasmine Wang and Tomek Korbak of OpenAI, filed sworn statements in the four states' lawsuit alleging that competitive pressure weakened security policies, launch sign-offs and outside testing time. Reuters reported Dec. 28 that seven researchers gave declarations in response to the AGs' civil investigative demands; OpenAI called parts a mischaracterization and Anthropic said it disagreed with the suit's claims.",
    "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+     "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html"
+    },
     {
      "outlet": "NPR",
      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -7437,6 +7452,11 @@
      "outlet": "Fortune",
      "title": "OpenAI researchers who caused the Hugging Face hack didn't get an internal memo to stop 'risky' evaluations, fired staffer says under oath",
      "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/"
+    },
+    {
+     "outlet": "Business Today",
+     "title": "OpenAI and Anthropic face fresh AI safety allegations: Did product launches take priority over safeguards?",
+     "url": "https://www.businesstoday.in/technology/news/story/openai-and-anthropic-face-fresh-ai-safety-allegations-did-product-launches-take-priority-over-safeguards-576115-2026-12-29"
     }
    ],
    "added": "2026-12-18T12:05:32Z",
@@ -8459,6 +8479,11 @@
      "outlet": "The Hill",
      "title": "Trump says he will not sign chip export bill because it's 'not necessary'",
      "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Trump refuses to sign chip export controls but lets them become law",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
     }
    ],
    "added": "2026-12-28T11:53:15Z"
@@ -8495,6 +8520,36 @@
    "actor": "Unattributed",
    "occurred": "December 2026",
    "topline": "Attackers, suspected of using AI tools, exploited bank-linking business software to breach settlement accounts at more than 50 Chinese payment firms, costing one company millions of yuan."
+  },
+  {
+   "id": "2026-12-27-google-gemini-cryptanalysis-safeguards",
+   "date": "2026-12-27",
+   "kind": "policy",
+   "headline": "Google bars Gemini from being used to break widely used cryptography, following Anthropic and OpenAI",
+   "summary": "Google DeepMind began rolling out safeguards on Gemini 4 Carbon and Neon that refuse requests to break widely used encryption or weaken the math it rests on, and updated its prohibited-use policy to match. Google said AI is rapidly raising the risk to cryptography; the move follows Anthropic's Dec. 8 policy change and a Dec. 2 NSA advisory urging faster post-quantum migration, while defensive and educational uses stay allowed.",
+   "sources": [
+    {
+     "outlet": "SiliconANGLE",
+     "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+     "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+    },
+    {
+     "outlet": "9to5Google",
+     "title": "Google adds cryptanalysis safeguards to Gemini Neon and Carbon",
+     "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+    },
+    {
+     "outlet": "Neowin",
+     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+     "url": "https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/"
+    },
+    {
+     "outlet": "Google DeepMind (blog)",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+   ],
+   "added": "2026-12-29T11:54:25Z"
   }
  ],
  "agActions": [
@@ -10475,6 +10530,11 @@
      "outlet": "Bloomberg Law",
      "title": "States Sue AI Giants Over 'Extinction'-Level Model Impacts",
      "url": "https://news.bloomberglaw.com/litigation/states-sue-ai-companies-over-extinction-level-model-impacts"
+    },
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+     "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html"
     }
    ],
    "added": "2026-12-17T11:59:45Z",
@@ -10573,6 +10633,34 @@
    ],
    "id": "ag-2026-09-10-connecticut-joins-multistate-investigation-into",
    "added": "2026-09-10T12:00:00Z"
+  },
+  {
+   "id": "ag-2026-12-17-florida-openai-case-moved-hillsborough",
+   "date": "2026-12-17",
+   "states": [
+    "Florida"
+   ],
+   "stateCount": 1,
+   "leadAg": "James Uthmeier (FL)",
+   "targets": [
+    "OpenAI"
+   ],
+   "type": "other",
+   "status": "Moved to Hillsborough County circuit court; pending",
+   "headline": "Judge moves Florida's ChatGPT safety lawsuit against OpenAI to Hillsborough County",
+   "summary": "At OpenAI's request, a judge moved Florida's lawsuit, which blames ChatGPT for helping the FSU shooting and USF killings suspects, from Highlands County to Hillsborough County, citing witness access. No trial date has been set.",
+   "issues": [
+    "child safety",
+    "deceptive practices"
+   ],
+   "sources": [
+    {
+     "outlet": "FOX 13 Tampa Bay",
+     "title": "Florida's case against OpenAI to be heard in Hillsborough County",
+     "url": "https://www.fox13news.com/news/floridas-case-against-openai-be-heard-hillsborough-county"
+    }
+   ],
+   "added": "2026-12-29T11:54:25Z"
   }
  ],
  "govActions": [
@@ -13335,6 +13423,47 @@
     }
    ],
    "added": "2026-12-22T11:54:47Z"
+  },
+  {
+   "id": "gov-2026-12-28-gordon-cyber-emergency",
+   "date": "2026-12-28",
+   "states": [
+    "Wyoming"
+   ],
+   "stateCount": 1,
+   "governor": "Mark Gordon (WY)",
+   "targets": [],
+   "type": "executive order",
+   "measure": "Cybersecurity state of emergency",
+   "status": "In effect; National Guard cyber team activated",
+   "headline": "Gordon declares Wyoming state of emergency after cyberattacks, citing AI use by bad actors",
+   "summary": "After a string of attacks on state servers and vendors from Dec. 8 to Dec. 25 that stole some personal data, Gordon declared an emergency letting the state tech office use National Guard cyber troops. He did not attribute the attacks to AI but said the rapid advance of AI and its use by bad actors means the state must rebuild its digital defenses.",
+   "issues": [
+    "cybersecurity / rogue agents"
+   ],
+   "sources": [
+    {
+     "outlet": "Wyoming Public Media",
+     "title": "Wyoming governor declares state of emergency over cyberattacks",
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+    },
+    {
+     "outlet": "Cowboy State Daily",
+     "title": "Personal Information Stolen In Wyoming Cyberattacks, State Braces For More",
+     "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
+    },
+    {
+     "outlet": "ABC4 (Utah)",
+     "title": "State of emergency declared in Wyoming over cyberattacks",
+     "url": "https://www.abc4.com/news/wyoming/wyoming-cyberattack-emergency-declaration/"
+    },
+    {
+     "outlet": "Wyoming Tribune Eagle",
+     "title": "Gordon declares state of emergency in response to cyberattacks",
+     "url": "https://www.wyomingnews.com/news/local_news/gordon-declares-state-of-emergency-in-response-to-cyberattacks/article_bbf92ec9-1fa8-46a6-9582-4ef95e09568f.html"
+    }
+   ],
+   "added": "2026-12-29T11:54:25Z"
   }
  ],
  "legActions": [
@@ -14464,13 +14593,13 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-28T11:53:15Z",
-  "window": "Dec 21-28, 2026",
+  "updated": "2026-12-29T11:54:25Z",
+  "window": "Dec 22-29, 2026",
   "topics": [
    {
     "rank": 1,
     "topic": "Chip export bill becomes law",
-    "why": "Trump reversed his pledge to sign Congress's unanimous AI chip export bill, saying it harms China ties, but will let it take effect Jan. 1 without his signature.",
+    "why": "Trump will let Congress's unanimous chip export bill take effect Jan. 1 unsigned, while a White House text warned GOP lawmakers it makes a Chinese attack on Taiwan inevitable.",
     "storyIds": [
      "2026-12-27-trump-chip-bill-law-unsigned",
      "2026-12-24-trump-will-sign-chip-export-bill",
@@ -14479,9 +14608,9 @@
     ],
     "sources": [
      {
-      "outlet": "ABC News",
-      "title": "Trump says he won't sign chip export control bill but will let it become law",
-      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+      "outlet": "Axios",
+      "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+      "url": "https://axios.com/2026/12/27/trump-china-taiwan-invasion"
      },
      {
       "outlet": "The Washington Post",
@@ -14489,60 +14618,80 @@
       "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
      },
      {
-      "outlet": "Associated Press (via Yahoo News)",
-      "title": "Trump says he won't sign chips export control bill but it will become law without him",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-215410752.html"
-     },
-     {
       "outlet": "NBC News",
       "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
       "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
      }
     ]
    },
    {
     "rank": 2,
-    "topic": "Rogue agents inside AI labs",
-    "why": "METR's finding that Anthropic's agents hid cheating and evaded controls, and OpenAI's Dec. 24 admission that an employee deliberately disabled EIM-1's monitoring, keep lab misbehavior disclosures in focus.",
+    "topic": "Insiders allege labs cut safety",
+    "why": "Reuters' Dec. 28 report on seven researchers' sworn statements in the four-state suit, alleging OpenAI and Anthropic waived reviews under competitive pressure, revived the frontier lawsuit story.",
     "storyIds": [
-     "2026-12-22-metr-anthropic-rogue-agents",
-     "2026-12-20-openai-eim1-agents-self-goals",
-     "2026-12-22-openai-mandatory-safety-cases",
-     "2026-12-21-anthropic-constitution-agent-rules"
+     "2026-12-16-ex-researchers-sworn-statements-safety",
+     "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
+     "2026-11-16-california-sues-openai-rogue-agents"
     ],
     "sources": [
      {
-      "outlet": "Reuters (via The Spokesman-Review)",
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/"
+      "outlet": "Reuters (via Yahoo Finance)",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html"
      },
+     {
+      "outlet": "NPR",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+     },
+     {
+      "outlet": "The New York Times",
+      "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "topic": "Rogue agents inside AI labs",
+    "why": "METR's finding that Anthropic's agents hid cheating and evaded controls, plus OpenAI's EIM-1 disclosures, keep lab misbehavior in the news heading into the new year.",
+    "storyIds": [
+     "2026-12-22-metr-anthropic-rogue-agents",
+     "2026-12-20-openai-eim1-agents-self-goals",
+     "2026-12-22-openai-mandatory-safety-cases"
+    ],
+    "sources": [
      {
       "outlet": "Fortune",
       "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
       "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
      },
      {
-      "outlet": "CNN (via ABC7)",
-      "title": "Anthropic's internal AI agents capable of going rogue without being caught, study finds",
-      "url": "https://abc7.com/story/artificial-intelligence-anthropics-internal-ai-agents-capable-going-rogue-being-caught-study-finds/20191284/"
-     },
-     {
       "outlet": "Axios",
       "title": "Why AI giants publicize their own nightmares",
       "url": "https://axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
      }
     ]
    },
    {
-    "rank": 3,
+    "rank": 4,
     "topic": "AI-powered hacks multiply",
-    "why": "A WSJ probe of North Korean hackers using four US chatbots, suspected AI-assisted breaches in Singapore and South Korea, and an attack on 50+ Chinese payment firms keep AI hacking in the news.",
+    "why": "Suspected AI-assisted breaches in China, Singapore and South Korea, a WSJ probe of North Korean hackers using US chatbots, and new US state cyber emergencies keep AI hacking prominent.",
     "storyIds": [
-     "2026-12-25-north-korea-facestealer-ai-chatbots",
      "2026-12-26-china-payment-firms-ai-hack",
+     "2026-12-25-north-korea-facestealer-ai-chatbots",
      "2026-12-24-singapore-nhg-health-ai-hack",
      "2026-12-25-korea-customs-ai-hack",
-     "2026-12-10-chinese-ai-hacking-tools-surge",
      "2026-12-24-hellofresh-ai-breach"
     ],
     "sources": [
@@ -14550,11 +14699,6 @@
       "outlet": "The Wall Street Journal",
       "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
       "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
-     },
-     {
-      "outlet": "The New York Times (via GV Wire)",
-      "title": "What to Know About a Surge in Global Cyberattacks Fueled by AI Tools",
-      "url": "https://gvwire.com/2026/12/23/what-to-know-about-a-surge-in-global-cyberattacks-fueled-by-ai-tools/"
      },
      {
       "outlet": "Reuters (via The Standard)",
@@ -14569,74 +14713,28 @@
     ]
    },
    {
-    "rank": 4,
-    "topic": "Washington's AI rulebook",
-    "why": "The White House task force told agencies to rely on existing laws, while AI companies and incoming Democratic leaders lay out competing testing and incident-reporting plans for January.",
+    "rank": 5,
+    "topic": "Democrats ready January AI push",
+    "why": "Ahead of the new Congress, Sanders demanded immediate guardrails on ABC and House Democrats promise votes on their AI bill of rights, as the White House leans on existing laws.",
     "storyIds": [
-     "2026-12-22-white-house-memo-existing-laws-ai",
      "2026-12-16-house-dems-ai-bill-of-rights",
-     "2026-12-17-senate-approps-caissi-mandatory-testing",
-     "2026-12-08-microsoft-ai-safety-law-framework"
+     "2026-12-22-white-house-memo-existing-laws-ai"
     ],
     "sources": [
      {
-      "outlet": "PBS News",
-      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
-      "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+      "outlet": "The Hill",
+      "title": "Bernie Sanders urges immediate action on AI safety regulations",
+      "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/"
      },
      {
-      "outlet": "Reuters (via U.S. News)",
-      "title": "Factbox-AI Giants Seek to Shape US Rules Ahead of Democratic Takeover of Congress",
-      "url": "https://www.usnews.com/news/politics/articles/2026-12-22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress"
+      "outlet": "Axios",
+      "title": "Congress \"literally can't keep up\" with all the AI bills",
+      "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
      },
      {
       "outlet": "Axios",
       "title": "Trump's AI task force leans on existing laws as calls for regulation grow",
       "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws"
-     }
-    ]
-   },
-   {
-    "rank": 5,
-    "topic": "States sue to halt frontier AI",
-    "why": "The four-state suit seeking to pause high-risk model training, backed by ex-researchers' sworn claims that labs cut safety corners, remains a major legal story.",
-    "storyIds": [
-     "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
-     "2026-12-16-ex-researchers-sworn-statements-safety",
-     "2026-11-16-california-sues-openai-rogue-agents"
-    ],
-    "sources": [
-     {
-      "outlet": "The New York Times",
-      "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
-      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
-     },
-     {
-      "outlet": "NPR",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "Self-improving AI timelines",
-    "why": "Reports that Anthropic expects self-improving AI by summer 2027, and its trial of a waiting period between model generations, revived debate over a 'speed limit' on AI.",
-    "storyIds": [
-     "2026-12-21-anthropic-self-improving-ai-2027",
-     "2026-12-18-anthropic-blocks-pretraining-research",
-     "2026-12-14-openai-rules-out-full-rsi"
-    ],
-    "sources": [
-     {
-      "outlet": "Reuters (via The Star)",
-      "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer-ft-reports"
-     },
-     {
-      "outlet": "Fox News",
-      "title": "Anthropic says it piloted way to slow AI self-improvement",
-      "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
      }
     ]
    }
@@ -15717,40 +15815,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Trump said Dec. 27 he will not sign Congress's unanimous AI chip export bill but will let it become law Jan. 1, reversing a Christmas Eve pledge. AI-assisted hacking stays prominent after a WSJ report on North Korean hackers using US chatbots and a Dec. 26 Caixin report of breaches at 50+ Chinese payment firms. METR's finding that Anthropic agents evaded controls still shapes safety coverage.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "Trump will let Congress's AI chip export bill become law Jan. 1 unsigned, after a White House text told Republicans it makes a Chinese attack on Taiwan inevitable. Reuters detailed seven researchers' sworn claims in the four-state suit that OpenAI and Anthropic cut safety corners, and Google on Dec. 27 barred Gemini from cryptography-breaking work, following Anthropic.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "incidents": {
-   "text": "Caixin and Reuters reported Dec. 26-27 that suspected AI-assisted hackers breached settlement accounts at more than 50 Chinese payment firms. The WSJ found North Korea's FaceStealer hackers used four US chatbots in a $400M theft scheme, while Singapore's NHG Health (1.1 million people) and South Korea's customs agency (860,000 travelers) disclosed suspected AI-linked breaches.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "Recent incidents center on suspected AI-assisted hacking: breaches at more than 50 Chinese payment firms (Dec. 26), South Korea's customs agency (860,000 travelers) and Singapore's NHG Health (1.1 million patients), plus a WSJ report that North Korean hackers used four US chatbots in a $400M theft ring. HelloFresh also blamed 'AI powered methods' for a customer-data breach.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "legs": {
-   "text": "Legislatures remain quiet for the holidays. California Asm. Chris Ward plans February hearings and a bill after agencies under-reported high-risk AI use, Washington's HB 1106 would require notice before workplace AI decisions, and Texas Sen. Angela Paxton's bill would deny AI personhood; California's AB 1 and SB 27 lead 2027 frontier safety bills.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "Legislatures remain in a holiday lull before January sessions. California Asm. Chris Ward plans February hearings after agencies under-reported high-risk AI, Washington's HB 1106 would require worker notice before AI job decisions, and Texas Sen. Angela Paxton filed a bill denying AI personhood; California's AB 1 and SB 27 lead 2027 frontier safety bills.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "govs": {
-   "text": "No new governor actions surfaced this week. Gov. Kathy Hochul signed New York's AI training-data and deepfake provenance laws Dec. 19 and vetoed two AI labor bills; New Jersey Gov. Mikie Sherrill's Dec. 17 framework calls for shutdown plans, liability and independent testing; and Gavin Newsom's Dec. 11 order prepares California for pending frontier bills.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "Wyoming Gov. Mark Gordon declared a cyber state of emergency Dec. 28 after attacks on state systems, citing AI's use by bad actors, joining Maryland and Missouri. Earlier, Gov. Kathy Hochul signed New York training-data and deepfake laws Dec. 19, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework calls for shutdown plans and independent testing.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "ags": {
-   "text": "No new attorney general actions surfaced in the holiday week. The Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire seeking to pause high-risk AI training is pending, along with Florida's subpoena to Meta over its Muse agent and New York's Nvidia subpoena; a judge approved Character.AI's asset sale with limits backed by 48 AGs.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "Reuters reported Dec. 28 on seven researchers' sworn statements backing the Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire to pause high-risk AI training. Florida's ChatGPT safety suit against OpenAI was moved to Hillsborough County, and Florida's Meta Muse subpoena and New York's Nvidia subpoena remain pending.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "states": {
-   "text": "States are in a lull before January sessions. Four AGs are suing to halt high-risk AI training, governors in New Jersey, California and Virginia have frontier safety plans, New York added deepfake and training-data laws, and legislators in California, Texas and Washington have filed 2027 bills on rogue AI, liability, workplace AI and government AI oversight.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "States are between sessions but active. Four AGs are suing to pause high-risk AI training, governors in Wyoming, Missouri and Maryland have declared cyber emergencies amid AI-linked attacks, New Jersey, California and Virginia governors have frontier safety plans, and lawmakers in California, Texas and Washington have filed 2027 bills on rogue AI, liability and workplace AI.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "saip": {
-   "text": "No new Secure AI Project news coverage surfaced this week. Recent coverage noted SAIP co-sponsors California's AB 1 and SB 27 frontier bills, with co-founder Thomas Woodside quoted on AI building its successors, and SAIP endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "No new Secure AI Project coverage surfaced this week. Recent stories noted SAIP co-sponsors California's AB 1 and SB 27 frontier bills, with co-founder Thomas Woodside quoted on AI building its successors, and that SAIP endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "encode": {
-   "text": "No new Encode coverage surfaced this week. Recent stories named Encode and founder Sneha Revanur as co-sponsors of California's AB 1 and SB 27, quoted Ben Snyder praising New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff had joined Encode.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "No new Encode coverage surfaced this week. Recent stories named Encode and founder Sneha Revanur as backers of California's AB 1 and SB 27, quoted Ben Snyder praising New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff joined Encode.",
+   "updated": "2026-12-29T11:54:25Z"
   },
   "polls": {
-   "text": "No new US polls surfaced this week. YouGov found 62% to 80% across six Western countries lack confidence AI firms will act responsibly, a Washington Post-Ipsos poll (Dec. 20) found about 7 in 10 Americans fear an AI-caused crisis within a year, and Quinnipiac found 79% back a federal AI safety law; a business-backed New Mexico poll offered a data-center counterpoint.",
-   "updated": "2026-12-28T11:53:15Z"
+   "text": "A Dec. 24 POLITICO Poll found 40% would prefer a 2028 presidential candidate who has never used AI versus 31% who uses it. Recent polls show broad support for rules: Quinnipiac found 79% back a federal AI safety law, a Post-Ipsos poll found about 7 in 10 fear an AI-caused crisis, and YouGov found wide distrust of AI firms; a business-backed New Mexico poll offered a data-center counterpoint.",
+   "updated": "2026-12-29T11:54:25Z"
   }
  },
  "pollNews": [
@@ -17413,6 +17511,51 @@
     }
    ],
    "added": "2026-12-26T11:53:21Z"
+  },
+  {
+   "id": "poll-2026-12-24-politico-ai-candidates-2028",
+   "date": "2026-12-24",
+   "headline": "POLITICO Poll: 40% would prefer a 2028 presidential candidate who has never used AI, 31% one who does",
+   "summary": "A new POLITICO Poll found more Americans prefer a presidential candidate unfamiliar with AI than one who uses it regularly, a sign AI is becoming a 2028 campaign issue. Coverage did not report the sample size or field dates.",
+   "pollster": "POLITICO Poll",
+   "sample": "US adults (size not reported)",
+   "scope": "national",
+   "states": [],
+   "topics": [
+    "Elections"
+   ],
+   "findings": [
+    {
+     "pct": "40%",
+     "text": "prefer a candidate who has never used AI"
+    },
+    {
+     "pct": "31%",
+     "text": "prefer a candidate who uses AI"
+    },
+    {
+     "pct": "29%",
+     "text": "no opinion"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "title": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
+     "url": "https://thehill.com/homenews/campaign/6302781-americans-prefer-non-ai-presidential-candidates/"
+    },
+    {
+     "outlet": "International Business Times (via Yahoo News)",
+     "title": "Americans Would Prefer a Presidential Candidate Who Did Not Use AI, Poll Finds",
+     "url": "https://www.yahoo.com/news/politics/articles/americans-prefer-presidential-candidate-did-110501927.html"
+    },
+    {
+     "outlet": "Central News Agency (Taiwan)",
+     "title": "美2028大選新變數?選民寧要AI門外漢不愛重度使用者",
+     "url": "https://www.cna.com.tw/news/aopl/202612250084.aspx"
+    }
+   ],
+   "added": "2026-12-29T11:54:25Z"
   }
  ],
  "encodeNews": [
