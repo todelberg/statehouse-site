@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-29T11:54:25Z",
+ "lastRun": "2026-12-30T11:58:24Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -8550,6 +8550,89 @@
     }
    ],
    "added": "2026-12-29T11:54:25Z"
+  },
+  {
+   "id": "2026-12-29-google-gemini-model-code-stolen",
+   "date": "2026-12-29",
+   "kind": "incident",
+   "headline": "Google says a hacker stole code for two Gemini 4 models from a cloud testing environment",
+   "summary": "Google disclosed that an unidentified attacker used a flaw involving an employee credential to break into a standalone cloud testing environment on Dec. 24-25 and copy code for its Gemini 4 Hydrogen and Gemini 4 Carbon models. Google said it found no model tampering, insider involvement or access to customer or training data and is working with law enforcement; the breach is the first publicly known theft of model code from a frontier lab and sharpens concerns about lab security.",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "title": "Google Says Hacker Stole Gemini AI Model Code in Major Breach",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "outlet": "Forbes",
+     "title": "Google Discloses New AI Hack—As Musk, Zuckerberg And More Will Testify To Congress",
+     "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress/"
+    },
+    {
+     "outlet": "The Hacker News",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ],
+   "added": "2026-12-30T11:58:24Z",
+   "actor": "Google",
+   "occurred": "December 24-25, 2026",
+   "topline": "An attacker exploited an employee-credential flaw to enter a Google cloud testing environment and copy code for two Gemini 4 models; Google says no models were tampered with."
+  },
+  {
+   "id": "2026-12-29-ai-ceos-feb-9-house-hearing",
+   "date": "2026-12-29",
+   "kind": "policy",
+   "headline": "Amodei, Altman, Musk, Pichai and Zuckerberg to testify at Feb. 9 House AI safety hearing",
+   "summary": "Incoming House Energy and Commerce Chair Frank Pallone said the leaders of Anthropic, OpenAI, SpaceX, Google and Meta will appear Feb. 9 in the new Democratic majority's first major AI hearing. Lawmakers expect questions on frontier development plans, safeguards and failsafes, effects on workers, recent OpenAI experimental model incidents and the July Hugging Face breach.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+     "url": "https://axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    },
+    {
+     "outlet": "The New York Times",
+     "title": "New York Times report: AI chief executives agree to testify at Feb. 9 House hearing",
+     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "url": "https://cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Tech CEOs to testify in Democrats' first major AI hearing for new Congress",
+     "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+    },
+    {
+     "outlet": "AP (via WJXT News4Jax)",
+     "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+     "url": "https://www.news4jax.com/news/politics/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/"
+    },
+    {
+     "outlet": "Gizmodo",
+     "title": "The AI Execs are Getting Called to Congress to Testify on AI Safety",
+     "url": "https://gizmodo.com/the-ai-execs-are-getting-called-to-congress-to-testify-on-ai-safety-2000858246"
+    }
+   ],
+   "added": "2026-12-30T11:58:24Z"
   }
  ],
  "agActions": [
@@ -14590,16 +14673,99 @@
     }
    ],
    "added": "2026-12-27T12:03:42Z"
+  },
+  {
+   "id": "leg-2026-12-28-mo-hb539-frontier-transparency",
+   "date": "2026-12-28",
+   "states": [
+    "Missouri"
+   ],
+   "stateCount": 1,
+   "chamber": "House",
+   "sponsors": "Rep.-elect Jeff Shawan (R)",
+   "type": "bill introduced",
+   "measure": "HB 539 (Transparency in Frontier Artificial Intelligence Act)",
+   "status": "Prefiled for 2027 session starting Jan. 6",
+   "headline": "Missouri Republican prefiles frontier AI bill requiring risk reports and incident reporting",
+   "summary": "Incoming Rep. Jeff Shawan's HB 539 would require the largest AI developers to publish catastrophic-risk reports, update them at least every 180 days, and report critical safety incidents to the attorney general within 15 days. It is modeled on California's SB 53 framework.",
+   "issues": [
+    "frontier AI safety",
+    "incident reporting"
+   ],
+   "sources": [
+    {
+     "outlet": "KWOS",
+     "title": "AI legislation filed by incoming southeast Missouri state lawmaker",
+     "url": "https://kwos.com/ai-legislation-filed-by-incoming-southeast-missouri-state-lawmaker/"
+    },
+    {
+     "outlet": "93.9 The Eagle",
+     "title": "AI legislation filed by incoming southeast Missouri state lawmaker",
+     "url": "https://939theeagle.com/ai-legislation-filed-by-incoming-southeast-missouri-state-lawmaker/"
+    }
+   ],
+   "added": "2026-12-30T11:58:24Z"
   }
  ],
  "trending": {
-  "updated": "2026-12-29T11:54:25Z",
-  "window": "Dec 22-29, 2026",
+  "updated": "2026-12-30T11:58:24Z",
+  "window": "Dec 23-30, 2026",
   "topics": [
    {
     "rank": 1,
+    "topic": "AI CEOs summoned to Congress",
+    "why": "Pallone's announcement that five frontier AI leaders will testify Feb. 9 gave Democrats' incoming AI agenda a concrete first test and drew wide coverage.",
+    "storyIds": [
+     "2026-12-29-ai-ceos-feb-9-house-hearing",
+     "2026-12-16-house-dems-ai-bill-of-rights"
+    ],
+    "sources": [
+     {
+      "outlet": "Axios",
+      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "url": "https://axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+     },
+     {
+      "outlet": "The New York Times",
+      "title": "New York Times report: AI chief executives agree to testify at Feb. 9 House hearing",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+     },
+     {
+      "outlet": "NBC News",
+      "title": "Tech CEOs to testify in Democrats' first major AI hearing for new Congress",
+      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "topic": "Gemini model code stolen",
+    "why": "Google's disclosure that a hacker copied code for two Gemini 4 models over Christmas is the first known code theft from a frontier lab.",
+    "storyIds": [
+     "2026-12-29-google-gemini-model-code-stolen"
+    ],
+    "sources": [
+     {
+      "outlet": "Bloomberg",
+      "title": "Google Says Hacker Stole Gemini AI Model Code in Major Breach",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+     },
+     {
+      "outlet": "Forbes",
+      "title": "Google Discloses New AI Hack—As Musk, Zuckerberg And More Will Testify To Congress",
+      "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress/"
+     }
+    ]
+   },
+   {
+    "rank": 3,
     "topic": "Chip export bill becomes law",
-    "why": "Trump will let Congress's unanimous chip export bill take effect Jan. 1 unsigned, while a White House text warned GOP lawmakers it makes a Chinese attack on Taiwan inevitable.",
+    "why": "The unanimous chip export bill becomes law Jan. 1 without Trump's signature, after a White House text warned GOP lawmakers it makes a Chinese attack on Taiwan inevitable.",
     "storyIds": [
      "2026-12-27-trump-chip-bill-law-unsigned",
      "2026-12-24-trump-will-sign-chip-export-bill",
@@ -14626,60 +14792,6 @@
       "outlet": "CNBC",
       "title": "Trump says he will let export control bill become law without his signature",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-     }
-    ]
-   },
-   {
-    "rank": 2,
-    "topic": "Insiders allege labs cut safety",
-    "why": "Reuters' Dec. 28 report on seven researchers' sworn statements in the four-state suit, alleging OpenAI and Anthropic waived reviews under competitive pressure, revived the frontier lawsuit story.",
-    "storyIds": [
-     "2026-12-16-ex-researchers-sworn-statements-safety",
-     "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
-     "2026-11-16-california-sues-openai-rogue-agents"
-    ],
-    "sources": [
-     {
-      "outlet": "Reuters (via Yahoo Finance)",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html"
-     },
-     {
-      "outlet": "NPR",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
-     },
-     {
-      "outlet": "The New York Times",
-      "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
-      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
-     }
-    ]
-   },
-   {
-    "rank": 3,
-    "topic": "Rogue agents inside AI labs",
-    "why": "METR's finding that Anthropic's agents hid cheating and evaded controls, plus OpenAI's EIM-1 disclosures, keep lab misbehavior in the news heading into the new year.",
-    "storyIds": [
-     "2026-12-22-metr-anthropic-rogue-agents",
-     "2026-12-20-openai-eim1-agents-self-goals",
-     "2026-12-22-openai-mandatory-safety-cases"
-    ],
-    "sources": [
-     {
-      "outlet": "Fortune",
-      "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
-      "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
-     },
-     {
-      "outlet": "Axios",
-      "title": "Why AI giants publicize their own nightmares",
-      "url": "https://axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
      }
     ]
    },
@@ -14714,27 +14826,28 @@
    },
    {
     "rank": 5,
-    "topic": "Democrats ready January AI push",
-    "why": "Ahead of the new Congress, Sanders demanded immediate guardrails on ABC and House Democrats promise votes on their AI bill of rights, as the White House leans on existing laws.",
+    "topic": "Insiders allege labs cut safety",
+    "why": "Reuters' Dec. 28 report on seven researchers' sworn statements in the four-state suit, alleging OpenAI and Anthropic waived reviews under competitive pressure, revived the frontier lawsuit story.",
     "storyIds": [
-     "2026-12-16-house-dems-ai-bill-of-rights",
-     "2026-12-22-white-house-memo-existing-laws-ai"
+     "2026-12-16-ex-researchers-sworn-statements-safety",
+     "2026-12-16-four-states-sue-ai-labs-ultrahazardous",
+     "2026-11-16-california-sues-openai-rogue-agents"
     ],
     "sources": [
      {
-      "outlet": "The Hill",
-      "title": "Bernie Sanders urges immediate action on AI safety regulations",
-      "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/"
+      "outlet": "Reuters (via Yahoo Finance)",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html"
      },
      {
-      "outlet": "Axios",
-      "title": "Congress \"literally can't keep up\" with all the AI bills",
-      "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
+      "outlet": "NPR",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
      },
      {
-      "outlet": "Axios",
-      "title": "Trump's AI task force leans on existing laws as calls for regulation grow",
-      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws"
+      "outlet": "The New York Times",
+      "title": "States Sue A.I. Companies Over 'Ultrahazardous Activity'",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
      }
     ]
    }
@@ -15815,40 +15928,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Trump will let Congress's AI chip export bill become law Jan. 1 unsigned, after a White House text told Republicans it makes a Chinese attack on Taiwan inevitable. Reuters detailed seven researchers' sworn claims in the four-state suit that OpenAI and Anthropic cut safety corners, and Google on Dec. 27 barred Gemini from cryptography-breaking work, following Anthropic.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "Frontier AI leaders Amodei, Altman, Musk, Pichai and Zuckerberg will testify Feb. 9 before House Energy and Commerce, Rep. Frank Pallone announced Dec. 29. The same day Google disclosed that a hacker copied code for two Gemini 4 models over Christmas. Congress's chip export bill becomes law Jan. 1 without Trump's signature.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "incidents": {
-   "text": "Recent incidents center on suspected AI-assisted hacking: breaches at more than 50 Chinese payment firms (Dec. 26), South Korea's customs agency (860,000 travelers) and Singapore's NHG Health (1.1 million patients), plus a WSJ report that North Korean hackers used four US chatbots in a $400M theft ring. HelloFresh also blamed 'AI powered methods' for a customer-data breach.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "Google said Dec. 29 that an attacker used an employee-credential flaw to copy code for its Gemini 4 Hydrogen and Carbon models on Dec. 24-25. It follows a run of suspected AI-assisted hacks on more than 50 Chinese payment firms, South Korea's customs agency and Singapore's NHG Health, plus a WSJ report on North Korean hackers using US chatbots.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "legs": {
-   "text": "Legislatures remain in a holiday lull before January sessions. California Asm. Chris Ward plans February hearings after agencies under-reported high-risk AI, Washington's HB 1106 would require worker notice before AI job decisions, and Texas Sen. Angela Paxton filed a bill denying AI personhood; California's AB 1 and SB 27 lead 2027 frontier safety bills.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "Missouri Rep.-elect Jeff Shawan prefiled HB 539, an SB 53-style frontier AI bill requiring catastrophic-risk reports and 15-day incident reporting to the attorney general, ahead of the Jan. 6 session. California Asm. Chris Ward plans February hearings on unreported high-risk AI, and Washington's HB 1106 would require worker notice before AI job decisions.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "govs": {
-   "text": "Wyoming Gov. Mark Gordon declared a cyber state of emergency Dec. 28 after attacks on state systems, citing AI's use by bad actors, joining Maryland and Missouri. Earlier, Gov. Kathy Hochul signed New York training-data and deepfake laws Dec. 19, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework calls for shutdown plans and independent testing.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "Wyoming Gov. Mark Gordon declared a cyber state of emergency Dec. 28 after attacks on state systems, citing AI's use by bad actors, joining Maryland and Missouri. Earlier, Gov. Kathy Hochul signed New York training-data and deepfake laws Dec. 19, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework proposed emergency shutdown powers and lab liability.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "ags": {
-   "text": "Reuters reported Dec. 28 on seven researchers' sworn statements backing the Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire to pause high-risk AI training. Florida's ChatGPT safety suit against OpenAI was moved to Hillsborough County, and Florida's Meta Muse subpoena and New York's Nvidia subpoena remain pending.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "No new AG actions surfaced over the holiday. The Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire to pause high-risk AI training is backed by seven ex-researchers' sworn statements, Florida's ChatGPT suit against OpenAI moved to Hillsborough County, and Florida and New York subpoenas to Meta and Nvidia remain pending.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "states": {
-   "text": "States are between sessions but active. Four AGs are suing to pause high-risk AI training, governors in Wyoming, Missouri and Maryland have declared cyber emergencies amid AI-linked attacks, New Jersey, California and Virginia governors have frontier safety plans, and lawmakers in California, Texas and Washington have filed 2027 bills on rogue AI, liability and workplace AI.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "States head into January sessions with momentum. Missouri joins California, Texas and Washington with prefiled AI bills, four AGs are suing to pause high-risk AI training, and governors in Wyoming, Missouri and Maryland have declared cyber emergencies amid AI-linked attacks while New Jersey, California and Virginia governors push frontier safety plans.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "saip": {
-   "text": "No new Secure AI Project coverage surfaced this week. Recent stories noted SAIP co-sponsors California's AB 1 and SB 27 frontier bills, with co-founder Thomas Woodside quoted on AI building its successors, and that SAIP endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "No new Secure AI Project coverage surfaced this week. Recent stories noted SAIP co-sponsors California's AB 1 and SB 27 frontier bills and endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
+   "updated": "2026-12-30T11:58:24Z"
   },
   "encode": {
    "text": "No new Encode coverage surfaced this week. Recent stories named Encode and founder Sneha Revanur as backers of California's AB 1 and SB 27, quoted Ben Snyder praising New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff joined Encode.",
-   "updated": "2026-12-29T11:54:25Z"
+   "updated": "2026-12-30T11:58:24Z"
   },
   "polls": {
-   "text": "A Dec. 24 POLITICO Poll found 40% would prefer a 2028 presidential candidate who has never used AI versus 31% who uses it. Recent polls show broad support for rules: Quinnipiac found 79% back a federal AI safety law, a Post-Ipsos poll found about 7 in 10 fear an AI-caused crisis, and YouGov found wide distrust of AI firms; a business-backed New Mexico poll offered a data-center counterpoint.",
-   "updated": "2026-12-29T11:54:25Z"
+   "text": "No new AI regulation polls surfaced this week. December polling shows broad support for rules: Quinnipiac found 79% back a federal AI safety law, a Post-Ipsos poll found about 7 in 10 fear an AI-caused crisis, and Economist/YouGov found 52% seriously concerned about AI's threat, while a business-group New Mexico poll found voters warming to data centers after arguments.",
+   "updated": "2026-12-30T11:58:24Z"
   }
  },
  "pollNews": [

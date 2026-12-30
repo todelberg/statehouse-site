@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "id": "fed-2026-12-29-pallone-ceos-feb-9",
+   "date": "2026-12-29",
+   "branch": "cong",
+   "who": "Rep. Frank Pallone",
+   "role": "Incoming House Energy and Commerce Chair",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Hearing",
+   "headline": "Pallone sets Feb. 9 hearing with Amodei, Altman, Musk, Pichai and Zuckerberg on AI",
+   "summary": "Pallone said the five frontier AI leaders agreed to testify before Energy and Commerce on Feb. 9, with safeguards, failsafes, worker impacts and recent lab incidents expected topics.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+     "url": "https://axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    },
+    {
+     "outlet": "The New York Times",
+     "title": "New York Times report: AI chief executives agree to testify at Feb. 9 House hearing",
+     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "url": "https://cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    }
+   ],
+   "added": "2026-12-30T11:58:24Z",
+   "storyId": "2026-12-29-ai-ceos-feb-9-house-hearing"
+  },
   {
    "id": "fed-2026-12-27-trump-chip-bill-unsigned",
    "date": "2026-12-27",
