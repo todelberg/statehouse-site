@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "id": "fed-2026-12-30-agencies-crypto-ai-guidance",
+   "date": "2026-12-30",
+   "branch": "exec",
+   "who": "NSA, CISA, NIST, ONCD and ODNI",
+   "role": "Joint statement led by the National Security Agency",
+   "party": null,
+   "chamber": "Agency",
+   "kind": "Policy statement",
+   "headline": "NSA-led agencies list encryption most exposed by AI labs' findings and speed up phase-outs",
+   "summary": "Five agencies urged organizations to drop DSA, outdated Diffie-Hellman groups and pairing-based elliptic curves immediately and to move off widely used curves like P-256 soon, citing weaknesses frontier AI labs found. NIST accelerated its deprecation deadlines by as much as eight years.",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "title": "U.S. identifies cryptographic standards most vulnerable to AI",
+     "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
+    },
+    {
+     "outlet": "Nextgov/FCW",
+     "title": "US officials detail cryptography most at risk from recent AI labs' discoveries",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    },
+    {
+     "outlet": "SecurityWeek",
+     "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+    }
+   ],
+   "added": "2026-12-31T11:59:35Z",
+   "storyId": "2026-12-30-us-agencies-crypto-at-risk-ai"
+  },
   {
    "id": "fed-2026-12-29-pallone-ceos-feb-9",
    "date": "2026-12-29",
@@ -31,6 +62,37 @@
    ],
    "added": "2026-12-30T11:58:24Z",
    "storyId": "2026-12-29-ai-ceos-feb-9-house-hearing"
+  },
+  {
+   "id": "fed-2026-12-29-sanders-help-ai-ceos",
+   "date": "2026-12-29",
+   "branch": "cong",
+   "who": "Sen. Bernie Sanders",
+   "role": "Senator, Vermont; incoming Senate HELP Committee chair",
+   "party": "I",
+   "chamber": "Senate",
+   "kind": "Letter",
+   "headline": "Sanders invites Musk, Zuckerberg, Altman, Amodei, Pichai and Nadella to testify on AI risks",
+   "summary": "Sanders wrote to six AI company leaders asking them to testify publicly before the HELP Committee on jobs, privacy, kids' mental health and loss-of-control risks, arguing the public and Congress, not executives, should set AI's course.",
+   "sources": [
+    {
+     "outlet": "The Washington Post",
+     "title": "Sanders invites Big Tech CEOs to testify over AI concerns",
+     "url": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/"
+    },
+    {
+     "outlet": "Becker's Hospital Review",
+     "title": "Bernie Sanders calls 6 AI CEOs to testify before Senate health panel",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/bernie-sanders-calls-6-ai-ceos-to-testify-before-senate-health-panel"
+    },
+    {
+     "outlet": "Sen. Bernie Sanders (statement)",
+     "title": "NEWS: Sanders Calls on AI CEOs to Testify Before HELP Committee",
+     "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/"
+    }
+   ],
+   "added": "2026-12-31T11:59:35Z",
+   "storyId": "2026-12-29-sanders-invites-ai-ceos-help"
   },
   {
    "id": "fed-2026-12-27-trump-chip-bill-unsigned",
