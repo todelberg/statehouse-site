@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "id": "fed-2026-12-31-clayton-labs-hired-auditors",
+   "date": "2026-12-31",
+   "branch": "exec",
+   "who": "Jay Clayton",
+   "role": "White House AI czar, head of the Super Intelligence Force",
+   "party": null,
+   "chamber": "White House",
+   "kind": "Statement",
+   "headline": "Clayton says accord signers hired outside AI safety auditors by the Dec. 31 deadline",
+   "summary": "Clayton told Semafor that OpenAI, Anthropic, Meta and other companies in the voluntary White House accord had hired independent safety auditors and set up assurance teams and board committees on time. Auditor names and findings need not be made public.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "AI labs hire outside safety auditors under White House accord",
+     "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "AI safety auditors are hired, but the results can stay private",
+     "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+    }
+   ],
+   "added": "2027-01-01T11:52:44Z",
+   "storyId": "2026-12-31-ai-labs-hire-safety-auditors-accord"
+  },
   {
    "id": "fed-2026-12-30-agencies-crypto-ai-guidance",
    "date": "2026-12-30",

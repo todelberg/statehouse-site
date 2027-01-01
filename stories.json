@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-31T11:59:35Z",
+ "lastRun": "2027-01-01T11:52:44Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -8579,6 +8579,11 @@
      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
     },
     {
+     "outlet": "NPR",
+     "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+     "url": "https://npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+    },
+    {
      "outlet": "Forbes",
      "title": "Google Discloses New AI Hack—As Musk, Zuckerberg And More Will Testify To Congress",
      "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/google-discloses-new-ai-hack-as-big-tech-execs-including-musk-zuckerberg-will-testify-to-congress/"
@@ -8744,6 +8749,74 @@
     }
    ],
    "added": "2026-12-31T11:59:35Z"
+  },
+  {
+   "id": "2027-01-01-ny-il-frontier-ai-laws-take-effect",
+   "date": "2027-01-01",
+   "headline": "New York's RAISE Act and Illinois' SB 315 take effect, requiring 72-hour AI incident reports",
+   "summary": "Frontier AI developers such as OpenAI, Anthropic, Google and Meta now fall under New York's RAISE Act and Illinois' AI Safety Measures Act, which require published safety frameworks and reports of critical safety incidents to state officials within 72 hours. Illinois fines reach $1 million for a first violation and $3 million for later ones, with independent audits starting in 2028; dozens of other state AI laws on chatbots and automated decisions also began Jan. 1.",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+     "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    },
+    {
+     "outlet": "ABC7 New York",
+     "title": "New York laws in 2027 bring changes to social media, health care, utility bills and worker safety",
+     "url": "https://abc7ny.com/post/new-york-laws-2027-rules-ai-health-care-costs-workers/20213230"
+    },
+    {
+     "outlet": "Tech Times",
+     "title": "Illinois AI Safety Law Starts Friday: Injury-Free Hacks May Go Unreported",
+     "url": "https://www.techtimes.com/articles/333161/20261230/illinois-ai-safety-law-starts-friday-injury-free-hacks-may-go-unreported.htm"
+    },
+    {
+     "outlet": "Broadband Breakfast",
+     "title": "New Year, New AI Rules: States Target Lab Safety, Chatbots and Automated Health Decisions",
+     "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
+    }
+   ],
+   "added": "2027-01-01T11:52:44Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-31-ai-labs-hire-safety-auditors-accord",
+   "date": "2026-12-31",
+   "headline": "Clayton says AI labs hired outside safety auditors by White House accord's Dec. 31 deadline",
+   "summary": "White House AI czar Jay Clayton told Semafor that OpenAI, Anthropic, Meta and other signers of the voluntary accord hired independent safety auditors, named internal assurance teams and set up board committees by the year-end deadline. The firms need not name auditors or publish findings, and no public standard yet defines a 'safe' model; minimum internal control standards are due Jan. 31.",
+   "sources": [
+    {
+     "outlet": "Semafor",
+     "title": "AI labs hire outside safety auditors under White House accord",
+     "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "AI safety auditors are hired, but the results can stay private",
+     "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+    }
+   ],
+   "added": "2027-01-01T11:52:44Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-28-mistral-vibe-sandbox-breach",
+   "date": "2026-12-28",
+   "headline": "Intruder breached Mistral's Vibe agent sandboxes, possibly exposing customer code and secrets",
+   "summary": "Mistral AI told customers an intruder reached a limited number of the cloud sandboxes its Vibe assistant uses to run coding and office tasks in early November, which may have held GitHub source code, uploaded files and session histories. Mistral revoked credentials and urged users to rotate secrets, but has not said how the intruder got in or how many customers were affected.",
+   "sources": [
+    {
+     "outlet": "The Hacker News",
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+   ],
+   "added": "2027-01-01T11:52:44Z",
+   "kind": "incident",
+   "actor": "Mistral AI",
+   "occurred": "November 2026",
+   "topline": "An intruder broke into cloud sandboxes used by Mistral's Vibe AI agent, possibly exposing customers' source code, files and stored secrets."
   }
  ],
  "agActions": [
@@ -14819,8 +14892,8 @@
   }
  ],
  "trending": {
-  "updated": "2026-12-31T11:59:35Z",
-  "window": "Dec 24-31, 2026",
+  "updated": "2027-01-01T11:52:44Z",
+  "window": "Dec 25, 2026-Jan 1, 2027",
   "topics": [
    {
     "rank": 1,
@@ -14850,27 +14923,24 @@
     ]
    },
    {
-    "rank": 2,
-    "topic": "AI threatens encryption",
-    "why": "An NSA-led statement naming the algorithms most exposed by AI labs' cryptanalysis findings, and NIST's faster phase-outs, followed Google and Anthropic curbing their models' code-breaking help.",
+    "topic": "State frontier AI laws kick in",
+    "why": "New York's RAISE Act and Illinois' SB 315 took effect Jan. 1, putting 72-hour incident reporting on frontier labs as dozens of other state AI laws began.",
     "storyIds": [
-     "2026-12-30-us-agencies-crypto-at-risk-ai",
-     "2026-12-27-google-gemini-cryptanalysis-safeguards",
-     "2026-12-08-anthropic-bans-claude-crypto-attacks",
-     "2026-12-02-nsa-tech-giants-post-quantum-warning"
+     "2027-01-01-ny-il-frontier-ai-laws-take-effect"
     ],
     "sources": [
      {
-      "outlet": "Axios",
-      "title": "U.S. identifies cryptographic standards most vulnerable to AI",
-      "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
+      "outlet": "CNBC",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
      },
      {
-      "outlet": "Nextgov/FCW",
-      "title": "US officials detail cryptography most at risk from recent AI labs' discoveries",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+      "outlet": "ABC7 New York",
+      "title": "New York laws in 2027 bring changes to social media, health care, utility bills and worker safety",
+      "url": "https://abc7ny.com/post/new-york-laws-2027-rules-ai-health-care-costs-workers/20213230"
      }
-    ]
+    ],
+    "rank": 2
    },
    {
     "rank": 3,
@@ -14894,40 +14964,60 @@
    },
    {
     "rank": 4,
-    "topic": "Chip export law takes effect",
-    "why": "The unanimous chip export-control bill becomes law Jan. 1 without Trump's signature, barring advanced AI chip sales to China.",
+    "topic": "AI threatens encryption",
+    "why": "An NSA-led statement naming the algorithms most exposed by AI labs' cryptanalysis findings, and NIST's faster phase-outs, followed Google and Anthropic curbing their models' code-breaking help.",
     "storyIds": [
-     "2026-12-27-trump-chip-bill-law-unsigned",
-     "2026-12-24-trump-will-sign-chip-export-bill",
-     "2026-12-21-congress-passes-chip-export-controls"
+     "2026-12-30-us-agencies-crypto-at-risk-ai",
+     "2026-12-27-google-gemini-cryptanalysis-safeguards",
+     "2026-12-08-anthropic-bans-claude-crypto-attacks",
+     "2026-12-02-nsa-tech-giants-post-quantum-warning"
     ],
     "sources": [
      {
-      "outlet": "CBS News",
-      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
-      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+      "outlet": "Axios",
+      "title": "U.S. identifies cryptographic standards most vulnerable to AI",
+      "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
      },
      {
-      "outlet": "The Washington Post",
-      "title": "Trump to let chip export restrictions become law without his signature",
-      "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
-     },
-     {
-      "outlet": "NBC News",
-      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
-      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      "outlet": "Nextgov/FCW",
+      "title": "US officials detail cryptography most at risk from recent AI labs' discoveries",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
      }
     ]
    },
    {
-    "rank": 5,
+    "topic": "White House accord deadlines",
+    "why": "Jay Clayton said labs hired outside safety auditors by the accord's Dec. 31 deadline, though auditors and findings can stay private.",
+    "storyIds": [
+     "2026-12-31-ai-labs-hire-safety-auditors-accord",
+     "2026-12-03-white-house-task-force-safety-deadlines",
+     "2026-12-16-amazon-microsoft-join-wh-accord",
+     "2026-09-29-white-house-ai-self-policing-accord"
+    ],
+    "sources": [
+     {
+      "outlet": "Semafor",
+      "title": "AI labs hire outside safety auditors under White House accord",
+      "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+     },
+     {
+      "outlet": "The Next Web",
+      "title": "AI safety auditors are hired, but the results can stay private",
+      "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+     }
+    ],
+    "rank": 5
+   },
+   {
+    "rank": 6,
     "topic": "AI-powered hacks multiply",
     "why": "Suspected AI-assisted breaches in China, Singapore and South Korea and a WSJ probe of North Korean hackers using US chatbots keep AI hacking in the news.",
     "storyIds": [
      "2026-12-26-china-payment-firms-ai-hack",
      "2026-12-25-north-korea-facestealer-ai-chatbots",
      "2026-12-24-singapore-nhg-health-ai-hack",
-     "2026-12-25-korea-customs-ai-hack"
+     "2026-12-25-korea-customs-ai-hack",
+     "2026-12-28-mistral-vibe-sandbox-breach"
     ],
     "sources": [
      {
@@ -14939,27 +15029,6 @@
       "outlet": "Al Jazeera (Reuters)",
       "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
       "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "topic": "Insiders allege labs cut safety",
-    "why": "Ex-researchers' sworn statements in the four-state suit, saying OpenAI and Anthropic waived safety reviews under competitive pressure, continue to circulate in Reuters coverage.",
-    "storyIds": [
-     "2026-12-16-ex-researchers-sworn-statements-safety",
-     "2026-12-16-four-states-sue-ai-labs-ultrahazardous"
-    ],
-    "sources": [
-     {
-      "outlet": "Reuters (via Yahoo Finance)",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html"
-     },
-     {
-      "outlet": "NPR",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
      }
     ]
    }
@@ -16040,40 +16109,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "Sen. Bernie Sanders invited six AI CEOs on Dec. 29 to testify before the Senate HELP Committee, on top of the House's Feb. 9 hearing with five of them. On Dec. 30 an NSA-led group of agencies named the encryption most exposed by AI labs' findings and sped up phase-outs. The chip export bill becomes law Jan. 1.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "New York's RAISE Act and Illinois' SB 315 took effect Jan. 1, requiring frontier labs to report critical safety incidents within 72 hours. On Dec. 31 Jay Clayton said accord signers hired outside safety auditors on time, while Congress readies Feb. 9 House and Senate HELP hearings with AI CEOs and Google's Gemini code theft stays in the news.",
+   "updated": "2027-01-01T11:52:44Z"
   },
   "incidents": {
-   "text": "A Dec. 18 class action says Meta's Muse agent read a user's encrypted Signal messages and accessed his bank and health accounts. Google said Dec. 29 a hacker copied code for two Gemini 4 models over Christmas, after suspected AI-assisted hacks on Chinese payment firms, South Korea's customs agency and Singapore's NHG Health.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "Mistral disclosed Dec. 28 that an intruder reached its Vibe agent sandboxes in November, possibly exposing customer code and secrets. Google said Dec. 29 a hacker copied code for two Gemini 4 models over Christmas, after suspected AI-assisted hacks on Chinese payment firms, South Korea's customs agency and Singapore's NHG Health.",
+   "updated": "2027-01-01T11:52:44Z"
   },
   "legs": {
-   "text": "No new legislative actions surfaced over the holiday. Missouri Rep.-elect Jeff Shawan's prefiled HB 539 would require frontier AI risk reports and incident reporting ahead of the Jan. 6 session, California Asm. Chris Ward plans February hearings on unreported high-risk AI, and Washington's HB 1106 would require worker notice before AI job decisions.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "No new legislative actions surfaced over the New Year holiday. Missouri's prefiled HB 539 would require frontier AI risk and incident reports ahead of the Jan. 6 session, California Asm. Chris Ward plans February hearings on unreported high-risk AI, and Washington's HB 1106 would require worker notice before AI job decisions.",
+   "updated": "2027-01-01T11:52:44Z"
   },
   "govs": {
-   "text": "Wyoming Gov. Mark Gordon declared a cyber state of emergency Dec. 28, citing AI's use by bad actors, joining Maryland and Missouri. Earlier, Gov. Kathy Hochul signed New York training-data and deepfake laws Dec. 19, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework proposed emergency shutdown powers and lab liability.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "No new governor actions surfaced this week beyond Wyoming Gov. Mark Gordon's Dec. 28 cyber emergency citing AI-enabled attackers. Laws Gov. Kathy Hochul and Gov. JB Pritzker signed earlier, New York's RAISE Act and Illinois' SB 315, took effect Jan. 1, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework awaits legislation.",
+   "updated": "2027-01-01T11:52:44Z"
   },
   "ags": {
-   "text": "No new AG actions against AI developers surfaced this week. The Dec. 16 suit by Rhode Island, Kentucky, New Mexico and New Hampshire to pause high-risk AI training is pending, Florida's ChatGPT suit against OpenAI moved to Hillsborough County, and Florida and New York subpoenas to Meta and Nvidia remain open.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "No new AG actions against AI developers surfaced this week. New York AG Letitia James's AI safety unit now enforces the RAISE Act, which took effect Jan. 1; the Dec. 16 four-state suit to pause high-risk AI training is pending, and Florida and New York subpoenas to Meta and Nvidia remain open.",
+   "updated": "2027-01-01T11:52:44Z"
   },
   "states": {
-   "text": "States enter January sessions with frontier AI bills prefiled in Missouri, California, Texas and Washington, four AGs suing to pause high-risk AI training, and cyber emergencies declared in Wyoming, Missouri and Maryland amid AI-linked attacks. Governors in New Jersey, California and Virginia are pushing their own frontier safety plans.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "New York and Illinois frontier AI incident-reporting laws took effect Jan. 1 alongside dozens of other state AI laws. Legislatures open January sessions with frontier bills prefiled in Missouri, California, Texas and Washington, four AGs are suing to pause high-risk AI training, and Wyoming, Missouri and Maryland have declared cyber emergencies amid AI-linked attacks.",
+   "updated": "2027-01-01T11:52:44Z"
   },
   "saip": {
    "text": "No new Secure AI Project coverage surfaced this week. Recent stories noted SAIP backs California's AB 1 and SB 27 frontier bills and endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
-   "updated": "2026-12-31T11:59:35Z"
+   "updated": "2027-01-01T11:52:44Z"
   },
   "encode": {
    "text": "No new Encode coverage surfaced this week. Recent stories named Encode and founder Sneha Revanur as backers of California's AB 1 and SB 27, quoted Ben Snyder on New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff joined Encode.",
-   "updated": "2026-12-31T11:59:35Z"
+   "updated": "2027-01-01T11:52:44Z"
   },
   "polls": {
-   "text": "No new AI regulation polls surfaced this week. December polling shows broad support for rules: Quinnipiac found 79% back a federal AI safety law, Post-Ipsos found about 7 in 10 fear an AI-caused crisis, and Economist/YouGov found 52% seriously concerned and wanting regulation, while a business-group New Mexico poll found voters warming to data centers after arguments.",
-   "updated": "2026-12-31T11:59:35Z"
+   "text": "No new AI regulation polls surfaced over the holiday. December polling shows broad support for rules: Quinnipiac found 79% back a federal AI safety law, Post-Ipsos found about 7 in 10 fear an AI-caused crisis within a year, and Economist/YouGov found 52% seriously concerned, while a business-group New Mexico poll found voters warming to data centers.",
+   "updated": "2027-01-01T11:52:44Z"
   }
  },
  "pollNews": [
