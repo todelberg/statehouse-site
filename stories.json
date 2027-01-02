@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-01T11:52:44Z",
+ "lastRun": "2027-01-02T11:57:42Z",
  "stories": [
   {
    "id": "2026-11-03-china-ai-lifecycle-guardrails",
@@ -8566,7 +8566,7 @@
    "date": "2026-12-29",
    "kind": "incident",
    "headline": "Google says a hacker stole code for two Gemini 4 models from a cloud testing environment",
-   "summary": "Google disclosed that an unidentified attacker used a flaw involving an employee credential to break into a standalone cloud testing environment on Dec. 24-25 and copy code for its Gemini 4 Hydrogen and Gemini 4 Carbon models. Google said it found no model tampering, insider involvement or access to customer or training data and is working with law enforcement; the breach is the first publicly known theft of model code from a frontier lab and sharpens concerns about lab security.",
+   "summary": "Google disclosed that an unidentified attacker used a flaw involving an employee credential to break into a standalone cloud testing environment on Dec. 24-25 and copy code for its Gemini 4 Hydrogen and Gemini 4 Carbon models. Google said it found no model tampering, insider involvement or access to customer or training data and is working with law enforcement; the breach is the first publicly known theft of model code from a frontier lab and sharpens concerns about lab security. Anthropic confirmed it fended off attempted intrusions around the same time, with no evidence of theft, and CEO Dario Amodei said security would be its top priority in 2027.",
    "sources": [
     {
      "outlet": "Bloomberg",
@@ -8602,6 +8602,16 @@
      "outlet": "BleepingComputer",
      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+     "outlet": "SiliconANGLE",
+     "title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
+     "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/"
     }
    ],
    "added": "2026-12-30T11:58:24Z",
@@ -8817,6 +8827,84 @@
    "actor": "Mistral AI",
    "occurred": "November 2026",
    "topline": "An intruder broke into cloud sandboxes used by Mistral's Vibe AI agent, possibly exposing customers' source code, files and stored secrets."
+  },
+  {
+   "id": "2027-01-01-jeffries-calls-ai-pause",
+   "date": "2027-01-01",
+   "headline": "Incoming Speaker Hakeem Jeffries calls for pausing advanced AI models until they are shown safe",
+   "summary": "In a Financial Times interview days before Democrats take control of Congress, incoming House Speaker Hakeem Jeffries said development of the most advanced AI models should slow and pause until their safety can be assured. It is the most senior congressional call yet for a pause, and comes ahead of the Feb. 9 House hearing with five frontier AI CEOs.",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "title": "Financial Times interview with Hakeem Jeffries on AI",
+     "url": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+    },
+    {
+     "outlet": "U.S. News (Reuters)",
+     "title": "Incoming US House Speaker Jeffries Urges AI Pause, FT Reports",
+     "url": "https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+     "url": "https://www.thestar.com.my/tech/tech-news/2027/01/02/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+    }
+   ],
+   "added": "2027-01-02T11:57:42Z",
+   "kind": "policy"
+  },
+  {
+   "id": "2026-12-31-european-banks-ai-cyberattacks",
+   "date": "2026-12-31",
+   "headline": "At least 18 European banks curb online services amid wave of cyberattacks Italy blames on AI",
+   "summary": "Banks in the Netherlands, Italy, Malta, Germany, Belgium and France restricted online services over two weeks, several after confirmed breaches; an attack on Italian IT provider CSE locked about five million customers out until Jan. 4. Italy's government said the surge is driven by agentic AI that finds vulnerabilities fast, though no authority has linked the incidents.",
+   "sources": [
+    {
+     "outlet": "The Record",
+     "title": "European banks shut off online services as cyberattacks surge",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+     "outlet": "Reuters (via Arab News)",
+     "title": "Three Dutch banks limit service due to cybersecurity threats",
+     "url": "https://www.arabnews.com/world/three-dutch-banks-limit-service-due-to-cybersecurity-threats-3018168"
+    },
+    {
+     "outlet": "Dawn",
+     "title": "Banks strengthen their defences amid wave of year-end cyber attacks",
+     "url": "https://www.dawn.com/news/2054916"
+    }
+   ],
+   "added": "2027-01-02T11:57:42Z",
+   "kind": "incident",
+   "actor": "Unattributed",
+   "occurred": "Mid-December 2026 to January 2027",
+   "topline": "Cyberattacks that Italy's government attributes to agentic AI breached several European banks and IT providers, forcing at least 18 banks to limit online services and locking millions out."
+  },
+  {
+   "id": "2026-12-28-china-draft-ai-law",
+   "date": "2026-12-28",
+   "headline": "China sends its first comprehensive AI law, with life-cycle safety rules, to its top legislature",
+   "summary": "An 81-article draft AI law went to the National People's Congress Standing Committee for a first reading, setting tiered rules with special duties for 'key AI', a life-cycle safety risk system, a national coordinating body and liability for failing safety duties. Passage is not expected until later in 2027.",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "title": "China's top legislature begins reviewing first comprehensive AI law",
+     "url": "https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+    },
+    {
+     "outlet": "The Next Web",
+     "title": "China's first AI law reaches lawmakers with special rules for 'key AI'",
+     "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+    },
+    {
+     "outlet": "China Daily",
+     "title": "China's top legislature mulls draft AI law",
+     "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html"
+    }
+   ],
+   "added": "2027-01-02T11:57:42Z",
+   "kind": "policy"
   }
  ],
  "agActions": [
@@ -14892,17 +14980,37 @@
   }
  ],
  "trending": {
-  "updated": "2027-01-01T11:52:44Z",
-  "window": "Dec 25, 2026-Jan 1, 2027",
+  "updated": "2027-01-02T11:57:42Z",
+  "window": "Dec 26, 2026-Jan 2, 2027",
   "topics": [
    {
     "rank": 1,
+    "topic": "Calls to pause frontier AI",
+    "why": "Incoming Speaker Hakeem Jeffries told the FT advanced AI should be paused until proven safe, the most senior call yet as Democrats take Congress.",
+    "storyIds": [
+     "2027-01-01-jeffries-calls-ai-pause",
+     "2026-12-16-four-states-sue-ai-labs-ultrahazardous"
+    ],
+    "sources": [
+     {
+      "outlet": "Financial Times",
+      "title": "Hakeem Jeffries calls for pause in advanced AI development",
+      "url": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+     },
+     {
+      "outlet": "U.S. News (Reuters)",
+      "title": "Incoming US House Speaker Jeffries Urges AI Pause, FT Reports",
+      "url": "https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+     }
+    ]
+   },
+   {
+    "rank": 2,
     "topic": "AI CEOs summoned to Congress",
-    "why": "After House Democrats set a Feb. 9 hearing with five frontier AI leaders, Sanders invited six CEOs to testify before the Senate HELP Committee he will chair.",
+    "why": "Frontier AI leaders are set to testify Feb. 9 in the House, and Sanders has invited six CEOs to the Senate HELP Committee.",
     "storyIds": [
      "2026-12-29-ai-ceos-feb-9-house-hearing",
-     "2026-12-29-sanders-invites-ai-ceos-help",
-     "2026-12-16-house-dems-ai-bill-of-rights"
+     "2026-12-29-sanders-invites-ai-ceos-help"
     ],
     "sources": [
      {
@@ -14914,17 +15022,60 @@
       "outlet": "The Washington Post",
       "title": "Sanders invites Big Tech CEOs to testify over AI concerns",
       "url": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/"
-     },
-     {
-      "outlet": "NBC News",
-      "title": "Tech CEOs to testify in Democrats' first major AI hearing for new Congress",
-      "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
      }
     ]
    },
    {
+    "rank": 3,
+    "topic": "Attacks on frontier labs",
+    "why": "Google's disclosure that a hacker stole Gemini 4 model code, and Anthropic's confirmation it blocked intrusions the same week, keep lab security in the headlines.",
+    "storyIds": [
+     "2026-12-29-google-gemini-model-code-stolen",
+     "2026-12-28-mistral-vibe-sandbox-breach"
+    ],
+    "sources": [
+     {
+      "outlet": "Bloomberg",
+      "title": "Google Says Hacker Stole Gemini AI Model Code in Major Breach",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+     },
+     {
+      "outlet": "CNBC",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+     },
+     {
+      "outlet": "NPR",
+      "title": "Hacker steals Google's powerful AI code; feds search for attacker",
+      "url": "https://npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "topic": "AI-fueled attacks on banks",
+    "why": "At least 18 European banks curbed online services amid year-end cyberattacks Italy blames on agentic AI, as banks worldwide tighten defenses.",
+    "storyIds": [
+     "2026-12-31-european-banks-ai-cyberattacks",
+     "2026-12-10-chinese-ai-hacking-tools-surge"
+    ],
+    "sources": [
+     {
+      "outlet": "Reuters (via Arab News)",
+      "title": "Three Dutch banks limit service due to cybersecurity threats",
+      "url": "https://www.arabnews.com/world/three-dutch-banks-limit-service-due-to-cybersecurity-threats-3018168"
+     },
+     {
+      "outlet": "Dawn",
+      "title": "Banks strengthen their defences amid wave of year-end cyber attacks",
+      "url": "https://www.dawn.com/news/2054916"
+     }
+    ]
+   },
+   {
+    "rank": 5,
     "topic": "State frontier AI laws kick in",
-    "why": "New York's RAISE Act and Illinois' SB 315 took effect Jan. 1, putting 72-hour incident reporting on frontier labs as dozens of other state AI laws began.",
+    "why": "New York's RAISE Act and Illinois' SB 315 took effect Jan. 1, putting 72-hour incident reporting on frontier labs.",
     "storyIds": [
      "2027-01-01-ny-il-frontier-ai-laws-take-effect"
     ],
@@ -14938,97 +15089,6 @@
       "outlet": "ABC7 New York",
       "title": "New York laws in 2027 bring changes to social media, health care, utility bills and worker safety",
       "url": "https://abc7ny.com/post/new-york-laws-2027-rules-ai-health-care-costs-workers/20213230"
-     }
-    ],
-    "rank": 2
-   },
-   {
-    "rank": 3,
-    "topic": "Gemini model code stolen",
-    "why": "Google's disclosure that a hacker copied code for two Gemini 4 models over Christmas, the first known code theft from a frontier lab, is still drawing coverage.",
-    "storyIds": [
-     "2026-12-29-google-gemini-model-code-stolen"
-    ],
-    "sources": [
-     {
-      "outlet": "Bloomberg",
-      "title": "Google Says Hacker Stole Gemini AI Model Code in Major Breach",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
-     },
-     {
-      "outlet": "CNBC",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-     }
-    ]
-   },
-   {
-    "rank": 4,
-    "topic": "AI threatens encryption",
-    "why": "An NSA-led statement naming the algorithms most exposed by AI labs' cryptanalysis findings, and NIST's faster phase-outs, followed Google and Anthropic curbing their models' code-breaking help.",
-    "storyIds": [
-     "2026-12-30-us-agencies-crypto-at-risk-ai",
-     "2026-12-27-google-gemini-cryptanalysis-safeguards",
-     "2026-12-08-anthropic-bans-claude-crypto-attacks",
-     "2026-12-02-nsa-tech-giants-post-quantum-warning"
-    ],
-    "sources": [
-     {
-      "outlet": "Axios",
-      "title": "U.S. identifies cryptographic standards most vulnerable to AI",
-      "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
-     },
-     {
-      "outlet": "Nextgov/FCW",
-      "title": "US officials detail cryptography most at risk from recent AI labs' discoveries",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
-     }
-    ]
-   },
-   {
-    "topic": "White House accord deadlines",
-    "why": "Jay Clayton said labs hired outside safety auditors by the accord's Dec. 31 deadline, though auditors and findings can stay private.",
-    "storyIds": [
-     "2026-12-31-ai-labs-hire-safety-auditors-accord",
-     "2026-12-03-white-house-task-force-safety-deadlines",
-     "2026-12-16-amazon-microsoft-join-wh-accord",
-     "2026-09-29-white-house-ai-self-policing-accord"
-    ],
-    "sources": [
-     {
-      "outlet": "Semafor",
-      "title": "AI labs hire outside safety auditors under White House accord",
-      "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
-     },
-     {
-      "outlet": "The Next Web",
-      "title": "AI safety auditors are hired, but the results can stay private",
-      "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
-     }
-    ],
-    "rank": 5
-   },
-   {
-    "rank": 6,
-    "topic": "AI-powered hacks multiply",
-    "why": "Suspected AI-assisted breaches in China, Singapore and South Korea and a WSJ probe of North Korean hackers using US chatbots keep AI hacking in the news.",
-    "storyIds": [
-     "2026-12-26-china-payment-firms-ai-hack",
-     "2026-12-25-north-korea-facestealer-ai-chatbots",
-     "2026-12-24-singapore-nhg-health-ai-hack",
-     "2026-12-25-korea-customs-ai-hack",
-     "2026-12-28-mistral-vibe-sandbox-breach"
-    ],
-    "sources": [
-     {
-      "outlet": "The Wall Street Journal",
-      "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
-      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
-     },
-     {
-      "outlet": "Al Jazeera (Reuters)",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
      }
     ]
    }
@@ -16109,40 +16169,40 @@
  ],
  "summaries": {
   "coverage": {
-   "text": "New York's RAISE Act and Illinois' SB 315 took effect Jan. 1, requiring frontier labs to report critical safety incidents within 72 hours. On Dec. 31 Jay Clayton said accord signers hired outside safety auditors on time, while Congress readies Feb. 9 House and Senate HELP hearings with AI CEOs and Google's Gemini code theft stays in the news.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "Incoming House Speaker Hakeem Jeffries called Jan. 1 for pausing advanced AI until its safety is assured, days before Democrats take Congress and ahead of Feb. 9 House and Senate HELP hearings with AI CEOs. New York's RAISE Act and Illinois' SB 315 took effect Jan. 1, while Google's Gemini code theft and European bank attacks keep AI security in focus.",
+   "updated": "2027-01-02T11:57:42Z"
   },
   "incidents": {
-   "text": "Mistral disclosed Dec. 28 that an intruder reached its Vibe agent sandboxes in November, possibly exposing customer code and secrets. Google said Dec. 29 a hacker copied code for two Gemini 4 models over Christmas, after suspected AI-assisted hacks on Chinese payment firms, South Korea's customs agency and Singapore's NHG Health.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "At least 18 European banks limited online services in late December amid cyberattacks Italy's government blames on agentic AI, with an attack on IT provider CSE locking out about five million customers. Google said Dec. 29 a hacker copied Gemini 4 model code, Anthropic confirmed it blocked intrusions that week, and Mistral disclosed a November breach of its Vibe agent sandboxes.",
+   "updated": "2027-01-02T11:57:42Z"
   },
   "legs": {
-   "text": "No new legislative actions surfaced over the New Year holiday. Missouri's prefiled HB 539 would require frontier AI risk and incident reports ahead of the Jan. 6 session, California Asm. Chris Ward plans February hearings on unreported high-risk AI, and Washington's HB 1106 would require worker notice before AI job decisions.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "No new legislative actions surfaced over the New Year holiday. Missouri's prefiled HB 539 would require frontier AI risk and incident reports ahead of the Jan. 6 session, California Asm. Chris Ward plans February hearings on unreported high-risk AI, and Washington's HB 1106 would require notice before employers use AI in job decisions.",
+   "updated": "2027-01-02T11:57:42Z"
   },
   "govs": {
-   "text": "No new governor actions surfaced this week beyond Wyoming Gov. Mark Gordon's Dec. 28 cyber emergency citing AI-enabled attackers. Laws Gov. Kathy Hochul and Gov. JB Pritzker signed earlier, New York's RAISE Act and Illinois' SB 315, took effect Jan. 1, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework awaits legislation.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "No new governor actions surfaced this week beyond Wyoming Gov. Mark Gordon's Dec. 28 cyber emergency citing AI-enabled attackers. New York's RAISE Act and Illinois' SB 315, signed by Gov. Kathy Hochul and Gov. JB Pritzker, took effect Jan. 1, and New Jersey Gov. Mikie Sherrill's Dec. 17 framework awaits legislation.",
+   "updated": "2027-01-02T11:57:42Z"
   },
   "ags": {
-   "text": "No new AG actions against AI developers surfaced this week. New York AG Letitia James's AI safety unit now enforces the RAISE Act, which took effect Jan. 1; the Dec. 16 four-state suit to pause high-risk AI training is pending, and Florida and New York subpoenas to Meta and Nvidia remain open.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "No new AG actions against AI developers surfaced over the holiday. New York AG Letitia James's office now enforces the RAISE Act; the Dec. 16 four-state suit to pause high-risk AI training is pending in Rhode Island, and Florida and New York subpoenas to Meta and Nvidia remain open.",
+   "updated": "2027-01-02T11:57:42Z"
   },
   "states": {
-   "text": "New York and Illinois frontier AI incident-reporting laws took effect Jan. 1 alongside dozens of other state AI laws. Legislatures open January sessions with frontier bills prefiled in Missouri, California, Texas and Washington, four AGs are suing to pause high-risk AI training, and Wyoming, Missouri and Maryland have declared cyber emergencies amid AI-linked attacks.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "New York and Illinois frontier AI incident-reporting laws took effect Jan. 1. Legislatures open January sessions with frontier bills prefiled in Missouri, California, Texas and Washington, four AGs are suing to pause high-risk AI training, and Wyoming and Missouri governors have declared cyber emergencies tied to AI-enabled attacks.",
+   "updated": "2027-01-02T11:57:42Z"
   },
   "saip": {
    "text": "No new Secure AI Project coverage surfaced this week. Recent stories noted SAIP backs California's AB 1 and SB 27 frontier bills and endorsed New Jersey Gov. Mikie Sherrill's Dec. 17 AI safety framework.",
-   "updated": "2027-01-01T11:52:44Z"
+   "updated": "2027-01-02T11:57:42Z"
   },
   "encode": {
    "text": "No new Encode coverage surfaced this week. Recent stories named Encode and founder Sneha Revanur as backers of California's AB 1 and SB 27, quoted Ben Snyder on New Jersey's Dec. 17 framework, and reported Dec. 12 that former Anthropic and OpenAI safety staff joined Encode.",
-   "updated": "2027-01-01T11:52:44Z"
+   "updated": "2027-01-02T11:57:42Z"
   },
   "polls": {
-   "text": "No new AI regulation polls surfaced over the holiday. December polling shows broad support for rules: Quinnipiac found 79% back a federal AI safety law, Post-Ipsos found about 7 in 10 fear an AI-caused crisis within a year, and Economist/YouGov found 52% seriously concerned, while a business-group New Mexico poll found voters warming to data centers.",
-   "updated": "2027-01-01T11:52:44Z"
+   "text": "No new AI regulation polls surfaced over the holiday. December polling shows broad support for rules: Quinnipiac found 79% back a federal AI safety law, Post-Ipsos found about 7 in 10 fear an AI-caused crisis within a year, and YouGov found most people in six Western countries doubt AI firms will act responsibly, while a business-group NetChoice poll ranked AI regulation low among priorities.",
+   "updated": "2027-01-02T11:57:42Z"
   }
  },
  "pollNews": [

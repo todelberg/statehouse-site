@@ -1,6 +1,37 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "id": "fed-2027-01-01-jeffries-ai-pause",
+   "date": "2027-01-01",
+   "branch": "cong",
+   "who": "Rep. Hakeem Jeffries",
+   "role": "Incoming Speaker of the House, New York",
+   "party": "D",
+   "chamber": "House",
+   "kind": "Statement",
+   "headline": "Jeffries tells the FT advanced AI development should slow and pause until safety is assured",
+   "summary": "Days before Democrats take the House, Jeffries said the most advanced AI models should be slowed and paused to protect Americans, and said he is watching fears of an AI market bubble. He backed mandatory independent safety testing last month.",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "title": "Financial Times interview with Hakeem Jeffries on AI",
+     "url": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+    },
+    {
+     "outlet": "U.S. News (Reuters)",
+     "title": "Incoming US House Speaker Jeffries Urges AI Pause, FT Reports",
+     "url": "https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+    },
+    {
+     "outlet": "Reuters (via The Star)",
+     "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+     "url": "https://www.thestar.com.my/tech/tech-news/2027/01/02/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+    }
+   ],
+   "added": "2027-01-02T11:57:42Z",
+   "storyId": "2027-01-01-jeffries-calls-ai-pause"
+  },
   {
    "id": "fed-2026-12-31-clayton-labs-hired-auditors",
    "date": "2026-12-31",
@@ -156,6 +187,16 @@
      "outlet": "Euronews",
      "title": "Trump refuses to sign chip export controls but lets them become law",
      "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+    },
+    {
+     "outlet": "U.S. News (Reuters)",
+     "title": "US Chip Curbs on China Set to Become Law, Risking Renewed Trade Tensions",
+     "url": "https://www.usnews.com/news/top-news/articles/2027-01-01/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions"
+    },
+    {
+     "outlet": "Business Recorder (Reuters)",
+     "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+     "url": "https://www.brecorder.com/news/40456357/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions"
     }
    ],
    "added": "2026-12-28T11:53:15Z",
